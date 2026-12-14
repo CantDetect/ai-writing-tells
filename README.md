@@ -4,6 +4,12 @@ The words and patterns that published research has found large language models o
 stands behind each one. Alongside the list: Kobak et al.'s excess-vocabulary analysis of PubMed abstracts, re-run on
 every English abstract from 2010 to 2026.
 
+The findings are written up for a general reader, with charts, at
+[cantdetect.com/en/blog/pubmed-ai-vocabulary-2026](https://cantdetect.com/en/blog/pubmed-ai-vocabulary-2026) (also in
+[Spanish](https://cantdetect.com/es/blog/palabras-de-chatgpt-pubmed-2026) and
+[Chinese](https://cantdetect.com/zh/blog/pubmed-ai-vocabulary-2026)). To mark the list's words in a text of your own, use
+the [AI Word Checker](https://cantdetect.com/en/ai-word-checker).
+
 ![Share of PubMed abstracts containing each word, 2010–2026, against the trend before ChatGPT](figures/words.svg)
 
 *Share of English PubMed abstracts that contain each word, by year (black). The dashed line extends the 2021–2022 trend.
@@ -67,7 +73,7 @@ The four word studies are:
 - This repository's own count is never a second study: it is Kobak et al.'s method, re-run.
 
 To mark the words in a text, use `src/match.ts`. It has no dependencies, and [cantdetect.com's AI Word
-Checker](https://cantdetect.com/ai-word-checker) runs the same file:
+Checker](https://cantdetect.com/en/ai-word-checker) runs the same file:
 
 ```ts
 import { findTells } from "./src/match";
@@ -120,7 +126,7 @@ generations on the same corpus for these patterns.
   but not evenly, and no study meets the two-study bar for Spanish or Chinese.
 - **2026 is not complete.** Records for issues dated 2026 are still being added, and articles published online in 2026
   can move to a 2027 issue (`METHODOLOGY.md` §8 shows how this moved 2024).
-- **One person labelled the 2,461 new excess words as style or content.** Every call is in `annotations/` and can be
+- **An AI assistant (Claude) labelled the 2,461 new excess words as style or content, with no second annotator.** Every call is in `annotations/` and can be
   changed; the bound in finding 2 uses the labels, the 2024-set bound does not.
 
 ## Files
@@ -152,7 +158,7 @@ Matplotlib.
   title  = {AI writing tells: an evidence-graded list, and PubMed excess vocabulary 2010--2026},
   author = {{CantDetect}},
   year   = {2026},
-  url    = {https://github.com/cantdetect/ai-writing-tells},
+  url    = {https://github.com/CantDetect/ai-writing-tells},
   note   = {Version 1.0.0}
 }
 ```

@@ -24,7 +24,7 @@ from excess import LAST_BEFORE_CHATGPT, excess, load
 
 DEFAULT_RATIO = 2.0
 GROUPS = Path(__file__).resolve().parent / "groups.json"
-REPO = "https://github.com/cantdetect/ai-writing-tells"
+REPO = "https://github.com/CantDetect/ai-writing-tells"
 THIS_WORK = {
     "cite": "CantDetect (2026). AI writing tells: an evidence-graded list, and PubMed excess vocabulary 2010-2026 "
             "[Data set]. " + REPO,

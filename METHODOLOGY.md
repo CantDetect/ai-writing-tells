@@ -63,8 +63,8 @@ The trend only ever projects upward or flat. The **excess ratio** is *r* = *p* /
 - **mixed**, for words that are both.
 
 We use their labels as published (`sources/kobak2025/excess_words.csv`). The 2,461 excess words of 2024 to 2026 that they
-did not label (most of them new in 2026) we labelled by hand under the same guidelines, following their calls on related
-words:
+did not label (most of them new in 2026) were labelled one word at a time under the same guidelines, following their calls on
+related words:
 
 - **style:** verbs, adverbs, prepositions, conjunctions and adjectives that do not depend on the subject (*reframes*,
   *cautiously*, *alongside*, *underexplored*), and general academic nouns, as they label *findings*, *insights* and
@@ -82,7 +82,9 @@ is missing, labelled twice in different ways, or not in the list. A second pass 
 found 21 verbs, adjectives and adverbs, now labelled. The result: 1,163 style, 1,162 content, 100 content/style, 36 other.
 `scripts/contexts.py` prints example sentences from 2026 records for any word, which is how unclear words were checked.
 
-One person labelled the words; there is no second annotator and no agreement statistic. The labels most open to dispute are
+These labels were made by a single annotator, an AI assistant (Anthropic's Claude), working through the words one at a
+time. No person has checked every call, and there is no second annotator and no agreement statistic. The labels most open
+to dispute are
 the general nouns and the technical adjectives, and every one of them can be read and changed in the label files.
 
 **Output.** `data/excess/excess-YYYY.csv` covers every year from 2013 to 2026. Each row has the word, *p*, *q*, *r*, *δ*,

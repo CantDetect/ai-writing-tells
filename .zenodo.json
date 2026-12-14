@@ -1,0 +1,39 @@
+{
+  "title": "AI writing tells: an evidence-graded list, and PubMed excess vocabulary 2010-2026",
+  "upload_type": "dataset",
+  "description": "<p>An evidence-graded list of the words and patterns that published studies found large language models over-use, and a re-run of Kobak et al.'s excess-vocabulary analysis (Science Advances, 2025) on all 18,053,129 English PubMed abstracts from 2010 to 2026.</p><p>Kobak et al.'s 2024 result reproduces (453 excess words against their 454; a lower bound of 13.4% against their 13.5%). With their 2024 word sets, the lower bound on abstracts processed with a large language model is 22.7% for 2025 and 24.6% for 2026, while the same calculation stays within one percentage point of zero in placebo years before ChatGPT. The best-known tells fell back after 2024 and other words kept rising.</p><p>Included: every word's yearly abstract count 2010-2026, the excess words of each year 2013-2026 with style and content labels, the lower bound, placebo runs, the comparison with Kobak et al., the word list with the studies behind each entry, and the scripts that rebuild everything from PubMed's own files. Data CC BY 4.0, code MIT; Kobak et al.'s counts and code keep their own licence.</p>",
+  "creators": [
+    {
+      "name": "CantDetect"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "large language models",
+    "excess vocabulary",
+    "PubMed",
+    "ChatGPT",
+    "AI-generated text",
+    "stylometry",
+    "corpus linguistics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://cantdetect.com/en/blog/pubmed-ai-vocabulary-2026",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "10.1126/sciadv.adt3813",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-article"
+    }
+  ],
+  "references": [
+    "Kobak, D., González-Márquez, R., Horvát, E.-Á., & Lause, J. (2025). Delving into LLM-assisted writing in biomedical publications through excess vocabulary. Science Advances, 11(27), eadt3813. https://doi.org/10.1126/sciadv.adt3813",
+    "Geng, M., & Trotta, R. (2025). Human-LLM Coevolution: Evidence from Academic Writing. Findings of ACL 2025. https://arxiv.org/abs/2502.09606"
+  ]
+}

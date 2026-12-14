@@ -8,8 +8,9 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-14"
 license: CC-BY-4.0
-repository-code: "https://github.com/cantdetect/ai-writing-tells"
-url: "https://github.com/cantdetect/ai-writing-tells"
+repository-code: "https://github.com/CantDetect/ai-writing-tells"
+url: "https://cantdetect.com/en/blog/pubmed-ai-vocabulary-2026"
+abstract: "An evidence-graded list of the words and patterns that published studies found large language models over-use, and a re-run of Kobak et al.'s excess-vocabulary analysis on all 18,053,129 English PubMed abstracts from 2010 to 2026. With Kobak et al.'s 2024 word sets, the lower bound on abstracts processed with an LLM is 13.4% for 2024, 22.7% for 2025 and 24.6% for 2026."
 keywords:
   - large language models
   - excess vocabulary
