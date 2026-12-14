@@ -1,5 +1,7 @@
 # AI writing tells
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25179767.svg)](https://doi.org/10.5281/zenodo.25179767)
+
 The words and patterns that published research has found large language models over-use, graded by how much evidence
 stands behind each one. Alongside the list: Kobak et al.'s excess-vocabulary analysis of PubMed abstracts, re-run on
 every English abstract from 2010 to 2026.
@@ -158,10 +160,13 @@ Matplotlib.
   title  = {AI writing tells: an evidence-graded list, and PubMed excess vocabulary 2010--2026},
   author = {{CantDetect}},
   year   = {2026},
+  doi    = {10.5281/zenodo.25179767},
   url    = {https://github.com/CantDetect/ai-writing-tells},
   note   = {Version 1.0.0}
 }
 ```
+
+The DOI 10.5281/zenodo.25179767 always resolves to the latest version; version 1.0.0 on its own is [10.5281/zenodo.25179768](https://doi.org/10.5281/zenodo.25179768).
 
 Please also cite Kobak et al. (2025), whose method and code the PubMed analysis reproduces.
 

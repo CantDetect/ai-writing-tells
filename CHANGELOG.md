@@ -2,7 +2,7 @@
 
 ## 1.0.0 (2026-12-14)
 
-First release.
+First release. Archived on Zenodo as [10.5281/zenodo.25179768](https://doi.org/10.5281/zenodo.25179768).
 
 - PubMed excess vocabulary, 2010–2026: Kobak et al.'s pipeline re-run on the PubMed 2026 baseline and update files,
   checked against their published 2024 results (METHODOLOGY.md §8).

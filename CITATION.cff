@@ -6,6 +6,14 @@ authors:
   - name: "CantDetect"
     website: "https://cantdetect.com"
 version: "1.0.0"
+doi: "10.5281/zenodo.25179767"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25179767"
+    description: "All versions (resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.25179768"
+    description: "Version 1.0.0"
 date-released: "2026-12-14"
 license: CC-BY-4.0
 repository-code: "https://github.com/CantDetect/ai-writing-tells"
