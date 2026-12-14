@@ -1,0 +1,73 @@
+word,frequency,expected,ratio,gap,type,part_of_speech,annotated_by
+pembrolizumab,0.000244,0.000001,195.67,0.000242,content,noun,kobak2025
+ebola,0.000987,0.000107,9.22,0.000880,content,noun,kobak2025
+methylammonium,0.000194,0.000022,8.75,0.000172,content,noun,kobak2025
+perovskites,0.000439,0.000056,7.88,0.000383,content,noun,kobak2025
+nivolumab,0.000327,0.000061,5.39,0.000267,content,noun,kobak2025
+mitogenome,0.001214,0.000235,5.18,0.000980,content,noun,kobak2025
+ebov,0.000177,0.000040,4.45,0.000138,content,noun,this work
+photoredox,0.000242,0.000059,4.14,0.000184,content,noun,this work
+https,0.001370,0.000353,3.88,0.001016,other,,kobak2025
+stretchable,0.000267,0.000078,3.43,0.000189,content,adjective,kobak2025
+miseq,0.000539,0.000162,3.32,0.000376,content,noun,kobak2025
+leone,0.000261,0.000081,3.23,0.000180,content,noun,kobak2025
+nanoplatform,0.000185,0.000057,3.22,0.000128,content,noun,this work
+printer,0.000248,0.000079,3.14,0.000169,content,noun,kobak2025
+tils,0.000217,0.000075,2.91,0.000142,content,noun,this work
+crispr,0.001766,0.000626,2.82,0.001140,content,noun,kobak2025
+sofosbuvir,0.000385,0.000140,2.74,0.000244,content,noun,kobak2025
+tmds,0.000229,0.000086,2.67,0.000143,content,noun,kobak2025
+oligometastatic,0.000126,0.000047,2.66,0.000078,content,adjective,this work
+perovskite,0.001266,0.000478,2.65,0.000788,content,noun,kobak2025
+wearable,0.001037,0.000401,2.58,0.000635,content,adjective,kobak2025
+suppurativa,0.000141,0.000056,2.52,0.000085,content,noun,this work
+unmanned,0.000126,0.000050,2.50,0.000075,content,adjective,this work
+organoid,0.000177,0.000074,2.41,0.000104,content,noun,kobak2025
+microcephaly,0.000728,0.000306,2.38,0.000422,content,noun,kobak2025
+printing,0.001258,0.000535,2.35,0.000723,content,verb,kobak2025
+simeprevir,0.000176,0.000076,2.33,0.000101,content,noun,this work
+targetscan,0.000118,0.000051,2.31,0.000067,content,noun,this work
+landsat,0.000109,0.000047,2.31,0.000062,content,noun,this work
+unprecedentedly,0.000131,0.000057,2.29,0.000074,style,adverb,this work
+sierra,0.000358,0.000160,2.24,0.000198,content,noun,kobak2025
+github,0.000670,0.000301,2.22,0.000368,content,noun,kobak2025
+halide,0.000745,0.000341,2.18,0.000404,content,noun,this work
+hidradenitis,0.000150,0.000069,2.18,0.000081,content,noun,this work
+phosphide,0.000121,0.000056,2.16,0.000065,content,noun,this work
+trna,0.002394,0.001118,2.14,0.001277,content,noun,kobak2025
+nanomedicines,0.000223,0.000104,2.14,0.000118,content,noun,this work
+daclatasvir,0.000172,0.000081,2.13,0.000091,content,noun,this work
+chikungunya,0.000547,0.000260,2.10,0.000287,content,noun,this work
+transdiagnostic,0.000197,0.000094,2.10,0.000103,content,adjective,this work
+transgender,0.000543,0.000261,2.08,0.000283,content,adjective,kobak2025
+ctrl,0.000207,0.000100,2.08,0.000108,content,noun,this work
+chemoselectivity,0.000163,0.000078,2.08,0.000085,content,noun,this work
+evapotranspiration,0.000160,0.000077,2.07,0.000083,content,noun,kobak2025
+springer,0.000159,0.000077,2.07,0.000082,content,noun,this work
+metasurfaces,0.000159,0.000077,2.07,0.000082,content,noun,this work
+psma,0.000249,0.000122,2.04,0.000127,content,noun,kobak2025
+libs,0.000262,0.000128,2.04,0.000134,content,noun,this work
+liberia,0.000151,0.000074,2.03,0.000077,content,noun,kobak2025
+subnetwork,0.000121,0.000060,2.03,0.000061,content,noun,this work
+enablers,0.000241,0.000119,2.02,0.000122,style,noun,this work
+chikv,0.000234,0.000116,2.02,0.000118,content,noun,this work
+cytb,0.000236,0.000117,2.02,0.000119,content,noun,this work
+efsa,0.000197,0.000098,2.01,0.000099,content,noun,kobak2025
+untargeted,0.000418,0.000208,2.01,0.000209,content,adjective,this work
+dspe,0.000144,0.000072,2.00,0.000072,content,noun,this work
+citizen,0.000311,0.000156,2.00,0.000155,content,noun,this work
+isrctn,0.000345,0.000173,1.99,0.000172,content,noun,kobak2025
+dough,0.000182,0.000092,1.97,0.000090,content,noun,this work
+kurtosis,0.000231,0.000117,1.97,0.000114,content,noun,this work
+trnas,0.000731,0.000375,1.95,0.000355,content,noun,this work
+desalination,0.000188,0.000097,1.94,0.000091,content,noun,this work
+electrocatalyst,0.000261,0.000135,1.94,0.000126,content,noun,this work
+uploaded,0.000180,0.000093,1.92,0.000086,content,verb,this work
+kexin,0.000223,0.000116,1.92,0.000107,content,noun,this work
+photodetector,0.000250,0.000132,1.90,0.000118,content,noun,this work
+eras,0.000292,0.000156,1.88,0.000136,content,noun,this work
+dichalcogenides,0.000335,0.000179,1.88,0.000156,content,noun,kobak2025
+lncrna,0.001235,0.000687,1.80,0.000549,content,noun,kobak2025
+prospero,0.000636,0.000359,1.77,0.000277,content,noun,kobak2025
+editing,0.001824,0.001031,1.77,0.000793,content,noun,this work
+checkpoint,0.002095,0.001244,1.68,0.000850,content,noun,this work

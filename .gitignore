@@ -1,0 +1,11 @@
+# PubMed downloads (about 75 GB) and intermediate files: scripts/fetch_pubmed.py and count_pubmed.py rebuild them
+sources/pubmed/
+work/
+__pycache__/
+node_modules/
+
+# internal planning notes, not published
+PLAN.md
+
+# crash dumps from Git Bash tools
+*.stackdump

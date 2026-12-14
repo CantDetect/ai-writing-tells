@@ -1,0 +1,17 @@
+word,frequency,expected,ratio,gap,type,part_of_speech,annotated_by
+convolutional,0.001465,0.000438,3.35,0.001028,content,adjective,kobak2025
+cnns,0.000273,0.000088,3.10,0.000185,content,noun,kobak2025
+circrnas,0.000551,0.000214,2.58,0.000338,content,noun,kobak2025
+circrna,0.000424,0.000174,2.44,0.000250,content,noun,kobak2025
+ebscohost,0.000152,0.000066,2.30,0.000086,content,noun,kobak2025
+feiii,0.000130,0.000058,2.24,0.000072,content,noun,kobak2025
+efsa,0.000431,0.000201,2.14,0.000230,content,noun,kobak2025
+noteworthy,0.002202,0.001062,2.07,0.001140,style,adjective,kobak2025
+lowly,0.000196,0.000099,1.97,0.000096,content,adjective,kobak2025
+radiomics,0.000258,0.000131,1.97,0.000127,content,noun,kobak2025
+hiit,0.000200,0.000102,1.95,0.000097,content,noun,kobak2025
+cerna,0.000346,0.000180,1.93,0.000167,content,noun,kobak2025
+encyclopedia,0.000970,0.000507,1.91,0.000463,content,noun,kobak2025
+omnibus,0.000790,0.000459,1.72,0.000330,content,adjective,kobak2025
+transwell,0.002430,0.001496,1.62,0.000934,content,noun,kobak2025
+statement,0.003013,0.001857,1.62,0.001156,style,noun,kobak2025

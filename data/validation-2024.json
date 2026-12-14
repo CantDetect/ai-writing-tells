@@ -1,0 +1,169 @@
+{
+ "years": [
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "abstracts": {
+  "2010": {
+   "kobak": 643749,
+   "ours": 643800
+  },
+  "2011": {
+   "kobak": 693004,
+   "ours": 693112
+  },
+  "2012": {
+   "kobak": 757287,
+   "ours": 757430
+  },
+  "2013": {
+   "kobak": 803490,
+   "ours": 803488
+  },
+  "2014": {
+   "kobak": 847066,
+   "ours": 847140
+  },
+  "2015": {
+   "kobak": 881477,
+   "ours": 881434
+  },
+  "2016": {
+   "kobak": 907390,
+   "ours": 907517
+  },
+  "2017": {
+   "kobak": 929718,
+   "ours": 929748
+  },
+  "2018": {
+   "kobak": 981467,
+   "ours": 981452
+  },
+  "2019": {
+   "kobak": 1036673,
+   "ours": 1036947
+  },
+  "2020": {
+   "kobak": 1178128,
+   "ours": 1177870
+  },
+  "2021": {
+   "kobak": 1335358,
+   "ours": 1334702
+  },
+  "2022": {
+   "kobak": 1365489,
+   "ours": 1366361
+  },
+  "2023": {
+   "kobak": 1301213,
+   "ours": 1298746
+  },
+  "2024": {
+   "kobak": 1442378,
+   "ours": 1351592
+  }
+ },
+ "frequency_2024": {
+  "words_compared": 9800,
+  "pearson_log": 0.9999,
+  "median_relative_difference": 0.0093,
+  "p95_relative_difference": 0.0339
+ },
+ "frequency_2022": {
+  "words_compared": 9592,
+  "pearson_log": 0.99998,
+  "median_relative_difference": 0.001,
+  "p95_relative_difference": 0.0058
+ },
+ "excess_2024": {
+  "kobak_recomputed": 454,
+  "ours": 453,
+  "both": 441,
+  "only_kobak": [
+   "acknowledges",
+   "assessed",
+   "chat",
+   "clinical",
+   "detailing",
+   "embracing",
+   "identified",
+   "impede",
+   "primary",
+   "rates",
+   "strobe",
+   "trinetx",
+   "upadacitinib"
+  ],
+  "only_ours": [
+   "accommodating",
+   "anoikis",
+   "comprehend",
+   "effective",
+   "exemplifies",
+   "furthermore",
+   "kagome",
+   "megabases",
+   "nhanes",
+   "sheds",
+   "simplifying",
+   "spans"
+  ],
+  "style_ours_among_kobak_style": 373,
+  "paper": 454
+ },
+ "ratio_2024": {
+  "delves": {
+   "kobak": 28.03,
+   "ours": 28.66
+  },
+  "underscores": {
+   "kobak": 13.77,
+   "ours": 13.88
+  },
+  "showcasing": {
+   "kobak": 10.67,
+   "ours": 10.33
+  },
+  "meticulously": {
+   "kobak": 10.43,
+   "ours": 10.4
+  },
+  "intricate": {
+   "kobak": 7.39,
+   "ours": 7.47
+  },
+  "notably": {
+   "kobak": 2.63,
+   "ours": 2.63
+  },
+  "crucial": {
+   "kobak": 2.11,
+   "ours": 2.13
+  }
+ },
+ "bound_2024": {
+  "common": 0.1325,
+  "rare": 0.1353,
+  "mean": 0.1339,
+  "paper": {
+   "common": 0.134,
+   "rare": 0.136,
+   "mean": 0.135
+  }
+ }
+}

@@ -1,0 +1,29 @@
+# words 1-400 of the list sorted by peak excess ratio; unlisted words are content nouns
+o: designretrospective thejns importancethe importancethis objectivesto methodsthis resultsamong resultsof methodsa conclusionsour conclusionthe methodswe conclusionsthe conclusionsthis objectivethis resultsthe backgroundthe resultsa conclusionthis objectiveto methodsthe methodsin purposeto resultsthere resultsin resultswe objectivewe objectivethe bagi mathrm
+s/v: reframes redefines excelling decouples reshapes synthesises excelled nominate remodels conceptualizes boasting establishes reshape governs predominating organizes interpreted reshaping sustains enforces amplifies constrains predominated synergizing governed obscuring redefining linking orchestrates synergizes redirecting erode reframe preserves remain heightens supporting captures compromises reflecting precludes constrain overlooks resolves reshaped plateauing distinguishes balances drives amplifying stabilizes identifies translating accommodates decoupled automates intensifying tunes suppresses transcends converged govern compromising preclude impairing retains reconfigure reinforcing reconstructs optimizes unifies engages rebalancing bridging preserved charted aligned restores complicate adjusts compromise peaking destabilizes driven reconciling redirect diverges confirming reorganize distort warrant
+s/a: testable underrecognized scalable cautious unverified unvalidated fragmented unproven pending transferable constrained mechanistic imprecise standalone unrecognized tiered modest unresolved actionable translatable principled measurable steepest interchangeable grounded complementary unifying interconnected reproducible recoverable strongest marked operational unconfirmed unrecognised underappreciated attuned replicable generalizable sustained persistent misaligned inconsistent
+s/r: insufficiently adeptly cautiously incompletely crucially modestly inconsistently directionally responsibly operationally nominally methodologically consistently genuinely markedly fundamentally merely collectively rather progressively substantially
+s/n: plausibility roadmap generalizability confirmation tiers vulnerabilities refinements optimism realism blueprint gains paradox refinement disconnect shifts frameworks scalability realities cornerstone inefficiencies readiness stakes
+s/p: beyond
+m/v: remodeled remodel reprograms reprogram harmonised harmonized standardizes standardising prioritises prioritising prioritise
+m/n: reassessment workflows workflow oversight reprogramming remodeling grounding restructuring timelines interpretability tractability accountability standardization prioritization fidelity
+m/a: coordinated interpretable tractable durable
+c/v: benchmarked stratifies underperformed
+c/a: immunometabolic agentic deployable neuroimmune prespecified nanotherapeutic microenvironmental adjunctive predefined exploratory neurodivergent monotonic ferroptotic translational protocolized neuromodulatory individualized multidomain mechanobiological learnable individualised immortal glymphatic operando microphysiological multimodal epitranscriptomic nominal interfacial conversational wartime underpowered parsimonious penalized reparative procedural
+c/r: diagnostically narratively descriptively anatomically
+! bagi: Indonesian/Malay word ("for") in abstracts tagged English
+! mathrm: LaTeX markup left in abstracts
+! designretrospective: section heading run into the next word ("DESIGN" + "Retrospective"); the same for every other "o" word built from a heading (importance, objective, methods, results, conclusion, background, purpose)
+! thejns: journal tag in Journal of Neurosurgery abstracts
+! remodel: tissue and chromatin remodelling is a biological term; also used generally ("remodels the landscape")
+! reprogram: cellular reprogramming is a term; also general ("reprograms metabolism")
+! harmonised: data harmonisation is a methods term; also general
+! interpretable: interpretable machine learning is a topic; also general
+! tractable: drug tractability is a term; also general
+! durable: durable response is an oncology term; also general
+! fidelity: implementation fidelity is a term; also general
+! coordinated: coordinated care is a term; also general
+! benchmarked: machine-learning comparison, as Kobak et al. label "outperforming"
+! exploratory: names an analysis type
+! nominate: "nominate candidate genes"
+! translational: names a research field

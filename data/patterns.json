@@ -1,0 +1,231 @@
+{
+ "studies": {
+  "reinhart2025": {
+   "cite": "Reinhart, A., Markey, B., Laudenbach, M., Pantusen, K., Yurko, R., Weinberg, G., & Brown, D. W. (2025). Do LLMs write like humans? Variation in grammatical and rhetorical styles. PNAS, 122(8), e2422455122.",
+   "url": "https://arxiv.org/abs/2410.16107",
+   "corpus": "12,000 human English texts across genres; models continue each text for about 500 words",
+   "method": "Rates of 66 Biber grammatical features, model text against the human continuation",
+   "independent_of": []
+  },
+  "herbold2023": {
+   "cite": "Herbold, S., Hautli-Janisz, A., Heuer, U., Kikteva, Z., & Trautsch, A. (2023). A large-scale comparison of human-written versus ChatGPT-generated essays. Scientific Reports, 13, 18617.",
+   "url": "https://doi.org/10.1038/s41598-023-45644-9",
+   "corpus": "Argumentative essays by students and by ChatGPT-3.5 and GPT-4 on the same prompts",
+   "method": "Linguistic features (nominalizations, discourse and epistemic markers, sentence complexity) compared across groups",
+   "independent_of": []
+  },
+  "desaire2023": {
+   "cite": "Desaire, H., Chua, A. E., Isom, M., Jarosova, R., & Hua, D. (2023). Distinguishing academic science writing from humans or ChatGPT with over 99% accuracy using off-the-shelf machine learning tools. Cell Reports Physical Science, 4(6), 101426.",
+   "url": "https://doi.org/10.1016/j.xcrp.2023.101426",
+   "corpus": "Science Perspectives articles and ChatGPT-3.5 versions on the same topics",
+   "method": "Paragraph-level features, including the standard deviation of sentence length and counts of sentences under 11 or over 34 words",
+   "independent_of": []
+  },
+  "munozortiz2024": {
+   "cite": "Muñoz-Ortiz, A., Gómez-Rodríguez, C., & Vilares, D. (2024). Contrasting linguistic patterns in human and LLM-generated news text. Artificial Intelligence Review, 57, 265.",
+   "url": "https://arxiv.org/abs/2308.09067",
+   "corpus": "New York Times articles and continuations by six base LLMs",
+   "method": "Distributions of sentence length, vocabulary, syntax and other features",
+   "independent_of": []
+  },
+  "milicka2026": {
+   "cite": "Milička, J., Marklová, A., & Cvrček, V. (2026). AI Brown and AI Koditex: LLM-generated corpora comparable to human-written corpora of English and Czech texts. Language Resources and Evaluation, 60, 77.",
+   "url": "https://arxiv.org/abs/2509.22996",
+   "corpus": "AI Brown, an LLM-generated corpus built to match the Brown family of English corpora, against BE21 (British English, 2021)",
+   "method": "Frequency per million words",
+   "independent_of": []
+  },
+  "liu2025": {
+   "cite": "Liu, W., & Liu, X. (2025). A comparative analysis of syntactic complexity in argumentative essays from rhetorical perspective: ChatGPT vs. English native speakers. PLOS ONE, 20(8), e0329410.",
+   "url": "https://doi.org/10.1371/journal.pone.0329410",
+   "corpus": "73 argumentative essays by US students (ICNALE) and 73 by GPT-4o mini on the same prompt and length",
+   "method": "Lu's 14 syntactic complexity measures, by rhetorical stage; Mann-Whitney tests",
+   "independent_of": []
+  },
+  "freeburg2026": {
+   "cite": "Freeburg, E. M. (2026). The Last Fingerprint: How Markdown Training Shapes LLM Prose. arXiv:2603.27006.",
+   "url": "https://arxiv.org/abs/2603.27006",
+   "corpus": "12 instruction-tuned models writing 1,000-word essays on ten topics; 8 published human articles (57,232 words) as reference",
+   "method": "Em dashes (U+2014) per 1,000 words",
+   "independent_of": []
+  },
+  "resende2026": {
+   "cite": "Resende, N., & Castilho, S. (2026). The Style of Machines: A Stylometric Study of LLM Generation and Translation. Proceedings of the First Workshop on Style in GenAI-Translated Content (StyGenAI), 57-65.",
+   "url": "https://aclanthology.org/2026.stygenai-1.5/",
+   "corpus": "12 short stories: one human author and GPT-4o per language (English, Brazilian Portuguese, Spanish), plus translations",
+   "method": "Sentence length and punctuation rates per 1,000 words",
+   "independent_of": []
+  },
+  "czuma2026a": {
+   "cite": "Czuma, P. (2026). Em-ergence of the em-dash: a population-level rise in em-dash frequency in medRxiv preprints at the dawn of the large-language-model era. arXiv:2606.29540.",
+   "url": "https://arxiv.org/abs/2606.29540",
+   "corpus": "Discussion sections of 69,632 medRxiv preprints, 2020-2025 (pre-registered, OSF HFT8C)",
+   "method": "Share of documents with at least one em dash, before and after ChatGPT's release",
+   "independent_of": []
+  },
+  "czuma2026b": {
+   "cite": "Czuma, P. (2026). The em-dash em-beds in Congress: A population-level rise in em-dash frequency in U.S. congressional press releases at the dawn of the large-language-model era, 2021-2025. arXiv:2608.05889.",
+   "url": "https://arxiv.org/abs/2608.05889",
+   "corpus": "146,239 press releases by members of the US Congress, 2021-2025 (pre-registered, OSF u5ney)",
+   "method": "Em dashes per 1,000 characters and share of releases with one",
+   "independent_of": []
+  },
+  "paech2025": {
+   "cite": "Paech, S., Roush, A., Goldfeder, J., & Shwartz-Ziv, R. (2025). Antislop: A Comprehensive Framework for Identifying and Eliminating Repetitive Patterns in Language Models. arXiv:2510.15061.",
+   "url": "https://arxiv.org/abs/2510.15061",
+   "corpus": "Creative-writing outputs of 67 models; human baselines from wordfreq, Reddit creative writing and Project Gutenberg",
+   "method": "Over-represented words, n-grams and constructions against the human baselines",
+   "independent_of": []
+  },
+  "zamaraeva2026": {
+   "cite": "Zamaraeva, O., Gude, A., Santos-Ríos, R., & Gómez-Rodríguez, C. (2026). I would rather quit NLP than read another paper like this: The rise of antithesis in NLP papers. arXiv:2610.10092.",
+   "url": "https://arxiv.org/abs/2610.10092",
+   "corpus": "4,744 ACL 2019 papers, 1,821 ACL-style arXiv papers from 2026, and papers written by GPT models from the same titles and abstracts",
+   "method": "Regular-expression counts of antithesis constructions per 1,000 words",
+   "independent_of": []
+  }
+ },
+ "patterns": {
+  "participle": {
+   "matcher": true,
+   "tier": "B",
+   "direction": "more",
+   "studies": [
+    "reinhart2025"
+   ],
+   "ratio": 5.3,
+   "name": "Present participial clause after a comma (\", highlighting the need for\")",
+   "finding": "GPT-4o 5.3 times the human rate, GPT-4o Mini 4.8, Llama 3 Instruct 2.2 to 2.6; Llama 3 base about 1, so it comes with instruction tuning (Reinhart et al. 2025, arXiv v1 appendix table 3; human rate 1.7 per 1,000 tokens)."
+  },
+  "testament": {
+   "matcher": true,
+   "tier": "B",
+   "direction": "more",
+   "studies": [
+    "milicka2026"
+   ],
+   "ratio": null,
+   "name": "\"testament to\"",
+   "finding": "222 per million words in AI Brown, 7 in BE21 (British English, 2021); \"a testament to the\" 163 against 0. Mostly from instruction-tuned models, rare or absent in base models."
+  },
+  "nominalization": {
+   "matcher": false,
+   "tier": "A",
+   "direction": "more",
+   "studies": [
+    "reinhart2025",
+    "herbold2023"
+   ],
+   "ratio": 2.1,
+   "name": "Nominalizations (-tion, -ment, -ness, -ity nouns)",
+   "finding": "Reinhart et al.: GPT-4o 2.1 times the human rate, GPT-4o Mini 2.1, Llama 3 Instruct 1.5. Herbold et al. (student argumentative essays): students 1.06, ChatGPT-3.5 1.56, GPT-4 1.73. The size differs by corpus; the direction agrees."
+  },
+  "phrasal_coordination": {
+   "matcher": false,
+   "tier": "A",
+   "direction": "more",
+   "studies": [
+    "reinhart2025",
+    "liu2025"
+   ],
+   "ratio": 1.9,
+   "name": "Phrasal coordination (\"A and B\" joining words or phrases)",
+   "finding": "Reinhart et al.: GPT-4o 1.9 times, GPT-4o Mini 1.4, Llama 3 Instruct 1.7 to 1.9. Liu & Liu: GPT-4o mini preferred coordination at every rhetorical stage of student-style essays. Clausal coordination goes the other way for GPT models (about 0.6 times)."
+  },
+  "stance": {
+   "matcher": false,
+   "tier": "A",
+   "direction": "fewer",
+   "studies": [
+    "reinhart2025",
+    "herbold2023"
+   ],
+   "ratio": 0.6,
+   "name": "Hedges, epistemic and stance markers",
+   "finding": "Fewer, not more. Reinhart et al.: hedges 63% of the human rate (GPT-4o) and 50% (Mini), amplifiers 46% and 63%, emphatics 68% and 75%. Herbold et al.: epistemic markers 0.06 (students), 0.02 (ChatGPT-3.5), 0.00 (GPT-4)."
+  },
+  "sentence_length_variation": {
+   "matcher": false,
+   "tier": "A",
+   "direction": "less",
+   "studies": [
+    "desaire2023",
+    "munozortiz2024"
+   ],
+   "ratio": null,
+   "name": "Variation in sentence length",
+   "finding": "Human sentence lengths vary more. Desaire et al.: the standard deviation of sentence length within a paragraph, and counts of sentences under 11 and over 34 words, are all higher in human science writing than in GPT-3.5's. Munoz-Ortiz et al.: base models' news sentences cluster at 10 to 30 words; human lengths spread wider. Average length shows no consistent direction across studies."
+  },
+  "that_relative": {
+   "matcher": false,
+   "tier": "B",
+   "direction": "more",
+   "studies": [
+    "reinhart2025"
+   ],
+   "ratio": 2.6,
+   "name": "\"that\" relative clauses in subject position (\"the study that shows\")",
+   "finding": "GPT-4o 2.6 times the human rate, GPT-4o Mini 3.3. This is the relative clause, not a \"that\" clause as subject."
+  },
+  "agentless_passive": {
+   "matcher": false,
+   "tier": "B",
+   "direction": "fewer",
+   "studies": [
+    "reinhart2025"
+   ],
+   "ratio": 0.53,
+   "name": "Agentless passives",
+   "finding": "GPT-4o 53% of the human rate, GPT-4o Mini 51%; Llama 3 Instruct close to human (89% to 96%). A GPT habit, not a general one."
+  }
+ },
+ "not_supported": {
+  "em_dash": {
+   "studies": [
+    "freeburg2026",
+    "resende2026",
+    "czuma2026a",
+    "czuma2026b"
+   ],
+   "claim": "The em dash is a sign of AI writing.",
+   "evidence": "Two small measurements against human text, both weak: twelve models range from 0.00 to 10.62 em dashes per 1,000 words against a human reference of 0.33 to 17.12 (Freeburg 2026; eight human articles), and one story per language (Resende & Castilho 2026). Newer models use fewer (GPT-4.1 10.62, GPT-5.4 1.43). Meanwhile human-signed documents use more: medRxiv discussions with an em dash rose from 4.2% to 11.6% after ChatGPT (Czuma 2026a), congressional press releases from about 13% to 24.8% (Czuma 2026b); both say it is not a detector."
+  },
+  "rule_of_three": {
+   "studies": [],
+   "claim": "Lists of three (\"fast, simple and reliable\") mark AI writing.",
+   "evidence": "No published study has measured it. The nearest measurement, Reinhart et al.'s phrasal coordination, counts pairs (\"A and B\")."
+  },
+  "not_x_but_y": {
+   "studies": [
+    "zamaraeva2026",
+    "paech2025"
+   ],
+   "claim": "\"It's not X, it's Y\" and \"not just X, but Y\" mark AI writing.",
+   "evidence": "In NLP papers, \"not X but Y\" moved only from 0.097 to 0.126 per 1,000 words and \"It's not X, it's Y\" was too rare to count (Zamaraeva et al. 2026). Antislop reports \"It's not X, it's Y\" 6.3 times as common as in human writing for some models in creative writing, without stating the human baseline for that figure (Paech et al. 2025). What did rise is \"rather than\", in papers written by newer GPT models (1.6 to 2.2 per 1,000 words against 0.11 in ACL 2019), not by GPT-4o."
+  },
+  "transitions": {
+   "studies": [
+    "herbold2023",
+    "reinhart2025"
+   ],
+   "claim": "AI text is full of transition words (\"Moreover\", \"Furthermore\").",
+   "evidence": "Contradicted as a general claim: GPT-4 used fewer discourse markers than students (0.36 against 0.57; ChatGPT-3.5 no different), and conjuncts were at the human rate for GPT-4o (96%) and GPT-4o Mini (110%). Single words such as \"additionally\" did rise; they are in the word list."
+  },
+  "hedging": {
+   "studies": [
+    "reinhart2025",
+    "herbold2023"
+   ],
+   "claim": "AI text hedges everything.",
+   "evidence": "The measurements go the other way: fewer hedges, epistemic and stance markers than human writing (see the stance pattern). Set phrases such as \"it is important to note\" have not been measured in a published study."
+  },
+  "average_sentence_length": {
+   "studies": [
+    "desaire2023",
+    "herbold2023"
+   ],
+   "claim": "AI writes longer (or shorter) sentences.",
+   "evidence": "No consistent direction: Desaire et al. found average length did not separate the groups; Herbold et al. found 18.6 words (students) against 20.3 and 19.6. It is the variation, not the average, that differs."
+  }
+ }
+}

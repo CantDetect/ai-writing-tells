@@ -1,0 +1,99 @@
+word,frequency,expected,ratio,gap,type,part_of_speech,annotated_by
+lstm,0.000267,0.000015,18.00,0.000252,content,noun,kobak2025
+icis,0.000392,0.000037,10.55,0.000354,content,noun,kobak2025
+adversarial,0.000315,0.000039,8.18,0.000277,content,adjective,kobak2025
+sponging,0.000485,0.000081,6.02,0.000405,content,verb,kobak2025
+embeddings,0.000150,0.000028,5.47,0.000123,content,noun,this work
+convolutional,0.002447,0.000559,4.38,0.001888,content,adjective,kobak2025
+auris,0.000139,0.000033,4.20,0.000106,content,noun,this work
+paracancerous,0.000153,0.000040,3.87,0.000114,content,adjective,kobak2025
+scrna,0.000265,0.000070,3.80,0.000195,content,noun,kobak2025
+cnns,0.000409,0.000111,3.70,0.000298,content,noun,kobak2025
+circrnas,0.000898,0.000271,3.32,0.000627,content,noun,kobak2025
+circrna,0.000682,0.000222,3.07,0.000459,content,noun,kobak2025
+radiomics,0.000471,0.000168,2.80,0.000303,content,noun,kobak2025
+encyclopedia,0.001405,0.000507,2.77,0.000898,content,noun,kobak2025
+mortar,0.000175,0.000064,2.73,0.000111,content,noun,this work
+ebscohost,0.000180,0.000066,2.73,0.000114,content,noun,kobak2025
+lowly,0.000264,0.000099,2.66,0.000165,content,adjective,kobak2025
+luad,0.000243,0.000094,2.59,0.000149,content,noun,kobak2025
+cytoscape,0.000493,0.000191,2.58,0.000302,content,noun,this work
+targetscan,0.000337,0.000131,2.56,0.000205,content,noun,this work
+cerna,0.000584,0.000228,2.56,0.000356,content,noun,kobak2025
+eskd,0.000191,0.000076,2.51,0.000115,content,noun,this work
+atac,0.000148,0.000059,2.49,0.000088,content,noun,this work
+nanocatalyst,0.000148,0.000060,2.48,0.000088,content,noun,this work
+radiomic,0.000310,0.000126,2.46,0.000184,content,adjective,this work
+wgcna,0.000303,0.000123,2.46,0.000180,content,noun,kobak2025
+regorafenib,0.000201,0.000082,2.46,0.000119,content,noun,this work
+condensates,0.000199,0.000082,2.44,0.000117,content,noun,this work
+omnibus,0.001101,0.000459,2.40,0.000642,content,adjective,kobak2025
+dolutegravir,0.000179,0.000075,2.39,0.000104,content,noun,this work
+tetramethylbenzidine,0.000177,0.000075,2.37,0.000103,content,noun,this work
+showcases,0.000132,0.000057,2.31,0.000075,style,verb,kobak2025
+timepoints,0.000475,0.000207,2.30,0.000268,content,noun,this work
+autoencoder,0.000194,0.000085,2.28,0.000109,content,noun,kobak2025
+lasso,0.000641,0.000283,2.26,0.000358,content,noun,kobak2025
+pavement,0.000192,0.000085,2.26,0.000107,content,noun,this work
+minion,0.000137,0.000061,2.25,0.000076,content,noun,this work
+ndvi,0.000257,0.000115,2.25,0.000143,content,noun,this work
+hiit,0.000245,0.000110,2.23,0.000135,content,noun,kobak2025
+cgas,0.000187,0.000085,2.21,0.000102,content,noun,this work
+microplastics,0.000527,0.000239,2.20,0.000287,content,noun,this work
+iraes,0.000234,0.000106,2.20,0.000128,content,noun,this work
+intermetallic,0.000237,0.000108,2.20,0.000129,content,adjective,this work
+generative,0.000513,0.000236,2.18,0.000277,content,adjective,this work
+vedolizumab,0.000143,0.000066,2.17,0.000077,content,noun,this work
+admet,0.000195,0.000090,2.16,0.000104,content,noun,kobak2025
+feiii,0.000151,0.000071,2.13,0.000080,content,noun,kobak2025
+pims,0.000136,0.000064,2.13,0.000072,content,noun,this work
+mxene,0.000247,0.000116,2.12,0.000130,content,noun,kobak2025
+overfitting,0.000246,0.000117,2.11,0.000129,content,noun,this work
+kyoto,0.001625,0.000774,2.10,0.000851,content,noun,this work
+valorization,0.000290,0.000139,2.09,0.000151,content,noun,this work
+hesitancy,0.000189,0.000091,2.07,0.000098,content,noun,kobak2025
+nomogram,0.000851,0.000414,2.05,0.000436,content,noun,kobak2025
+farmland,0.000293,0.000143,2.05,0.000150,content,noun,this work
+cums,0.000130,0.000064,2.04,0.000066,content,noun,this work
+innovatively,0.000138,0.000068,2.03,0.000070,style,adverb,this work
+cannabidiol,0.000363,0.000179,2.03,0.000184,content,noun,this work
+nanoprobe,0.000306,0.000151,2.03,0.000155,content,noun,this work
+transwell,0.003132,0.001559,2.01,0.001573,content,noun,kobak2025
+cscc,0.000173,0.000086,2.01,0.000087,content,noun,this work
+carbides,0.000143,0.000071,2.01,0.000072,content,noun,this work
+noteworthy,0.002186,0.001090,2.01,0.001096,style,adjective,kobak2025
+grower,0.000148,0.000074,2.00,0.000074,content,noun,this work
+deps,0.000216,0.000109,1.99,0.000108,content,noun,kobak2025
+limma,0.000178,0.000090,1.97,0.000088,content,noun,this work
+digitization,0.000146,0.000074,1.97,0.000072,content,noun,this work
+intersectional,0.000180,0.000092,1.96,0.000088,content,adjective,this work
+milligram,0.000254,0.000130,1.95,0.000124,content,noun,this work
+overpotential,0.000802,0.000412,1.95,0.000391,content,noun,kobak2025
+fake,0.000142,0.000073,1.95,0.000069,content,adjective,this work
+unmanned,0.000375,0.000193,1.95,0.000182,content,adjective,this work
+plsr,0.000154,0.000079,1.94,0.000075,content,noun,this work
+antioxidation,0.000216,0.000111,1.94,0.000105,content,noun,this work
+nanovesicles,0.000162,0.000084,1.93,0.000078,content,noun,this work
+separator,0.000277,0.000143,1.93,0.000134,content,noun,this work
+cncs,0.000168,0.000087,1.93,0.000081,content,noun,this work
+nanopore,0.000588,0.000305,1.93,0.000283,content,noun,this work
+intelligence,0.002889,0.001504,1.92,0.001385,content,noun,this work
+subthemes,0.000467,0.000244,1.92,0.000223,content,noun,this work
+mellonella,0.000229,0.000120,1.90,0.000108,content,noun,this work
+peking,0.000297,0.000158,1.89,0.000139,content,noun,this work
+dice,0.000646,0.000343,1.88,0.000303,content,noun,this work
+prospero,0.001913,0.001018,1.88,0.000895,content,noun,kobak2025
+nanosheet,0.000522,0.000278,1.88,0.000244,content,noun,kobak2025
+ferroptosis,0.000278,0.000150,1.86,0.000128,content,noun,kobak2025
+bibliometric,0.000340,0.000185,1.84,0.000155,content,noun,this work
+statement,0.003584,0.001950,1.84,0.001634,style,noun,kobak2025
+mitophagy,0.000647,0.000354,1.83,0.000293,content,noun,this work
+heterogenous,0.000767,0.000419,1.83,0.000347,content/style,adjective,kobak2025
+wanfang,0.000715,0.000401,1.78,0.000314,content,noun,kobak2025
+filler,0.000891,0.000502,1.77,0.000389,content,noun,this work
+degs,0.001881,0.001087,1.73,0.000793,content,noun,kobak2025
+indonesia,0.001086,0.000635,1.71,0.000451,content,noun,this work
+machine,0.009495,0.005715,1.66,0.003780,content,noun,this work
+thermogravimetric,0.001350,0.000819,1.65,0.000531,content,noun,this work
+sponge,0.001426,0.000866,1.65,0.000560,content,noun,this work
+were,0.599445,0.587167,1.02,0.012277,style,verb,kobak2025

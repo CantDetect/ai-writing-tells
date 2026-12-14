@@ -1,0 +1,2711 @@
+word,frequency,expected,ratio,gap,type,part_of_speech,annotated_by
+masld,0.002612,0.000001,3569.11,0.002611,content,noun,kobak2025
+deepseek,0.000768,0.000001,1048.71,0.000767,content,noun,this work
+llms,0.003254,0.000004,741.09,0.003250,content,noun,kobak2025
+genai,0.000503,0.000001,686.91,0.000502,content,noun,this work
+chatgpt,0.002079,0.000004,481.13,0.002075,content,noun,kobak2025
+designretrospective,0.000323,0.000001,441.33,0.000322,other,,this work
+thejns,0.000319,0.000001,435.21,0.000318,other,,this work
+importancethe,0.000212,0.000001,290.14,0.000212,other,,this work
+importancethis,0.000152,0.000001,207.99,0.000151,other,,this work
+disulfidptosis,0.000152,0.000001,207.99,0.000151,content,noun,this work
+bagi,0.000124,0.000001,169.54,0.000123,other,,this work
+objectivesto,0.000329,0.000006,58.22,0.000323,other,,this work
+methodsthis,0.001231,0.000022,56.16,0.001209,other,,this work
+sonnet,0.000330,0.000006,52.31,0.000324,content,noun,this work
+mamba,0.000430,0.000008,51.81,0.000422,content,noun,this work
+resultsamong,0.000418,0.000009,46.62,0.000409,other,,this work
+resultsof,0.000336,0.000008,41.71,0.000328,other,,this work
+steatotic,0.002997,0.000072,41.37,0.002925,content,adjective,kobak2025
+methodsa,0.001463,0.000036,41.14,0.001427,other,,this work
+mash,0.000935,0.000040,23.23,0.000895,content,noun,kobak2025
+conclusionsour,0.000134,0.000006,22.83,0.000128,other,,this work
+resamples,0.001203,0.000053,22.65,0.001150,content,noun,this work
+reframes,0.000757,0.000037,20.34,0.000720,style,verb,this work
+conclusionthe,0.000619,0.000031,20.05,0.000588,other,,this work
+methodswe,0.001209,0.000064,19.00,0.001146,other,,this work
+conclusionsthe,0.000544,0.000030,18.20,0.000514,other,,this work
+conclusionsthis,0.000326,0.000019,17.49,0.000307,other,,this work
+gemini,0.001344,0.000079,17.00,0.001265,content,noun,this work
+underscoring,0.014736,0.000872,16.91,0.013865,style,verb,kobak2025
+objectivethis,0.000855,0.000052,16.58,0.000803,other,,this work
+synthesizes,0.009196,0.000557,16.52,0.008639,style/content,verb,kobak2025
+resultsthe,0.001206,0.000073,16.50,0.001133,other,,this work
+hochberg,0.001637,0.000100,16.44,0.001537,content,noun,this work
+copilot,0.000299,0.000019,15.79,0.000280,content,noun,this work
+backgroundthe,0.000418,0.000027,15.54,0.000391,other,,this work
+resultsa,0.000683,0.000045,15.34,0.000639,other,,this work
+conclusionthis,0.000383,0.000026,14.98,0.000358,other,,this work
+underscores,0.015612,0.001045,14.94,0.014567,style,verb,kobak2025
+redefines,0.000315,0.000021,14.86,0.000294,style,verb,this work
+merative,0.000161,0.000012,13.79,0.000149,content,noun,this work
+benjamini,0.001632,0.000120,13.60,0.001512,content,noun,this work
+objectiveto,0.001529,0.000116,13.14,0.001413,other,,this work
+insufficiently,0.009235,0.000720,12.82,0.008515,style,adverb,this work
+methodsthe,0.000388,0.000031,12.68,0.000357,other,,this work
+excelling,0.000102,0.000008,12.63,0.000094,style,verb,this work
+bcpnn,0.000200,0.000016,12.30,0.000184,content,noun,this work
+immunometabolic,0.001223,0.000100,12.20,0.001123,content,adjective,this work
+firth,0.001437,0.000123,11.66,0.001313,content,noun,this work
+holm,0.001554,0.000133,11.65,0.001420,content,noun,this work
+aamr,0.000342,0.000030,11.58,0.000313,content,noun,this work
+gflops,0.000239,0.000021,11.42,0.000218,content,noun,this work
+underscore,0.018923,0.001725,10.97,0.017197,style,verb,kobak2025
+aamrs,0.000312,0.000029,10.92,0.000284,content,noun,this work
+methodsin,0.000403,0.000038,10.64,0.000365,other,,this work
+openai,0.000424,0.000041,10.45,0.000383,content,noun,kobak2025
+claude,0.000699,0.000068,10.31,0.000631,content,noun,this work
+llama,0.000403,0.000040,10.20,0.000363,content,noun,this work
+cautiously,0.004460,0.000438,10.19,0.004022,style,adverb,this work
+decouples,0.000569,0.000058,9.74,0.000510,style,verb,this work
+purposeto,0.000311,0.000034,9.25,0.000277,other,,this work
+reshapes,0.001460,0.000162,9.00,0.001297,style,verb,this work
+synthesises,0.001009,0.000113,8.94,0.000896,style,verb,this work
+resultsthere,0.000107,0.000012,8.68,0.000095,other,,this work
+incompletely,0.014051,0.001634,8.60,0.012418,style,adverb,this work
+underexplored,0.008653,0.001011,8.56,0.007642,style,verb,kobak2025
+integrates,0.020153,0.002356,8.55,0.017797,style,verb,kobak2025
+consolidates,0.000737,0.000089,8.33,0.000649,style,verb,kobak2025
+nominate,0.000517,0.000062,8.32,0.000455,style,verb,this work
+darts,0.000245,0.000030,8.16,0.000215,content,noun,this work
+overlooking,0.001161,0.000143,8.09,0.001017,style,verb,kobak2025
+agentic,0.000440,0.000056,7.91,0.000384,content,adjective,this work
+deployable,0.001126,0.000150,7.51,0.000976,content,adjective,this work
+refines,0.000884,0.000118,7.47,0.000766,style,verb,kobak2025
+bapc,0.000173,0.000023,7.42,0.000149,content,noun,this work
+convnext,0.000193,0.000026,7.35,0.000167,content,noun,this work
+pseudomonadota,0.000455,0.000063,7.23,0.000392,content,noun,this work
+safeguards,0.001178,0.000168,7.03,0.001011,content,noun,this work
+testable,0.002028,0.000293,6.92,0.001734,style,adjective,this work
+remodels,0.000816,0.000118,6.91,0.000698,style,verb,this work
+conceptualizes,0.000407,0.000059,6.86,0.000348,style,verb,this work
+xizang,0.000184,0.000027,6.80,0.000157,content,noun,this work
+underrecognized,0.002032,0.000301,6.75,0.001731,style,adjective,this work
+aligning,0.003568,0.000530,6.73,0.003038,style,verb,kobak2025
+mpox,0.000429,0.000066,6.55,0.000364,content,noun,kobak2025
+offering,0.031567,0.004874,6.48,0.026693,style,verb,kobak2025
+establishes,0.015274,0.002405,6.35,0.012869,style,verb,this work
+outperforming,0.007671,0.001209,6.35,0.006463,content,verb,kobak2025
+warranting,0.004320,0.000687,6.29,0.003633,style,verb,kobak2025
+prioritizes,0.001046,0.000166,6.29,0.000880,content/style,verb,kobak2025
+scalable,0.017570,0.002867,6.13,0.014703,style,adjective,this work
+reshape,0.002186,0.000361,6.06,0.001825,style,verb,this work
+reassessment,0.001767,0.000292,6.05,0.001475,content/style,noun,this work
+lecanemab,0.000185,0.000031,5.98,0.000154,content,noun,this work
+surpassing,0.002675,0.000453,5.90,0.002222,style,verb,kobak2025
+governs,0.002734,0.000464,5.89,0.002270,style,verb,this work
+predominating,0.000624,0.000106,5.88,0.000518,style,verb,this work
+excelled,0.000257,0.000044,5.86,0.000213,style,verb,this work
+organizes,0.000766,0.000132,5.78,0.000634,style,verb,this work
+interpreted,0.020068,0.003484,5.76,0.016584,style,verb,this work
+recalibration,0.000826,0.000144,5.76,0.000683,content,noun,this work
+crucially,0.004575,0.000796,5.75,0.003779,style,adverb,this work
+neuroimmune,0.001499,0.000262,5.73,0.001237,content,adjective,this work
+reframing,0.000920,0.000163,5.64,0.000757,style,verb,kobak2025
+mcqs,0.000111,0.000020,5.63,0.000092,content,noun,this work
+reshaping,0.002599,0.000467,5.56,0.002132,style,verb,this work
+exceeding,0.011222,0.002030,5.53,0.009192,style,verb,kobak2025
+harmonised,0.000480,0.000088,5.46,0.000392,content/style,verb,this work
+tngs,0.000169,0.000031,5.43,0.000138,content,noun,this work
+delineates,0.001509,0.000279,5.41,0.001230,style,verb,kobak2025
+sustains,0.001432,0.000266,5.38,0.001166,style,verb,this work
+nirsevimab,0.000152,0.000028,5.36,0.000123,content,noun,this work
+resultsin,0.000289,0.000054,5.33,0.000235,other,,this work
+cautious,0.003108,0.000584,5.32,0.002524,style,adjective,this work
+cetsa,0.000524,0.000099,5.31,0.000425,content,noun,this work
+workflows,0.007996,0.001507,5.31,0.006489,content/style,noun,this work
+prespecified,0.005394,0.001021,5.28,0.004373,content,adjective,this work
+oversight,0.002725,0.000517,5.27,0.002207,content/style,noun,this work
+nanotherapeutic,0.000530,0.000101,5.24,0.000429,content,adjective,this work
+trinetx,0.001697,0.000327,5.20,0.001371,content,noun,kobak2025
+resultswe,0.000179,0.000035,5.19,0.000145,other,,this work
+emulation,0.000516,0.000100,5.17,0.000416,style,noun,kobak2025
+microenvironmental,0.002083,0.000403,5.17,0.001680,content,adjective,this work
+unverified,0.000241,0.000047,5.15,0.000194,style,adjective,this work
+modestly,0.003515,0.000684,5.14,0.002831,style,adverb,this work
+emphasising,0.001157,0.000225,5.13,0.000932,style,verb,kobak2025
+lactylation,0.000938,0.000183,5.12,0.000754,content,noun,this work
+unvalidated,0.000425,0.000083,5.12,0.000342,style,adjective,this work
+chatbots,0.000735,0.000146,5.04,0.000589,content,noun,kobak2025
+reprograms,0.000668,0.000133,5.02,0.000535,content/style,verb,this work
+tirzepatide,0.000735,0.000147,5.00,0.000588,content,noun,kobak2025
+fragmented,0.006455,0.001291,5.00,0.005163,style,adjective,this work
+unproven,0.000692,0.000139,4.98,0.000553,style,adjective,this work
+enforces,0.000453,0.000091,4.95,0.000361,style,verb,this work
+pending,0.001921,0.000389,4.94,0.001532,style,adjective,this work
+amplifies,0.001743,0.000356,4.90,0.001387,style,verb,this work
+integrating,0.047456,0.009704,4.89,0.037753,style,verb,kobak2025
+transferable,0.002147,0.000440,4.88,0.001707,style,adjective,this work
+alongside,0.023973,0.004929,4.86,0.019044,style,preposition,kobak2025
+inconsistently,0.001573,0.000324,4.85,0.001249,style,adverb,this work
+constrains,0.001291,0.000266,4.85,0.001025,style,verb,this work
+transformative,0.004478,0.000926,4.84,0.003552,style,adjective,kobak2025
+shap,0.004842,0.001009,4.80,0.003834,content,noun,kobak2025
+highlighting,0.046146,0.009638,4.79,0.036508,style,verb,kobak2025
+fkgl,0.000157,0.000033,4.77,0.000124,content,noun,this work
+predominated,0.003100,0.000653,4.75,0.002446,style,verb,this work
+directionally,0.001472,0.000311,4.74,0.001161,style,adverb,this work
+resampling,0.001413,0.000299,4.73,0.001114,content,noun,this work
+constrained,0.014699,0.003114,4.72,0.011585,style,adjective,this work
+advancing,0.012729,0.002706,4.70,0.010022,style,verb,kobak2025
+responsibly,0.000208,0.000045,4.66,0.000163,style,adverb,this work
+foundational,0.004790,0.001036,4.62,0.003754,style,adjective,kobak2025
+synergizing,0.000295,0.000064,4.59,0.000231,style,verb,this work
+encompassing,0.008310,0.001812,4.59,0.006498,style,verb,kobak2025
+governed,0.006116,0.001335,4.58,0.004782,style,verb,this work
+operationally,0.001140,0.000249,4.58,0.000891,style,adverb,this work
+diagnostically,0.001196,0.000261,4.58,0.000935,content,adverb,this work
+adjunctive,0.006483,0.001419,4.57,0.005064,content,adjective,this work
+inadequately,0.002464,0.000543,4.54,0.001921,style,adverb,kobak2025
+narratively,0.002771,0.000612,4.53,0.002159,content,adverb,this work
+mmae,0.000172,0.000038,4.52,0.000134,content,noun,this work
+mechanistic,0.039948,0.008847,4.52,0.031101,style,adjective,this work
+flesch,0.000386,0.000086,4.51,0.000301,content,noun,kobak2025
+enabling,0.038080,0.008443,4.51,0.029637,style,verb,kobak2025
+attains,0.000636,0.000141,4.51,0.000495,style,verb,kobak2025
+bootstrap,0.006216,0.001391,4.47,0.004825,content,noun,this work
+steiger,0.000102,0.000023,4.44,0.000079,content,noun,this work
+aspr,0.000187,0.000042,4.44,0.000145,content,noun,this work
+emphasizing,0.012695,0.002860,4.44,0.009836,style,verb,kobak2025
+readouts,0.001620,0.000366,4.43,0.001254,content,noun,this work
+imprecise,0.001444,0.000326,4.42,0.001117,style,adjective,this work
+prioritize,0.007976,0.001811,4.40,0.006165,content/style,verb,kobak2025
+plausibility,0.001336,0.000304,4.40,0.001032,style,noun,this work
+obscuring,0.000531,0.000121,4.40,0.000410,style,verb,this work
+adjuncts,0.001132,0.000258,4.38,0.000874,content,noun,this work
+freeman,0.000320,0.000073,4.37,0.000247,content,noun,this work
+broader,0.023036,0.005281,4.36,0.017755,style,adjective,kobak2025
+actinomycetota,0.000256,0.000059,4.32,0.000197,content,noun,this work
+reliance,0.007617,0.001769,4.31,0.005848,content/style,noun,kobak2025
+roadmap,0.002740,0.000638,4.29,0.002102,style,noun,this work
+redefining,0.000605,0.000141,4.28,0.000464,style,verb,this work
+yielding,0.013566,0.003174,4.27,0.010392,style,verb,kobak2025
+meddra,0.000203,0.000048,4.26,0.000156,content,noun,this work
+linking,0.020452,0.004827,4.24,0.015624,style,verb,this work
+refine,0.006864,0.001626,4.22,0.005237,style,verb,kobak2025
+standalone,0.002435,0.000577,4.22,0.001858,style,adjective,this work
+egdr,0.000111,0.000026,4.22,0.000084,content,noun,this work
+unrecognized,0.003725,0.000884,4.21,0.002841,style,adjective,this work
+standardizes,0.000205,0.000049,4.21,0.000157,content/style,verb,this work
+escalating,0.002329,0.000553,4.21,0.001775,style,verb,kobak2025
+detr,0.000177,0.000042,4.19,0.000135,content,noun,this work
+preserving,0.014925,0.003559,4.19,0.011366,style,verb,kobak2025
+tiered,0.001338,0.000320,4.18,0.001018,style,adjective,this work
+disrupts,0.005494,0.001316,4.17,0.004178,style,verb,kobak2025
+baselines,0.003015,0.000726,4.15,0.002289,content,noun,this work
+modest,0.012760,0.003072,4.15,0.009688,style,adjective,this work
+stratification,0.025281,0.006091,4.15,0.019190,content,noun,this work
+objectivewe,0.000142,0.000034,4.14,0.000108,other,,this work
+nominally,0.000871,0.000212,4.12,0.000660,style,adverb,this work
+benchmarked,0.001774,0.000431,4.11,0.001343,content,verb,this work
+unresolved,0.004811,0.001174,4.10,0.003637,style,adjective,this work
+permanova,0.000558,0.000136,4.09,0.000422,content,noun,this work
+orchestrates,0.001034,0.000254,4.08,0.000780,style,verb,this work
+methodologically,0.001184,0.000291,4.07,0.000893,style,adverb,this work
+synergizes,0.000537,0.000132,4.07,0.000405,style,verb,this work
+auprc,0.000437,0.000108,4.07,0.000330,content,noun,this work
+elevates,0.001201,0.000298,4.03,0.000903,style,verb,kobak2025
+governing,0.007628,0.001892,4.03,0.005736,content,noun,kobak2025
+predefined,0.008186,0.002031,4.03,0.006155,content,adjective,this work
+erode,0.000297,0.000074,4.02,0.000223,style,verb,this work
+redirecting,0.000420,0.000105,4.02,0.000316,style,verb,this work
+stratifies,0.000375,0.000093,4.01,0.000281,content,verb,this work
+attribution,0.002212,0.000553,4.00,0.001659,content,noun,this work
+reframe,0.000378,0.000095,4.00,0.000283,style,verb,this work
+bacillota,0.000353,0.000088,3.99,0.000265,content,noun,this work
+kincaid,0.000316,0.000079,3.99,0.000237,content,noun,this work
+preserves,0.003710,0.000933,3.98,0.002777,style,verb,this work
+faricimab,0.000184,0.000046,3.97,0.000137,content,noun,this work
+coordinated,0.014720,0.003707,3.97,0.011013,content/style,adjective,this work
+prioritizing,0.003314,0.000835,3.97,0.002479,content/style,verb,kobak2025
+spanning,0.009603,0.002425,3.96,0.007178,style,verb,kobak2025
+incretin,0.000658,0.000166,3.96,0.000491,content,noun,this work
+separability,0.000393,0.000100,3.95,0.000294,content,noun,this work
+comparability,0.002526,0.000640,3.95,0.001887,content,noun,this work
+actionable,0.006823,0.001730,3.94,0.005093,style,adjective,this work
+redistribution,0.003344,0.000848,3.94,0.002496,content,noun,this work
+gaza,0.000204,0.000052,3.93,0.000152,content,noun,this work
+aligns,0.002602,0.000664,3.92,0.001938,style,verb,kobak2025
+desolvation,0.000409,0.000105,3.91,0.000305,content,noun,this work
+translatable,0.000972,0.000249,3.91,0.000723,style,adjective,this work
+interpretable,0.007248,0.001858,3.90,0.005390,content/style,adjective,this work
+descriptively,0.004727,0.001216,3.89,0.003511,content,adverb,this work
+exceptionally,0.003744,0.000965,3.88,0.002778,style,adverb,kobak2025
+principled,0.000619,0.000160,3.87,0.000459,style,adjective,this work
+pqtl,0.000177,0.000046,3.86,0.000131,content,noun,this work
+cliff,0.000212,0.000055,3.86,0.000157,content,noun,this work
+consistently,0.032979,0.008558,3.85,0.024421,style,adverb,this work
+brier,0.001728,0.000450,3.84,0.001278,content,noun,kobak2025
+lora,0.000215,0.000056,3.83,0.000159,content,noun,this work
+arnold,0.000213,0.000056,3.83,0.000157,content,noun,this work
+hallucination,0.000378,0.000099,3.83,0.000279,content,noun,this work
+overlook,0.001368,0.000360,3.80,0.001008,style,verb,kobak2025
+remain,0.120936,0.031850,3.80,0.089087,style,verb,this work
+pioneers,0.000381,0.000100,3.80,0.000280,style,noun,kobak2025
+interpretability,0.006573,0.001735,3.79,0.004838,content/style,noun,this work
+genuinely,0.000341,0.000090,3.79,0.000251,style,adverb,this work
+timelines,0.000874,0.000233,3.75,0.000641,content/style,noun,this work
+supporting,0.050374,0.013453,3.74,0.036921,style,verb,this work
+necessitating,0.005486,0.001474,3.72,0.004012,style,verb,kobak2025
+captures,0.005053,0.001362,3.71,0.003692,style,verb,this work
+markedly,0.027442,0.007399,3.71,0.020043,style,adverb,this work
+exploratory,0.031842,0.008590,3.71,0.023252,content,adjective,this work
+prioritises,0.000157,0.000042,3.71,0.000115,content/style,verb,this work
+compromises,0.002200,0.000594,3.70,0.001605,style,verb,this work
+reflecting,0.016564,0.004475,3.70,0.012088,style,verb,this work
+precludes,0.001050,0.000284,3.70,0.000766,style,verb,this work
+evaluates,0.013095,0.003544,3.70,0.009551,style,verb,kobak2025
+neurodivergent,0.000166,0.000045,3.69,0.000121,content,adjective,this work
+tractability,0.000248,0.000067,3.69,0.000181,content/style,noun,this work
+measurable,0.006016,0.001633,3.68,0.004383,style,adjective,this work
+formidable,0.001438,0.000391,3.68,0.001047,style,adjective,kobak2025
+monotonic,0.001416,0.000386,3.66,0.001030,content,adjective,this work
+steepest,0.000377,0.000103,3.66,0.000274,style,adjective,this work
+constrain,0.002249,0.000616,3.65,0.001633,style,verb,this work
+fundamentally,0.004135,0.001132,3.65,0.003003,style,adverb,this work
+overlooks,0.000361,0.000099,3.64,0.000262,style,verb,this work
+mitigates,0.003645,0.001002,3.64,0.002643,content,verb,kobak2025
+reprogramming,0.009375,0.002584,3.63,0.006791,content/style,noun,this work
+pfdr,0.000244,0.000067,3.62,0.000176,content,noun,this work
+resolves,0.001380,0.000381,3.62,0.000998,style,verb,this work
+reshaped,0.001914,0.000530,3.61,0.001383,style,verb,this work
+splits,0.000690,0.000192,3.60,0.000498,content,noun,this work
+interchangeable,0.000917,0.000255,3.59,0.000662,style,adjective,this work
+ferroptotic,0.001014,0.000283,3.59,0.000732,content,adjective,this work
+plateauing,0.000210,0.000059,3.58,0.000151,style,verb,this work
+remodeled,0.000804,0.000227,3.54,0.000577,content/style,verb,this work
+distinguishes,0.002135,0.000603,3.54,0.001532,style,verb,this work
+proteostasis,0.001398,0.000395,3.54,0.001003,content,noun,this work
+stakes,0.000757,0.000215,3.52,0.000542,style,noun,this work
+harmonized,0.002342,0.000666,3.52,0.001675,content/style,verb,this work
+warrant,0.007439,0.002128,3.50,0.005311,style,verb,this work
+balances,0.001193,0.000342,3.49,0.000852,style,verb,this work
+panoptosis,0.000356,0.000102,3.49,0.000254,content,noun,this work
+inflammaging,0.000392,0.000113,3.48,0.000279,content,noun,this work
+tokens,0.000398,0.000115,3.47,0.000284,content,noun,this work
+drives,0.008216,0.002392,3.43,0.005824,style,verb,this work
+translational,0.020709,0.006056,3.42,0.014653,content,adjective,this work
+standardising,0.000198,0.000058,3.42,0.000140,content/style,verb,this work
+prioritising,0.000590,0.000173,3.42,0.000418,content/style,verb,this work
+heightens,0.000195,0.000057,3.42,0.000138,style,verb,this work
+cellchat,0.000411,0.000120,3.42,0.000291,content,noun,this work
+amplifying,0.002275,0.000666,3.42,0.001609,style,verb,this work
+perplexity,0.000179,0.000052,3.41,0.000127,content,noun,this work
+stabilizes,0.002647,0.000777,3.41,0.001870,style,verb,this work
+thresholds,0.014459,0.004246,3.41,0.010212,content,noun,this work
+generalizability,0.005727,0.001682,3.40,0.004044,style,noun,this work
+emerges,0.004274,0.001256,3.40,0.003018,style,verb,kobak2025
+fosters,0.000906,0.000267,3.39,0.000639,style,verb,kobak2025
+exclusions,0.000863,0.000256,3.37,0.000607,content,noun,this work
+anatomically,0.002517,0.000748,3.36,0.001769,content,adverb,this work
+grounded,0.007542,0.002245,3.36,0.005297,style,adjective,this work
+chatbot,0.000618,0.000184,3.36,0.000434,content,noun,kobak2025
+remodel,0.001169,0.000349,3.35,0.000820,content/style,verb,this work
+refining,0.002530,0.000755,3.35,0.001775,style,verb,kobak2025
+identifies,0.015666,0.004675,3.35,0.010991,style,verb,this work
+strata,0.002422,0.000725,3.34,0.001697,content,noun,this work
+translating,0.003411,0.001022,3.34,0.002389,style,verb,this work
+grounding,0.000660,0.000198,3.33,0.000462,content/style,noun,this work
+accommodates,0.000585,0.000176,3.33,0.000410,style,verb,this work
+acmg,0.000519,0.000156,3.33,0.000363,content,noun,this work
+decoupled,0.000986,0.000296,3.33,0.000689,style,verb,this work
+liabilities,0.000336,0.000101,3.32,0.000235,content,noun,this work
+automates,0.000228,0.000069,3.32,0.000160,style,verb,this work
+bsabs,0.000155,0.000047,3.32,0.000109,content,noun,this work
+complementary,0.022910,0.006904,3.32,0.016005,style,adjective,this work
+prompting,0.003409,0.001028,3.32,0.002381,content/style,verb,kobak2025
+remodeling,0.020660,0.006233,3.31,0.014426,content/style,noun,this work
+manufacturability,0.000327,0.000099,3.30,0.000228,content,noun,this work
+shrinker,0.000127,0.000039,3.30,0.000089,content,noun,this work
+exceedance,0.000243,0.000074,3.29,0.000169,content,noun,this work
+predominantly,0.027958,0.008506,3.29,0.019452,style,adverb,kobak2025
+unifying,0.001398,0.000426,3.28,0.000972,style,adjective,this work
+intensifying,0.000968,0.000295,3.28,0.000673,style,verb,this work
+tunes,0.000663,0.000202,3.28,0.000460,style,verb,this work
+bailout,0.000285,0.000087,3.28,0.000198,content,noun,this work
+suppresses,0.008377,0.002560,3.27,0.005817,style,verb,this work
+reprogram,0.000996,0.000304,3.27,0.000691,content/style,verb,this work
+interconnected,0.005469,0.001672,3.27,0.003796,style,adjective,this work
+concurrently,0.007295,0.002231,3.27,0.005063,content/style,adverb,kobak2025
+profiling,0.023388,0.007162,3.27,0.016226,content,noun,this work
+restructuring,0.001392,0.000427,3.26,0.000966,content/style,noun,this work
+across,0.222268,0.068277,3.26,0.153991,style,preposition,kobak2025
+confirmation,0.009909,0.003045,3.25,0.006865,style,noun,this work
+tractable,0.001382,0.000425,3.25,0.000957,content/style,adjective,this work
+protocolized,0.000288,0.000089,3.25,0.000199,content,adjective,this work
+permutation,0.001440,0.000444,3.25,0.000997,content,noun,this work
+cinema,0.000266,0.000082,3.24,0.000184,content,noun,this work
+reproducible,0.010465,0.003228,3.24,0.007238,style,adjective,this work
+tiers,0.000631,0.000195,3.24,0.000436,style,noun,this work
+heightened,0.005811,0.001795,3.24,0.004016,style,adjective,kobak2025
+multicollinearity,0.000495,0.000153,3.24,0.000342,content,noun,this work
+pronounced,0.021577,0.006686,3.23,0.014891,style,adjective,kobak2025
+workflow,0.012214,0.003786,3.23,0.008429,content/style,noun,this work
+transcends,0.000193,0.000060,3.22,0.000133,style,verb,this work
+vulnerabilities,0.003470,0.001081,3.21,0.002390,style,noun,this work
+recoverable,0.000519,0.000162,3.21,0.000358,style,adjective,this work
+faers,0.000781,0.000243,3.21,0.000538,content,noun,kobak2025
+exhibiting,0.014170,0.004417,3.21,0.009754,style,verb,kobak2025
+neuromodulatory,0.000763,0.000238,3.21,0.000525,content,adjective,this work
+converged,0.001191,0.000372,3.20,0.000819,style,verb,this work
+merely,0.002900,0.000905,3.20,0.001995,style,adverb,this work
+standardizing,0.001297,0.000406,3.19,0.000891,style/content,verb,kobak2025
+multidomain,0.000725,0.000227,3.19,0.000498,content,adjective,this work
+govern,0.003402,0.001066,3.19,0.002336,style,verb,this work
+offers,0.043466,0.013635,3.19,0.029831,style,verb,kobak2025
+individualized,0.017417,0.005464,3.19,0.011953,content,adjective,this work
+leveraging,0.009401,0.002952,3.18,0.006449,style,verb,kobak2025
+particularly,0.119249,0.037456,3.18,0.081793,style,adverb,kobak2025
+refinements,0.000938,0.000295,3.18,0.000643,style,noun,this work
+strongest,0.016645,0.005238,3.18,0.011407,style,adjective,this work
+preclude,0.001637,0.000517,3.16,0.001119,style,verb,this work
+enhances,0.023817,0.007533,3.16,0.016284,style,verb,kobak2025
+compromising,0.005440,0.001722,3.16,0.003719,style,verb,this work
+hubs,0.001728,0.000547,3.16,0.001181,content,noun,this work
+marked,0.021980,0.006958,3.16,0.015022,style,adjective,this work
+optimism,0.001805,0.000572,3.16,0.001233,style,noun,this work
+complicating,0.001777,0.000564,3.15,0.001214,style,verb,kobak2025
+onboarding,0.000247,0.000078,3.15,0.000169,content,noun,this work
+mechanobiological,0.000277,0.000088,3.15,0.000189,content,adjective,this work
+retains,0.002449,0.000777,3.15,0.001672,style,verb,this work
+priors,0.001293,0.000411,3.15,0.000883,content,noun,this work
+impairing,0.003163,0.001006,3.15,0.002157,style,verb,this work
+clarke,0.001027,0.000327,3.14,0.000701,content,noun,this work
+struggle,0.002966,0.000945,3.14,0.002021,style,verb,kobak2025
+interchangeability,0.000267,0.000085,3.14,0.000182,content,noun,this work
+realism,0.000780,0.000249,3.13,0.000531,style,noun,this work
+reconfigure,0.000227,0.000072,3.13,0.000155,style,verb,this work
+equivalence,0.002404,0.000768,3.13,0.001637,content,noun,this work
+prioritise,0.001415,0.000452,3.13,0.000963,content/style,verb,this work
+operational,0.011803,0.003771,3.13,0.008032,style,adjective,this work
+defenses,0.002247,0.000718,3.13,0.001529,content,noun,this work
+collectively,0.027088,0.008663,3.13,0.018424,style,adverb,this work
+pharmacovigilance,0.001166,0.000373,3.12,0.000793,content,noun,this work
+reinforcing,0.004132,0.001326,3.12,0.002807,style,verb,this work
+reconstructs,0.000809,0.000260,3.12,0.000549,style,verb,this work
+optimizes,0.001883,0.000604,3.11,0.001278,style,verb,this work
+rather,0.052406,0.016825,3.11,0.035581,style,adverb,this work
+leverages,0.003535,0.001136,3.11,0.002399,style,verb,kobak2025
+objectivethe,0.000280,0.000090,3.11,0.000190,other,,this work
+unconfirmed,0.000345,0.000111,3.10,0.000234,style,adjective,this work
+immunometabolism,0.000338,0.000109,3.10,0.000229,content,noun,this work
+exceptional,0.007408,0.002388,3.10,0.005020,style,adjective,kobak2025
+durable,0.008534,0.002752,3.10,0.005782,content/style,adjective,this work
+learnable,0.000622,0.000201,3.10,0.000421,content,adjective,this work
+deployment,0.008168,0.002637,3.10,0.005530,content,noun,this work
+unifies,0.000441,0.000142,3.10,0.000298,style,verb,this work
+accountability,0.002449,0.000791,3.10,0.001658,content/style,noun,this work
+blueprint,0.001160,0.000375,3.09,0.000785,style,noun,this work
+nanoconfinement,0.000185,0.000060,3.09,0.000125,content,noun,this work
+beyond,0.039355,0.012752,3.09,0.026603,style,preposition,this work
+rubric,0.000471,0.000153,3.08,0.000318,content,noun,this work
+benchmarks,0.004129,0.001341,3.08,0.002788,content,noun,this work
+engages,0.001322,0.000430,3.08,0.000892,style,verb,this work
+unrecognised,0.000261,0.000085,3.07,0.000176,style,adjective,this work
+excels,0.000218,0.000071,3.07,0.000147,style,verb,kobak2025
+engager,0.000186,0.000061,3.06,0.000125,content,noun,this work
+misclassification,0.001268,0.000415,3.05,0.000853,content,noun,this work
+progressively,0.007613,0.002496,3.05,0.005117,style,adverb,this work
+individualised,0.001607,0.000527,3.05,0.001080,content,adjective,this work
+rebalancing,0.000369,0.000121,3.05,0.000248,style,verb,this work
+incorporating,0.025239,0.008292,3.04,0.016948,style,verb,kobak2025
+gains,0.007838,0.002576,3.04,0.005261,style,noun,this work
+remains,0.184418,0.060637,3.04,0.123781,style,verb,kobak2025
+immortal,0.000278,0.000091,3.03,0.000186,content,adjective,this work
+charted,0.000740,0.000244,3.03,0.000496,style,verb,this work
+bridging,0.005641,0.001862,3.03,0.003779,style,verb,this work
+underappreciated,0.001020,0.000337,3.03,0.000683,style,adjective,this work
+outlines,0.005237,0.001729,3.03,0.003508,style,verb,kobak2025
+preserved,0.014956,0.004940,3.03,0.010016,style,verb,this work
+emerged,0.044297,0.014648,3.02,0.029648,style,verb,kobak2025
+architectures,0.008454,0.002797,3.02,0.005657,content,noun,this work
+demonstrating,0.026982,0.008928,3.02,0.018053,style,verb,kobak2025
+attuned,0.000237,0.000078,3.02,0.000158,style,adjective,this work
+paradox,0.001694,0.000561,3.02,0.001132,style,noun,this work
+exacerbating,0.001740,0.000577,3.02,0.001163,style,verb,kobak2025
+aligned,0.009384,0.003113,3.01,0.006270,style,verb,this work
+estimand,0.000201,0.000067,3.01,0.000134,content,noun,this work
+ancova,0.001284,0.000427,3.01,0.000858,content,noun,this work
+glymphatic,0.000604,0.000201,3.01,0.000403,content,adjective,this work
+disconnect,0.000622,0.000207,3.00,0.000415,style,noun,this work
+refinement,0.005662,0.001887,3.00,0.003775,style,noun,this work
+comparator,0.003140,0.001047,3.00,0.002093,content,noun,this work
+descriptor,0.001282,0.000427,3.00,0.000854,content,noun,this work
+olink,0.000390,0.000131,2.98,0.000259,content,noun,this work
+complicates,0.001857,0.000623,2.98,0.001235,style,verb,kobak2025
+restores,0.002576,0.000864,2.98,0.001712,style,verb,this work
+shifts,0.013832,0.004639,2.98,0.009193,style,noun,this work
+replicable,0.000902,0.000303,2.98,0.000600,style,adjective,this work
+operando,0.000839,0.000282,2.98,0.000557,content,adjective,this work
+adjudication,0.000611,0.000205,2.97,0.000405,content,noun,this work
+frameworks,0.018518,0.006243,2.97,0.012274,style,noun,this work
+scalability,0.005637,0.001903,2.96,0.003735,style,noun,this work
+microphysiological,0.000247,0.000083,2.96,0.000163,content,adjective,this work
+standardization,0.006610,0.002235,2.96,0.004375,content/style,noun,this work
+complicate,0.002497,0.000845,2.96,0.001652,style,verb,this work
+substantial,0.049190,0.016650,2.95,0.032540,style,adjective,kobak2025
+generalizable,0.003034,0.001028,2.95,0.002005,style,adjective,this work
+haic,0.000110,0.000037,2.95,0.000073,content,noun,this work
+incorporates,0.005055,0.001716,2.95,0.003339,style,verb,kobak2025
+multimodal,0.015069,0.005123,2.94,0.009946,content,adjective,this work
+integration,0.043337,0.014737,2.94,0.028600,style,noun,kobak2025
+epitranscriptomic,0.000434,0.000148,2.94,0.000287,content,adjective,this work
+nominal,0.003080,0.001048,2.94,0.002032,content,adjective,this work
+semaglutide,0.001224,0.000417,2.94,0.000807,content,noun,this work
+compromise,0.006744,0.002299,2.93,0.004445,style,verb,this work
+mirroring,0.000695,0.000237,2.93,0.000457,content/style,verb,kobak2025
+interfacial,0.012042,0.004113,2.93,0.007929,content,adjective,this work
+adjunct,0.005340,0.001826,2.92,0.003514,content,noun,this work
+rtsa,0.000248,0.000085,2.92,0.000163,content,noun,this work
+destabilizes,0.000379,0.000130,2.92,0.000249,style,verb,this work
+peaking,0.002127,0.000729,2.92,0.001399,style,verb,this work
+conversational,0.000729,0.000250,2.92,0.000479,content,adjective,this work
+wartime,0.000179,0.000061,2.92,0.000118,content,adjective,this work
+realities,0.001117,0.000383,2.92,0.000734,style,noun,this work
+underpowered,0.000722,0.000248,2.92,0.000474,content,adjective,this work
+examines,0.021574,0.007399,2.92,0.014174,style,verb,kobak2025
+boruta,0.000684,0.000235,2.91,0.000449,content,noun,this work
+fidelity,0.006551,0.002250,2.91,0.004302,content/style,noun,this work
+reconciling,0.000309,0.000106,2.91,0.000203,style,verb,this work
+driven,0.062342,0.021430,2.91,0.040913,style,verb,this work
+bioactives,0.000507,0.000174,2.91,0.000332,content,noun,this work
+parsimonious,0.000834,0.000287,2.91,0.000547,content,adjective,this work
+sustained,0.028421,0.009778,2.91,0.018643,style,adjective,this work
+bonferroni,0.003224,0.001110,2.90,0.002113,content,noun,this work
+bictegravir,0.000119,0.000041,2.90,0.000078,content,noun,this work
+persistent,0.033504,0.011556,2.90,0.021948,style,adjective,this work
+redirect,0.000429,0.000148,2.90,0.000281,style,verb,this work
+neurodiversity,0.000168,0.000058,2.89,0.000110,content,noun,this work
+substantially,0.025534,0.008835,2.89,0.016699,style,adverb,this work
+misaligned,0.000410,0.000142,2.89,0.000268,style,adjective,this work
+align,0.005720,0.001980,2.89,0.003740,style,verb,kobak2025
+prioritization,0.003364,0.001165,2.89,0.002199,content/style,noun,this work
+ascertainment,0.000729,0.000252,2.89,0.000477,content,noun,this work
+diverges,0.000226,0.000078,2.88,0.000147,style,verb,this work
+inconsistent,0.013018,0.004527,2.88,0.008491,style,adjective,this work
+cornerstone,0.004316,0.001501,2.88,0.002815,style,noun,this work
+penalized,0.001595,0.000555,2.87,0.001040,content,adjective,this work
+underperformed,0.000156,0.000054,2.87,0.000102,content,verb,this work
+confirming,0.012605,0.004407,2.86,0.008198,style,verb,this work
+readiness,0.005054,0.001767,2.86,0.003287,style,noun,this work
+safeguard,0.001381,0.000484,2.85,0.000897,content,verb,kobak2025
+reparative,0.000897,0.000315,2.85,0.000583,content,adjective,this work
+reorganize,0.000342,0.000120,2.85,0.000222,style,verb,this work
+shapley,0.003298,0.001157,2.85,0.002141,content,noun,kobak2025
+procedural,0.010228,0.003599,2.84,0.006630,content,adjective,this work
+distort,0.000437,0.000154,2.84,0.000283,style,verb,this work
+notably,0.041236,0.014528,2.84,0.026707,style,advebr,kobak2025
+intersect,0.000746,0.000263,2.84,0.000483,style,verb,this work
+persist,0.008409,0.002963,2.84,0.005446,style,verb,kobak2025
+dysregulation,0.015155,0.005347,2.83,0.009808,content,noun,this work
+intercepts,0.000585,0.000206,2.83,0.000378,style,verb,this work
+obscured,0.000757,0.000267,2.83,0.000490,style,verb,this work
+icans,0.000212,0.000075,2.83,0.000137,content,noun,this work
+validation,0.067940,0.024012,2.83,0.043927,content/style,noun,this work
+partitions,0.000508,0.000180,2.82,0.000328,content,noun,this work
+mechanotransduction,0.000874,0.000310,2.82,0.000564,content,noun,this work
+deduplication,0.000501,0.000178,2.82,0.000324,content,noun,this work
+fostering,0.004268,0.001514,2.82,0.002754,style,verb,kobak2025
+heighten,0.000398,0.000141,2.82,0.000257,style,verb,kobak2025
+enables,0.032816,0.011664,2.81,0.021152,style,verb,this work
+reorganized,0.000296,0.000105,2.81,0.000191,style,verb,this work
+proteotoxic,0.000259,0.000092,2.81,0.000167,content,adjective,this work
+ethically,0.001260,0.000449,2.81,0.000811,style,adverb,this work
+completeness,0.002603,0.000932,2.79,0.001671,style,noun,this work
+compositional,0.003498,0.001253,2.79,0.002245,content,adjective,this work
+discontinuations,0.000435,0.000156,2.79,0.000279,content,noun,this work
+modulates,0.007766,0.002785,2.79,0.004981,style,verb,this work
+reproduces,0.001128,0.000405,2.79,0.000724,style,verb,this work
+mechanistically,0.018344,0.006580,2.79,0.011764,style,adverb,this work
+distinct,0.070428,0.025281,2.79,0.045147,style,adjective,kobak2025
+paralleling,0.000320,0.000115,2.78,0.000205,style,verb,this work
+internally,0.002776,0.000998,2.78,0.001778,style,adverb,this work
+subdimensions,0.000194,0.000070,2.78,0.000124,content,noun,this work
+phenocopied,0.000272,0.000098,2.78,0.000174,content,verb,this work
+eqtl,0.000581,0.000209,2.78,0.000372,content,noun,this work
+snrna,0.000422,0.000152,2.78,0.000270,content,noun,this work
+scimago,0.000143,0.000051,2.77,0.000091,content,noun,this work
+phenotyping,0.003607,0.001301,2.77,0.002306,content,noun,this work
+onward,0.001269,0.000458,2.77,0.000811,style,adverb,this work
+retained,0.012630,0.004563,2.77,0.008067,style,verb,this work
+discordance,0.001804,0.000652,2.77,0.001152,content,noun,this work
+alignment,0.012615,0.004563,2.76,0.008053,style,noun,this work
+staged,0.002974,0.001077,2.76,0.001897,content,adjective,this work
+untested,0.000671,0.000243,2.76,0.000428,style,adjective,this work
+integrity,0.021264,0.007710,2.76,0.013553,style,noun,this work
+undermines,0.000686,0.000249,2.76,0.000437,style,verb,this work
+nonmonotonic,0.000285,0.000103,2.75,0.000181,content,adjective,this work
+remained,0.053574,0.019487,2.75,0.034087,style,verb,this work
+proactive,0.004042,0.001471,2.75,0.002571,style,adjective,this work
+highlight,0.065640,0.023930,2.74,0.041710,style,verb,kobak2025
+highlights,0.053012,0.019353,2.74,0.033659,style,verb,kobak2025
+deliberately,0.000718,0.000262,2.74,0.000456,style,adverb,this work
+reflects,0.009795,0.003577,2.74,0.006218,style,verb,this work
+iptw,0.000902,0.000330,2.74,0.000573,content,noun,this work
+stricter,0.000851,0.000311,2.74,0.000540,style,adjective,this work
+converging,0.001305,0.000477,2.73,0.000828,style,verb,this work
+rose,0.004837,0.001769,2.73,0.003067,style,verb,this work
+welch,0.000768,0.000281,2.73,0.000487,content,noun,this work
+latine,0.000205,0.000075,2.73,0.000130,content,noun,this work
+standardized,0.043678,0.015993,2.73,0.027684,content/style,adjective,this work
+payload,0.000970,0.000356,2.73,0.000615,content,noun,this work
+pseudotime,0.000621,0.000228,2.72,0.000393,content,noun,this work
+disrupt,0.005986,0.002199,2.72,0.003787,style,verb,this work
+reconfiguration,0.000847,0.000312,2.72,0.000536,style,noun,this work
+delong,0.001533,0.000564,2.72,0.000969,content,noun,kobak2025
+eroding,0.000199,0.000073,2.72,0.000126,style,verb,this work
+precluding,0.000732,0.000269,2.72,0.000462,style,verb,this work
+elucidates,0.003556,0.001310,2.71,0.002246,style,verb,kobak2025
+bottlenecks,0.002639,0.000972,2.71,0.001667,style,noun,this work
+pitfall,0.000375,0.000138,2.71,0.000237,style,noun,this work
+enfortumab,0.000194,0.000071,2.71,0.000122,content,noun,this work
+vigilance,0.001799,0.000663,2.71,0.001136,content,noun,this work
+streamlined,0.001548,0.000572,2.71,0.000977,style,verb,kobak2025
+framework,0.102719,0.037920,2.71,0.064799,style,noun,this work
+interpretation,0.020319,0.007508,2.71,0.012811,style,noun,this work
+integrative,0.008477,0.003135,2.70,0.005342,style,adjective,this work
+reductions,0.017045,0.006306,2.70,0.010740,style,noun,this work
+clearer,0.002271,0.000840,2.70,0.001430,style,adjective,this work
+hmpv,0.000150,0.000056,2.70,0.000095,content,noun,this work
+unlocks,0.000264,0.000098,2.70,0.000166,style,verb,this work
+nanoplatforms,0.000478,0.000177,2.70,0.000301,content,noun,this work
+recurring,0.002006,0.000744,2.70,0.001262,style,adjective,this work
+quantifies,0.001953,0.000726,2.69,0.001227,style,verb,this work
+recognising,0.000964,0.000358,2.69,0.000606,style,verb,this work
+inherently,0.002988,0.001112,2.69,0.001876,style,adverb,this work
+depletes,0.000324,0.000121,2.69,0.000204,style,verb,this work
+powered,0.005327,0.001984,2.68,0.003343,content/style,adjective,this work
+coacervates,0.000138,0.000051,2.68,0.000086,content,noun,this work
+centric,0.002484,0.000926,2.68,0.001557,style,adjective,this work
+thereby,0.049442,0.018454,2.68,0.030988,style,adverb,kobak2025
+persists,0.003316,0.001238,2.68,0.002078,style,verb,this work
+unified,0.008090,0.003024,2.68,0.005066,style,adjective,this work
+bioenergetic,0.000914,0.000342,2.67,0.000572,content,adjective,this work
+meticulously,0.000429,0.000160,2.67,0.000268,style,adverb,kobak2025
+adcs,0.000766,0.000286,2.67,0.000479,content,noun,this work
+atlases,0.000459,0.000172,2.67,0.000287,content,noun,this work
+aimd,0.000217,0.000081,2.67,0.000136,content,noun,this work
+comparisons,0.023226,0.008707,2.67,0.014519,style,noun,this work
+adjudicated,0.000908,0.000340,2.67,0.000567,content,verb,this work
+culminating,0.000981,0.000368,2.66,0.000613,style,verb,kobak2025
+endotype,0.000332,0.000125,2.66,0.000207,content,noun,this work
+multilingual,0.000638,0.000240,2.66,0.000398,content,adjective,this work
+redirected,0.000414,0.000156,2.66,0.000259,style,verb,this work
+fistulous,0.000185,0.000070,2.66,0.000115,content,adjective,this work
+delves,0.000468,0.000176,2.65,0.000291,style,verb,kobak2025
+pmmr,0.000157,0.000059,2.65,0.000098,content,noun,this work
+mertk,0.000157,0.000059,2.65,0.000098,content,noun,this work
+regionally,0.001216,0.000459,2.65,0.000757,style,adverb,this work
+persisted,0.007073,0.002671,2.65,0.004401,style,verb,this work
+coexist,0.002196,0.000831,2.64,0.001366,style,verb,this work
+primarily,0.041360,0.015649,2.64,0.025711,style,adverb,kobak2025
+emphasises,0.000888,0.000336,2.64,0.000552,style,verb,kobak2025
+treats,0.000929,0.000352,2.64,0.000577,style,verb,this work
+exemplifies,0.000577,0.000219,2.64,0.000358,style,verb,this work
+rewiring,0.001095,0.000416,2.63,0.000679,content/style,verb,this work
+equitable,0.007964,0.003023,2.63,0.004941,content,adjective,this work
+reorganization,0.002810,0.001067,2.63,0.001743,content,noun,this work
+insulinotropic,0.000411,0.000156,2.63,0.000254,content,adjective,this work
+imposes,0.001744,0.000663,2.63,0.001080,style,verb,this work
+shaping,0.008981,0.003417,2.63,0.005563,style,verb,kobak2025
+valorizing,0.000254,0.000097,2.63,0.000157,content,verb,this work
+lowers,0.002041,0.000777,2.63,0.001264,style,verb,this work
+meaningful,0.017107,0.006517,2.62,0.010590,style,adjective,this work
+vulnerability,0.011601,0.004420,2.62,0.007181,style,noun,this work
+nondiagnostic,0.000278,0.000106,2.62,0.000172,content,adjective,this work
+nagelkerke,0.000204,0.000078,2.62,0.000126,content,noun,this work
+predominates,0.000331,0.000127,2.62,0.000205,style,verb,this work
+conventions,0.000233,0.000089,2.61,0.000144,style,noun,this work
+escalation,0.004365,0.001671,2.61,0.002695,content,noun,this work
+colocalization,0.001424,0.000545,2.61,0.000879,content,noun,this work
+evaluable,0.001701,0.000651,2.61,0.001049,content,adjective,this work
+seamless,0.000949,0.000364,2.61,0.000585,style,adjective,kobak2025
+adjusts,0.000511,0.000196,2.61,0.000315,style,verb,this work
+relational,0.005154,0.001980,2.60,0.003174,content,adjective,this work
+outlining,0.001463,0.000562,2.60,0.000901,style,verb,this work
+retaining,0.004050,0.001557,2.60,0.002493,style,verb,this work
+coordinately,0.000478,0.000184,2.60,0.000294,style,adverb,this work
+suppressing,0.011032,0.004246,2.60,0.006786,style,verb,this work
+bridges,0.002698,0.001039,2.60,0.001660,style,verb,this work
+encompassed,0.001807,0.000696,2.60,0.001111,style,verb,kobak2025
+electrosynthesis,0.000315,0.000121,2.59,0.000193,content,noun,this work
+addressable,0.000294,0.000113,2.59,0.000181,style,adjective,this work
+sustaining,0.004532,0.001748,2.59,0.002784,style,verb,this work
+spanned,0.001022,0.000394,2.59,0.000628,style,verb,kobak2025
+meticulous,0.001430,0.000552,2.59,0.000878,style,adjective,kobak2025
+biomanufacturing,0.000514,0.000199,2.59,0.000316,content,noun,this work
+glms,0.000152,0.000059,2.59,0.000093,content,noun,this work
+underscored,0.001124,0.000434,2.59,0.000690,style,verb,kobak2025
+neuroinflammatory,0.002271,0.000878,2.59,0.001393,content,adjective,this work
+rests,0.000486,0.000188,2.58,0.000298,style,verb,this work
+dulaglutide,0.000166,0.000064,2.58,0.000102,content,noun,this work
+explicit,0.006616,0.002566,2.58,0.004050,style,adjective,this work
+trajectories,0.013115,0.005088,2.58,0.008027,content,noun,this work
+constraining,0.000995,0.000386,2.58,0.000609,style,verb,this work
+priorities,0.007554,0.002933,2.58,0.004621,style,noun,this work
+contextually,0.000824,0.000320,2.58,0.000504,style,adverb,this work
+lightgbm,0.000985,0.000383,2.57,0.000602,content,noun,this work
+extractable,0.000796,0.000310,2.57,0.000487,content,adjective,this work
+streamlining,0.000561,0.000218,2.57,0.000343,style,verb,kobak2025
+bsab,0.000132,0.000051,2.57,0.000081,content,noun,this work
+generating,0.016820,0.006541,2.57,0.010279,style,verb,this work
+poorly,0.039059,0.015191,2.57,0.023868,style,adverb,this work
+halp,0.000180,0.000070,2.57,0.000110,content,noun,this work
+token,0.000493,0.000192,2.57,0.000301,content,noun,this work
+embeds,0.000411,0.000160,2.57,0.000251,style,verb,this work
+mitigating,0.009229,0.003597,2.57,0.005631,content,verb,kobak2025
+architecture,0.024795,0.009677,2.56,0.015119,content/style,noun,this work
+intratumoral,0.002434,0.000951,2.56,0.001482,content,adjective,this work
+complements,0.001385,0.000542,2.55,0.000843,style,verb,this work
+supports,0.026662,0.010446,2.55,0.016216,style,verb,this work
+constraints,0.015851,0.006222,2.55,0.009629,style,noun,this work
+efferocytosis,0.000409,0.000161,2.55,0.000248,content,noun,this work
+impairs,0.004935,0.001939,2.54,0.002996,style,verb,this work
+maintains,0.005098,0.002007,2.54,0.003091,style,verb,this work
+promise,0.017088,0.006729,2.54,0.010359,style,verb,kobak2025
+unsupported,0.000402,0.000158,2.54,0.000243,style,adjective,this work
+argues,0.002209,0.000871,2.53,0.001338,style,verb,this work
+employs,0.005680,0.002241,2.53,0.003439,style,verb,kobak2025
+standardised,0.005547,0.002190,2.53,0.003358,content/style,adjective,this work
+obscures,0.000352,0.000139,2.53,0.000213,style,verb,this work
+discriminatory,0.003724,0.001470,2.53,0.002254,content,adjective,this work
+undefined,0.001765,0.000697,2.53,0.001068,style,adjective,this work
+seamlessly,0.000640,0.000253,2.53,0.000387,style,adverb,kobak2025
+stabilising,0.000271,0.000107,2.53,0.000164,style,verb,this work
+determinant,0.007684,0.003036,2.53,0.004648,content,noun,this work
+generalisability,0.000581,0.000230,2.53,0.000351,content,noun,this work
+cytoskeletal,0.002267,0.000897,2.53,0.001369,content,adjective,this work
+illustrative,0.001425,0.000564,2.53,0.000861,style,adjective,this work
+summaries,0.001564,0.000619,2.52,0.000944,style,noun,this work
+modulation,0.025903,0.010270,2.52,0.015633,content,noun,this work
+situating,0.000276,0.000110,2.52,0.000167,style,verb,this work
+comparators,0.001289,0.000512,2.52,0.000777,content,noun,this work
+hedges,0.001075,0.000426,2.52,0.000648,content,noun,this work
+architectural,0.001866,0.000741,2.52,0.001125,content,adjective,this work
+operates,0.002874,0.001141,2.52,0.001733,style,verb,this work
+runtime,0.000466,0.000185,2.52,0.000281,content,noun,this work
+precluded,0.000973,0.000387,2.51,0.000586,style,verb,this work
+mtros,0.000216,0.000086,2.51,0.000130,content,noun,this work
+surpasses,0.000771,0.000307,2.51,0.000464,style,verb,kobak2025
+elucidating,0.005267,0.002099,2.51,0.003168,style,verb,kobak2025
+consistent,0.067030,0.026720,2.51,0.040310,style,adjective,this work
+transcriptomic,0.018656,0.007447,2.51,0.011210,content,adjective,this work
+contrasts,0.002031,0.000811,2.51,0.001220,style,verb,this work
+pseudomolecules,0.000203,0.000081,2.50,0.000122,content,noun,kobak2025
+paradoxically,0.001224,0.000490,2.50,0.000735,style,adverb,this work
+redistribute,0.000291,0.000116,2.50,0.000175,style,verb,this work
+stereochemical,0.000514,0.000206,2.50,0.000308,content,adjective,this work
+garnered,0.001969,0.000789,2.50,0.001181,style,verb,kobak2025
+streamline,0.001181,0.000473,2.50,0.000708,style,verb,kobak2025
+pinpointed,0.000524,0.000210,2.49,0.000314,style,verb,kobak2025
+negotiated,0.000433,0.000174,2.49,0.000259,style,verb,this work
+serves,0.011162,0.004481,2.49,0.006681,style,verb,kobak2025
+rigour,0.000409,0.000164,2.49,0.000245,style,noun,this work
+operationalize,0.000464,0.000186,2.49,0.000277,style,verb,this work
+hypervascular,0.000224,0.000090,2.49,0.000134,content,adjective,this work
+relevance,0.026011,0.010461,2.49,0.015550,style,noun,this work
+formalize,0.000222,0.000089,2.49,0.000133,style,verb,this work
+lifecycle,0.000927,0.000373,2.48,0.000554,content,noun,this work
+redirection,0.000238,0.000096,2.48,0.000142,content,noun,this work
+intricate,0.003334,0.001344,2.48,0.001990,style,adjective,kobak2025
+uncertain,0.013810,0.005573,2.48,0.008237,style,adjective,this work
+programmable,0.003135,0.001266,2.48,0.001869,content,adjective,this work
+declining,0.004464,0.001803,2.48,0.002661,style,verb,this work
+overreliance,0.000294,0.000119,2.48,0.000175,style,noun,this work
+dunn,0.000603,0.000244,2.47,0.000359,content,noun,this work
+informing,0.004254,0.001719,2.47,0.002535,style,verb,this work
+framed,0.001417,0.000573,2.47,0.000844,style,verb,this work
+tapp,0.000127,0.000051,2.47,0.000075,content,noun,this work
+notable,0.011361,0.004597,2.47,0.006764,style,adjective,kobak2025
+exceedingly,0.001691,0.000684,2.47,0.001007,style,adverb,this work
+misclassifications,0.000186,0.000075,2.47,0.000111,content,noun,this work
+immunophenotypic,0.000562,0.000228,2.47,0.000335,content,adjective,this work
+glucagon,0.003174,0.001285,2.47,0.001889,content,noun,this work
+cytopenias,0.000491,0.000199,2.47,0.000292,content,noun,this work
+structurally,0.007895,0.003199,2.47,0.004695,style,adverb,this work
+declined,0.012445,0.005044,2.47,0.007401,style,verb,this work
+credentialing,0.000212,0.000086,2.47,0.000126,content,noun,this work
+coexists,0.000567,0.000230,2.46,0.000337,style,verb,this work
+compartmentalized,0.000515,0.000209,2.46,0.000306,content,adjective,this work
+orchestrate,0.001156,0.000470,2.46,0.000686,style,verb,this work
+achieving,0.032795,0.013337,2.46,0.019458,style,verb,kobak2025
+meaningfully,0.001823,0.000742,2.46,0.001082,style,adverb,this work
+reforms,0.001550,0.000630,2.46,0.000919,content,noun,this work
+correlating,0.003272,0.001331,2.46,0.001941,style,verb,kobak2025
+strategically,0.001245,0.000507,2.45,0.000738,style,adjective,kobak2025
+reflexive,0.003247,0.001324,2.45,0.001923,content,adjective,this work
+paradigms,0.003768,0.001536,2.45,0.002232,style,noun,this work
+astringency,0.000167,0.000068,2.45,0.000099,content,noun,this work
+preservation,0.010684,0.004359,2.45,0.006325,content/style,noun,this work
+bispecific,0.001312,0.000536,2.45,0.000777,content,adjective,this work
+featuring,0.004953,0.002022,2.45,0.002931,style,verb,kobak2025
+nipah,0.000145,0.000059,2.45,0.000086,content,noun,this work
+anchors,0.001052,0.000430,2.45,0.000623,style,noun,this work
+rigor,0.001712,0.000700,2.44,0.001011,style,noun,this work
+complemented,0.003106,0.001271,2.44,0.001835,style,verb,this work
+ciri,0.000143,0.000059,2.44,0.000085,content,noun,this work
+perturbs,0.000406,0.000166,2.44,0.000239,style,verb,this work
+omic,0.000928,0.000381,2.44,0.000547,content,adjective,this work
+elsa,0.000288,0.000118,2.44,0.000170,content,noun,this work
+rankings,0.001334,0.000547,2.44,0.000786,content,noun,this work
+addresses,0.008943,0.003672,2.44,0.005270,style,verb,kobak2025
+elevating,0.001646,0.000676,2.43,0.000970,style,verb,kobak2025
+unlocking,0.000563,0.000231,2.43,0.000332,style,verb,kobak2025
+lipidomic,0.000995,0.000409,2.43,0.000586,content,adjective,kobak2025
+integrated,0.060697,0.024962,2.43,0.035734,style,adjective,this work
+impair,0.005476,0.002253,2.43,0.003223,style,verb,this work
+monoaminergic,0.000272,0.000112,2.43,0.000160,content,adjective,this work
+whereas,0.110875,0.045677,2.43,0.065197,content,noun,this work
+palmitoylation,0.000279,0.000115,2.43,0.000164,content,noun,this work
+pharmacogenomic,0.000437,0.000180,2.43,0.000257,content,adjective,this work
+biologically,0.008476,0.003495,2.42,0.004981,content,adverb,this work
+robust,0.052956,0.021839,2.42,0.031117,style,adjective,this work
+compositionally,0.000388,0.000160,2.42,0.000228,content,adverb,this work
+unadjusted,0.004216,0.001740,2.42,0.002476,content,adjective,this work
+contributor,0.006141,0.002536,2.42,0.003606,style,noun,this work
+mathrm,0.000162,0.000067,2.42,0.000095,other,,this work
+upadacitinib,0.000378,0.000156,2.42,0.000222,content,noun,kobak2025
+prompts,0.001834,0.000758,2.42,0.001077,content,nouns,kobak2025
+reproduced,0.002510,0.001037,2.42,0.001472,style,verb,this work
+fcrn,0.000168,0.000070,2.42,0.000099,content,noun,this work
+arises,0.004633,0.001915,2.42,0.002718,style,verb,this work
+platforms,0.016823,0.006955,2.42,0.009868,content/style,noun,this work
+smds,0.000778,0.000322,2.42,0.000456,content,noun,this work
+hpai,0.000173,0.000072,2.42,0.000102,content,noun,this work
+tailored,0.018303,0.007577,2.42,0.010726,content,adjective,kobak2025
+fail,0.007945,0.003292,2.41,0.004653,style,verb,this work
+stereocontrol,0.000203,0.000084,2.41,0.000119,content,noun,this work
+harmonizing,0.000354,0.000147,2.41,0.000207,content/style,verb,this work
+assigns,0.000376,0.000156,2.41,0.000220,style,verb,this work
+restoring,0.007011,0.002906,2.41,0.004105,style,verb,this work
+delocalization,0.000663,0.000275,2.41,0.000388,content,noun,this work
+separates,0.001086,0.000451,2.41,0.000635,style,verb,this work
+centered,0.015716,0.006525,2.41,0.009191,content/style,adjective,this work
+gameplay,0.000129,0.000053,2.41,0.000075,content,noun,this work
+nanodelivery,0.000279,0.000116,2.41,0.000163,content,noun,this work
+slicer,0.000271,0.000113,2.41,0.000158,content,noun,this work
+contemporary,0.010633,0.004420,2.41,0.006214,style,adjective,this work
+reconcile,0.000720,0.000299,2.41,0.000421,style,verb,this work
+disrupting,0.005753,0.002391,2.41,0.003362,style,verb,this work
+siri,0.000561,0.000233,2.40,0.000328,content,noun,this work
+xylazine,0.000176,0.000073,2.40,0.000103,content,noun,this work
+intensified,0.003750,0.001561,2.40,0.002189,style,verb,this work
+rigorously,0.002154,0.000897,2.40,0.001257,style,adverb,this work
+clinvar,0.000256,0.000107,2.40,0.000150,content,noun,this work
+matthews,0.000332,0.000138,2.40,0.000194,content,noun,this work
+inference,0.009412,0.003922,2.40,0.005490,content,noun,this work
+aapcs,0.000139,0.000058,2.40,0.000081,content,noun,this work
+resolving,0.003517,0.001466,2.40,0.002051,style,verb,this work
+evolving,0.009626,0.004016,2.40,0.005610,style,verb,kobak2025
+conceptual,0.009401,0.003924,2.40,0.005477,style,adjective,this work
+catboost,0.000605,0.000253,2.39,0.000352,content,noun,this work
+pivotal,0.013506,0.005650,2.39,0.007856,style,adjective,kobak2025
+delivers,0.004569,0.001913,2.39,0.002656,style,verb,this work
+recovers,0.000720,0.000302,2.39,0.000419,style,verb,this work
+idealized,0.000537,0.000225,2.39,0.000312,style,adjective,this work
+healthspan,0.000336,0.000141,2.39,0.000196,content,noun,this work
+transitioning,0.002177,0.000913,2.38,0.001264,content,verb,kobak2025
+uncharacterized,0.001898,0.000796,2.38,0.001102,style,adjective,this work
+underutilized,0.001817,0.000763,2.38,0.001055,style,adjective,this work
+extending,0.007913,0.003321,2.38,0.004592,style,verb,this work
+persistently,0.002393,0.001005,2.38,0.001389,style,adverb,this work
+chairside,0.000159,0.000067,2.38,0.000092,content,adjective,this work
+translation,0.018894,0.007936,2.38,0.010958,content/style,noun,this work
+correction,0.014850,0.006239,2.38,0.008611,content,noun,this work
+spatially,0.007953,0.003345,2.38,0.004608,content,adverb,this work
+probast,0.000443,0.000186,2.38,0.000256,content,noun,this work
+pleocytosis,0.000273,0.000115,2.38,0.000158,content,noun,this work
+shortages,0.002358,0.000992,2.38,0.001365,content,noun,kobak2025
+windows,0.003884,0.001635,2.38,0.002249,content,noun,this work
+achieves,0.017112,0.007204,2.38,0.009908,style,verb,this work
+dyshomeostasis,0.000252,0.000106,2.37,0.000146,content,noun,this work
+concordant,0.002968,0.001250,2.37,0.001718,content,adjective,this work
+readability,0.000861,0.000363,2.37,0.000498,content,noun,this work
+rigorous,0.007820,0.003296,2.37,0.004525,style,adjective,this work
+neurocritical,0.000287,0.000121,2.37,0.000166,content,adjective,this work
+plateaued,0.000563,0.000237,2.37,0.000326,style,verb,this work
+favorable,0.031462,0.013265,2.37,0.018197,style,adjective,this work
+clsi,0.000618,0.000261,2.37,0.000357,content,noun,this work
+curated,0.002934,0.001237,2.37,0.001697,content/style,adjective,this work
+asks,0.000411,0.000173,2.37,0.000238,style,verb,this work
+modular,0.004328,0.001826,2.37,0.002503,style,adjective,this work
+adaptable,0.002596,0.001095,2.37,0.001501,style,adjective,this work
+prioritisation,0.000621,0.000262,2.37,0.000359,content/style,noun,this work
+offer,0.035386,0.014929,2.37,0.020457,style,verb,kobak2025
+emphasis,0.012779,0.005392,2.37,0.007386,style,noun,this work
+critically,0.020321,0.008581,2.37,0.011740,style,adverb,this work
+tier,0.001835,0.000775,2.37,0.001060,style,noun,this work
+yielded,0.021558,0.009104,2.37,0.012454,style,verb,this work
+offs,0.003882,0.001640,2.37,0.002242,style,noun,this work
+developmentally,0.001112,0.000470,2.37,0.000642,content,adverb,this work
+multidimensional,0.008015,0.003387,2.37,0.004628,style,adjective,this work
+genomically,0.000308,0.000130,2.37,0.000178,content,adverb,this work
+flagged,0.000469,0.000198,2.37,0.000271,style,verb,this work
+diverge,0.000722,0.000305,2.37,0.000417,style,verb,this work
+cohen,0.004819,0.002037,2.37,0.002781,content,noun,this work
+accelerates,0.003584,0.001517,2.36,0.002067,style,verb,this work
+electrostatics,0.000285,0.000121,2.36,0.000165,content,noun,this work
+exhibited,0.087627,0.037097,2.36,0.050531,style,verb,kobak2025
+explainable,0.002406,0.001019,2.36,0.001387,content,adverb,kobak2025
+comprising,0.019145,0.008109,2.36,0.011036,style,verb,kobak2025
+implicates,0.001060,0.000449,2.36,0.000611,style,verb,this work
+neuromodulation,0.001989,0.000843,2.36,0.001146,content,noun,this work
+discriminative,0.005707,0.002419,2.36,0.003288,content,adjective,this work
+enabled,0.018648,0.007909,2.36,0.010739,style,verb,this work
+unfolds,0.000398,0.000169,2.36,0.000229,style,verb,this work
+adjustment,0.021991,0.009332,2.36,0.012659,content,noun,this work
+profibrotic,0.000693,0.000294,2.36,0.000399,content,adjective,this work
+streamlines,0.000335,0.000142,2.36,0.000193,style,verb,kobak2025
+landmark,0.002727,0.001158,2.36,0.001569,style,noun,this work
+renowned,0.000514,0.000218,2.35,0.000296,style,adjective,kobak2025
+preserve,0.006882,0.002925,2.35,0.003957,style,verb,this work
+distributional,0.000816,0.000347,2.35,0.000469,content,adjective,this work
+rely,0.011939,0.005076,2.35,0.006863,style,verb,this work
+reallocation,0.000284,0.000121,2.35,0.000163,content,noun,this work
+implicating,0.001653,0.000703,2.35,0.000950,style,verb,this work
+integrator,0.000322,0.000137,2.35,0.000185,content,noun,this work
+fleiss,0.000477,0.000203,2.35,0.000274,content,noun,this work
+modifies,0.001907,0.000812,2.35,0.001095,style,verb,this work
+deliberate,0.001300,0.000553,2.35,0.000746,style,adjective,this work
+complementing,0.001133,0.000482,2.35,0.000650,style,verb,this work
+spans,0.001075,0.000458,2.35,0.000616,style,verb,this work
+inaugural,0.000239,0.000102,2.34,0.000137,content/style,adjective,kobak2025
+console,0.000324,0.000138,2.34,0.000186,content,noun,this work
+interatomic,0.000379,0.000162,2.34,0.000217,content,adjective,this work
+interpreting,0.004441,0.001899,2.34,0.002542,style,verb,this work
+profoundly,0.002744,0.001173,2.34,0.001570,style,adverb,this work
+warrants,0.005208,0.002228,2.34,0.002980,style,verb,this work
+microcirculatory,0.000477,0.000204,2.34,0.000273,content,adjective,this work
+translate,0.005456,0.002335,2.34,0.003121,style,verb,this work
+denominator,0.000434,0.000186,2.34,0.000248,content,noun,this work
+recapitulated,0.001258,0.000539,2.34,0.000719,style,verb,this work
+heterointerface,0.000310,0.000133,2.34,0.000177,content,noun,this work
+misalignment,0.001252,0.000536,2.33,0.000715,style,noun,this work
+imperatives,0.000166,0.000071,2.33,0.000095,style,noun,this work
+reconsideration,0.000288,0.000124,2.33,0.000165,style,noun,this work
+duality,0.000377,0.000162,2.33,0.000216,style,noun,this work
+axes,0.002506,0.001076,2.33,0.001430,content,noun,this work
+showcasing,0.000644,0.000277,2.33,0.000368,style,verb,kobak2025
+itbs,0.000177,0.000076,2.33,0.000101,content,noun,this work
+definitive,0.010292,0.004423,2.33,0.005869,style,adjective,this work
+prioritized,0.005417,0.002330,2.32,0.003087,content/style,verb,this work
+enhancing,0.038210,0.016449,2.32,0.021761,style,verb,kobak2025
+pipelines,0.002383,0.001026,2.32,0.001357,content,noun,this work
+orchestration,0.000308,0.000132,2.32,0.000175,style,noun,this work
+reassembly,0.000173,0.000075,2.32,0.000099,content,noun,this work
+contemporaneous,0.000702,0.000302,2.32,0.000399,style,adjective,this work
+degrader,0.000424,0.000183,2.32,0.000241,content,noun,this work
+spirometric,0.000280,0.000121,2.32,0.000159,content,adjective,this work
+provenance,0.000613,0.000264,2.32,0.000349,content,noun,this work
+engineered,0.012097,0.005217,2.32,0.006880,content,adjective,this work
+deployments,0.000445,0.000192,2.32,0.000253,content,noun,this work
+omics,0.009696,0.004185,2.32,0.005511,content,noun,this work
+cradle,0.000183,0.000079,2.31,0.000104,content,noun,this work
+harnesses,0.000297,0.000128,2.31,0.000168,style,verb,kobak2025
+redistributed,0.000320,0.000138,2.31,0.000182,style,verb,this work
+debriefing,0.000697,0.000302,2.31,0.000396,content,noun,this work
+contexts,0.016868,0.007299,2.31,0.009569,style,noun,this work
+investigational,0.001684,0.000729,2.31,0.000955,content,adjective,this work
+impose,0.001914,0.000828,2.31,0.001085,style,verb,this work
+supportive,0.010745,0.004657,2.31,0.006088,content/style,adjective,this work
+imbalances,0.001794,0.000778,2.31,0.001016,style,verb,kobak2025
+subtle,0.005268,0.002283,2.31,0.002984,style,adjective,this work
+multifaceted,0.004707,0.002041,2.31,0.002667,style,adjective,kobak2025
+meriting,0.000117,0.000051,2.31,0.000066,style,verb,this work
+axis,0.027107,0.011763,2.30,0.015344,content,noun,this work
+normalisation,0.000452,0.000196,2.30,0.000255,content,noun,this work
+sweetness,0.000306,0.000133,2.30,0.000173,content,noun,this work
+informed,0.022856,0.009938,2.30,0.012918,content/style,adjective,this work
+documentation,0.005662,0.002463,2.30,0.003199,content,noun,this work
+scintillators,0.000136,0.000059,2.30,0.000077,content,noun,this work
+posing,0.004541,0.001976,2.30,0.002565,style,verb,kobak2025
+conspicuity,0.000209,0.000091,2.30,0.000118,content,noun,this work
+refrigerated,0.000594,0.000258,2.30,0.000335,content,adjective,this work
+readout,0.002116,0.000921,2.30,0.001195,content,noun,this work
+flags,0.000464,0.000202,2.30,0.000262,style,verb,this work
+methodological,0.017029,0.007417,2.30,0.009612,style,adjective,this work
+descriptors,0.003170,0.001381,2.30,0.001789,content,noun,this work
+marking,0.001110,0.000484,2.29,0.000626,content,noun,kobak2025
+culturally,0.007445,0.003246,2.29,0.004199,content,adverb,this work
+palestinian,0.000245,0.000107,2.29,0.000138,content,adjective,this work
+temporally,0.003293,0.001437,2.29,0.001856,content,adverb,this work
+benchmarking,0.002751,0.001201,2.29,0.001550,content,noun,this work
+synergized,0.000475,0.000207,2.29,0.000267,style,verb,this work
+vinci,0.000416,0.000182,2.29,0.000234,content,noun,this work
+transcend,0.000288,0.000126,2.29,0.000162,style,verb,this work
+epigenomics,0.000265,0.000116,2.29,0.000149,content,noun,this work
+circumvents,0.000300,0.000131,2.29,0.000169,style,verb,this work
+inefficiencies,0.000533,0.000233,2.29,0.000300,style,noun,this work
+contributors,0.005969,0.002607,2.29,0.003362,style,noun,this work
+conclusionour,0.000124,0.000054,2.29,0.000070,other,,this work
+interfaces,0.006683,0.002919,2.29,0.003763,content,noun,this work
+bitterness,0.000339,0.000148,2.29,0.000191,content,noun,this work
+astrocytic,0.001083,0.000474,2.29,0.000610,content,adjective,this work
+decouple,0.000614,0.000269,2.29,0.000345,style,verb,this work
+responsiveness,0.006766,0.002962,2.28,0.003804,content,noun,this work
+specifies,0.000376,0.000165,2.28,0.000211,style,verb,this work
+guided,0.029982,0.013131,2.28,0.016851,content/style,adjective,this work
+equips,0.000172,0.000075,2.28,0.000097,style,verb,this work
+anticipatory,0.000952,0.000417,2.28,0.000535,style,adjective,this work
+underutilised,0.000219,0.000096,2.28,0.000123,style,adjective,this work
+generative,0.004385,0.001923,2.28,0.002462,content,adjective,this work
+scavenges,0.000219,0.000096,2.28,0.000123,content,verb,this work
+strobe,0.000826,0.000363,2.28,0.000464,content,noun,kobak2025
+stewardship,0.003361,0.001475,2.28,0.001886,content,noun,this work
+independently,0.040196,0.017640,2.28,0.022556,style,adverb,this work
+chained,0.000272,0.000119,2.28,0.000153,style,verb,this work
+clinically,0.051630,0.022673,2.28,0.028956,content,adverb,this work
+coacervate,0.000135,0.000059,2.28,0.000076,content,noun,this work
+disruption,0.015627,0.006866,2.28,0.008761,style,noun,this work
+harmonisation,0.000315,0.000138,2.27,0.000176,content/style,noun,this work
+degraders,0.000619,0.000272,2.27,0.000347,content,noun,this work
+compensatory,0.003754,0.001651,2.27,0.002103,content,adjective,this work
+evaluative,0.000705,0.000310,2.27,0.000395,style,adjective,this work
+hinges,0.000528,0.000232,2.27,0.000296,style,verb,kobak2025
+levers,0.000329,0.000145,2.27,0.000184,style,noun,this work
+mentorship,0.001478,0.000651,2.27,0.000828,content,noun,this work
+transparent,0.005330,0.002346,2.27,0.002984,style,adjective,this work
+coordinating,0.002461,0.001083,2.27,0.001377,style,verb,this work
+persistence,0.010196,0.004489,2.27,0.005707,style,noun,this work
+covariate,0.002926,0.001289,2.27,0.001638,content,noun,this work
+immunosenescence,0.000339,0.000149,2.27,0.000190,content,noun,this work
+positioning,0.007167,0.003157,2.27,0.004010,style,noun,this work
+decoupling,0.001852,0.000816,2.27,0.001036,style,noun,this work
+interpretive,0.001944,0.000857,2.27,0.001087,style,adjective,this work
+mcnemar,0.001247,0.000550,2.27,0.000697,content,noun,this work
+conversely,0.011374,0.005019,2.27,0.006355,style,adverb,kobak2025
+responsive,0.016124,0.007121,2.26,0.009003,style,adjective,this work
+dysglycemia,0.000260,0.000115,2.26,0.000145,content,noun,this work
+cardiometabolic,0.004787,0.002116,2.26,0.002670,content,adjective,this work
+divergence,0.005236,0.002315,2.26,0.002921,style,noun,this work
+addressing,0.023868,0.010554,2.26,0.013314,style,verb,kobak2025
+optimizing,0.014468,0.006398,2.26,0.008071,style,verb,kobak2025
+epithelialization,0.000825,0.000365,2.26,0.000460,content,noun,this work
+levene,0.000136,0.000060,2.26,0.000076,content,noun,this work
+converts,0.001880,0.000833,2.26,0.001047,style,verb,this work
+monoenergetic,0.000198,0.000088,2.26,0.000110,content,adjective,this work
+modulating,0.015344,0.006797,2.26,0.008547,content/style,verb,kobak2025
+microenvironments,0.002287,0.001014,2.26,0.001273,content,noun,this work
+peaked,0.002950,0.001307,2.26,0.001642,style,verb,this work
+reproducibility,0.008939,0.003962,2.26,0.004977,style,noun,this work
+uncovering,0.001789,0.000793,2.25,0.000996,style,verb,kobak2025
+reanalyzed,0.000359,0.000160,2.25,0.000200,content,verb,this work
+necessitate,0.001855,0.000824,2.25,0.001032,style,verb,kobak2025
+microstates,0.000140,0.000062,2.25,0.000078,content,noun,this work
+emphasise,0.001102,0.000490,2.25,0.000612,style,verb,this work
+normalizes,0.000244,0.000108,2.25,0.000135,style,verb,this work
+stabilisation,0.000568,0.000252,2.25,0.000315,content,noun,this work
+prognostically,0.000377,0.000168,2.25,0.000209,content,adverb,this work
+anatomies,0.000248,0.000111,2.25,0.000138,content,noun,this work
+candidacy,0.000404,0.000180,2.25,0.000224,content,noun,this work
+jointly,0.006456,0.002877,2.24,0.003580,style,adverb,this work
+uneventfully,0.000483,0.000215,2.24,0.000268,content,adverb,this work
+exertional,0.000745,0.000332,2.24,0.000413,content,adjective,this work
+emulated,0.000297,0.000133,2.24,0.000165,style,verb,this work
+unexplained,0.002910,0.001298,2.24,0.001611,style,adjective,this work
+transitions,0.008706,0.003885,2.24,0.004821,style,noun,this work
+preperitoneal,0.000192,0.000086,2.24,0.000106,content,adjective,this work
+uniting,0.000143,0.000064,2.24,0.000079,style,verb,this work
+stabilization,0.008901,0.003978,2.24,0.004923,content,noun,this work
+preparedness,0.003761,0.001683,2.23,0.002078,content,noun,this work
+limited,0.154219,0.069064,2.23,0.085155,style,adjective,this work
+chembl,0.000252,0.000113,2.23,0.000139,content,noun,this work
+inconsistencies,0.001930,0.000864,2.23,0.001065,style,noun,this work
+suboptimal,0.006987,0.003130,2.23,0.003857,style,adjective,this work
+eqtls,0.000219,0.000098,2.23,0.000121,content,noun,this work
+deubiquitinase,0.000317,0.000142,2.23,0.000175,content,noun,this work
+personalization,0.001085,0.000487,2.23,0.000598,content,noun,this work
+override,0.000279,0.000125,2.23,0.000154,style,verb,this work
+reasoning,0.004341,0.001949,2.23,0.002392,content/style,noun,this work
+optimisation,0.001786,0.000803,2.23,0.000984,content,noun,this work
+heatwave,0.000202,0.000091,2.22,0.000111,content,noun,this work
+maladaptive,0.002681,0.001205,2.22,0.001475,content,adjective,this work
+neurohormonal,0.000239,0.000108,2.22,0.000132,content,adjective,this work
+narrative,0.019611,0.008825,2.22,0.010786,content/style,noun,this work
+confined,0.005645,0.002540,2.22,0.003105,style,adjective,this work
+definitively,0.000968,0.000436,2.22,0.000532,style,adverb,this work
+causal,0.017675,0.007969,2.22,0.009707,content/style,adjective,this work
+profiled,0.002155,0.000972,2.22,0.001184,content,verb,this work
+targeted,0.069226,0.031215,2.22,0.038011,content/style,adjective,this work
+disorganization,0.000649,0.000293,2.22,0.000356,content,noun,this work
+unattainable,0.000242,0.000109,2.22,0.000133,style,adjective,this work
+poised,0.000801,0.000362,2.22,0.000440,style,verb,kobak2025
+unavailable,0.003335,0.001505,2.22,0.001830,style,adjective,this work
+renoprotective,0.000489,0.000221,2.22,0.000269,content,adjective,this work
+sustain,0.005158,0.002329,2.21,0.002829,style,verb,this work
+radiance,0.000167,0.000075,2.21,0.000092,content,noun,this work
+cutoffs,0.001387,0.000626,2.21,0.000761,content,noun,this work
+neurovascular,0.002437,0.001101,2.21,0.001335,content,adjective,this work
+interchain,0.000159,0.000072,2.21,0.000087,content,adjective,this work
+remodelling,0.002326,0.001052,2.21,0.001274,content/style,noun,this work
+externally,0.003037,0.001374,2.21,0.001663,style,adverb,this work
+sacituzumab,0.000140,0.000063,2.21,0.000077,content,noun,this work
+explicitly,0.005691,0.002576,2.21,0.003115,style,adverb,this work
+deferred,0.000679,0.000307,2.21,0.000371,style,verb,this work
+exceeded,0.007134,0.003233,2.21,0.003901,style,verb,this work
+integrate,0.013180,0.005982,2.20,0.007198,style,verb,this work
+bray,0.000294,0.000133,2.20,0.000160,content,noun,this work
+lever,0.000533,0.000242,2.20,0.000291,style,noun,this work
+multicenter,0.019191,0.008725,2.20,0.010466,content,adjective,this work
+inaccuracies,0.000484,0.000220,2.20,0.000264,content,noun,kobak2025
+retear,0.000182,0.000083,2.20,0.000099,content,noun,this work
+chase,0.000254,0.000116,2.20,0.000138,content,noun,this work
+stratified,0.026102,0.011892,2.19,0.014210,content,adjective,this work
+narrowly,0.000377,0.000172,2.19,0.000205,style,adverb,this work
+attenuates,0.003139,0.001431,2.19,0.001708,style,verb,this work
+vigilant,0.000987,0.000450,2.19,0.000537,content,adjective,kobak2025
+storytelling,0.000363,0.000165,2.19,0.000197,content,noun,this work
+enhancements,0.001531,0.000698,2.19,0.000832,style,nount,kobak2025
+expressiveness,0.000128,0.000058,2.19,0.000070,content,noun,this work
+bronchoscopic,0.000443,0.000202,2.19,0.000241,content,adjective,this work
+cramer,0.000250,0.000114,2.19,0.000136,content,noun,this work
+neuroplasticity,0.001013,0.000463,2.19,0.000551,content,noun,this work
+mbbs,0.000133,0.000061,2.19,0.000072,content,noun,this work
+negotiation,0.000561,0.000256,2.19,0.000305,content,noun,this work
+outputs,0.005307,0.002425,2.19,0.002882,style,noun,this work
+dynamically,0.005779,0.002641,2.19,0.003137,style,adverb,this work
+confines,0.000274,0.000125,2.19,0.000149,style,verb,this work
+assessable,0.000283,0.000130,2.19,0.000154,content,adjective,this work
+carries,0.004041,0.001850,2.18,0.002191,style,verb,this work
+evidentiary,0.000485,0.000222,2.18,0.000263,style,adjective,this work
+converge,0.002290,0.001049,2.18,0.001241,style,verb,this work
+continuity,0.005441,0.002493,2.18,0.002948,style,noun,this work
+overt,0.002640,0.001210,2.18,0.001430,style,adjective,this work
+formal,0.008649,0.003965,2.18,0.004684,style,adjective,this work
+fascial,0.000627,0.000288,2.18,0.000340,content,adjective,this work
+represents,0.032687,0.014985,2.18,0.017702,style,verb,this work
+restored,0.010586,0.004856,2.18,0.005730,style,verb,this work
+robins,0.001623,0.000744,2.18,0.000878,content,noun,kobak2025
+prescriptive,0.000258,0.000119,2.18,0.000140,style,adjective,this work
+increasingly,0.037176,0.017073,2.18,0.020103,style,adverb,this work
+relied,0.003479,0.001598,2.18,0.001881,style,verb,this work
+contextual,0.007893,0.003627,2.18,0.004266,style,adjective,this work
+destabilize,0.000465,0.000214,2.18,0.000251,style,verb,this work
+oncologic,0.003252,0.001495,2.18,0.001757,content,adjective,this work
+payloads,0.000565,0.000260,2.18,0.000305,content,noun,this work
+reconfigured,0.000249,0.000115,2.17,0.000135,style,verb,this work
+plausibly,0.000437,0.000201,2.17,0.000236,style,adverb,this work
+demonstrates,0.037557,0.017284,2.17,0.020274,style,verb,kobak2025
+heterogeneous,0.028792,0.013252,2.17,0.015540,content/style,adjective,this work
+emphasizes,0.007660,0.003527,2.17,0.004133,style,verb,kobak2025
+tunable,0.007456,0.003433,2.17,0.004023,content,adjective,this work
+longstanding,0.001274,0.000587,2.17,0.000687,style,adjective,this work
+dictates,0.000744,0.000343,2.17,0.000401,style,verb,this work
+elevated,0.055021,0.025384,2.17,0.029637,style,verb,kobak2025
+preanalytical,0.000198,0.000091,2.17,0.000107,content,adjective,this work
+amid,0.001352,0.000624,2.17,0.000728,style,preposition,kobak2025
+pragmatic,0.003964,0.001830,2.17,0.002134,style,adjective,this work
+rational,0.011245,0.005191,2.17,0.006055,content/style,adjective,this work
+plateaus,0.000255,0.000118,2.17,0.000137,style,verb,this work
+fibrotic,0.004635,0.002141,2.16,0.002494,content,adjective,this work
+unannotated,0.000210,0.000097,2.16,0.000113,content,adjective,this work
+directs,0.000562,0.000260,2.16,0.000302,style,verb,this work
+gradients,0.004386,0.002029,2.16,0.002356,content,noun,this work
+foundations,0.002202,0.001019,2.16,0.001183,style,noun,this work
+resolved,0.015465,0.007158,2.16,0.008306,style,verb,this work
+bypasses,0.000413,0.000191,2.16,0.000222,style,verb,this work
+conceal,0.000215,0.000100,2.16,0.000115,style,verb,this work
+systematically,0.041126,0.019055,2.16,0.022071,style,adverb,this work
+minimizing,0.006189,0.002867,2.16,0.003321,content/style,verb,kobak2025
+capturing,0.006090,0.002822,2.16,0.003268,style,verb,this work
+twas,0.000175,0.000081,2.16,0.000094,content,noun,this work
+oriented,0.011327,0.005251,2.16,0.006076,style,adjective,this work
+tripod,0.000288,0.000134,2.16,0.000155,content,noun,this work
+misidentification,0.000243,0.000113,2.16,0.000130,content,noun,this work
+personalized,0.016502,0.007654,2.16,0.008848,content,adjective,kobak2025
+charls,0.000989,0.000459,2.16,0.000531,content,noun,this work
+driver,0.010024,0.004650,2.16,0.005374,content,noun,this work
+exacerbates,0.002106,0.000978,2.15,0.001128,style,verb,this work
+interplay,0.010267,0.004768,2.15,0.005499,style,noun,kobak2025
+paradigm,0.013043,0.006061,2.15,0.006982,style,noun,this work
+internships,0.000123,0.000057,2.15,0.000066,content,noun,this work
+revealing,0.014028,0.006521,2.15,0.007506,style,verb,kobak2025
+microglial,0.003481,0.001619,2.15,0.001862,content,adjective,this work
+compounded,0.001472,0.000685,2.15,0.000787,style,verb,this work
+overcomes,0.001960,0.000913,2.15,0.001047,style,verb,this work
+nuance,0.000229,0.000107,2.15,0.000122,style,noun,this work
+solvation,0.001322,0.000616,2.15,0.000706,content,noun,this work
+braun,0.001029,0.000480,2.14,0.000549,content,noun,this work
+distinguishing,0.008384,0.003909,2.14,0.004474,style,verb,this work
+discordant,0.001829,0.000853,2.14,0.000976,content,adjective,this work
+immunomodulation,0.001556,0.000726,2.14,0.000830,content,noun,this work
+gamified,0.000335,0.000156,2.14,0.000179,content,adjective,this work
+audits,0.000624,0.000291,2.14,0.000333,content,noun,this work
+technically,0.003261,0.001522,2.14,0.001739,style,adverb,this work
+positioned,0.003813,0.001780,2.14,0.002033,style,verb,this work
+accommodating,0.000542,0.000253,2.14,0.000289,style,verb,this work
+misconceptions,0.001085,0.000506,2.14,0.000578,style,noun,this work
+metrics,0.020932,0.009774,2.14,0.011158,style,noun,this work
+decentralised,0.000193,0.000090,2.14,0.000103,content,adjective,this work
+compatibility,0.005663,0.002646,2.14,0.003017,style,noun,this work
+wilk,0.000569,0.000266,2.14,0.000303,content,noun,this work
+vendor,0.000514,0.000240,2.14,0.000274,content,noun,this work
+reassessed,0.000692,0.000323,2.14,0.000369,style,verb,this work
+chemotype,0.000235,0.000110,2.14,0.000125,content,noun,this work
+bypassing,0.000701,0.000328,2.14,0.000373,style,verb,this work
+overlap,0.009333,0.004367,2.14,0.004966,style,noun,this work
+favourable,0.004643,0.002175,2.13,0.002468,style,adjective,this work
+lasr,0.000162,0.000076,2.13,0.000086,content,noun,this work
+adoption,0.012784,0.005990,2.13,0.006794,style,noun,this work
+assessments,0.026850,0.012588,2.13,0.014261,style,noun,kobak2025
+broadly,0.008755,0.004106,2.13,0.004650,style,adverb,this work
+replaces,0.000643,0.000301,2.13,0.000341,style,verb,this work
+leaving,0.004825,0.002263,2.13,0.002562,style,verb,this work
+fhir,0.000128,0.000060,2.13,0.000068,content,noun,this work
+normalization,0.004208,0.001974,2.13,0.002234,content,noun,this work
+progressive,0.025448,0.011946,2.13,0.013502,content,adjective,this work
+optimising,0.001071,0.000503,2.13,0.000568,style,verb,this work
+quantified,0.021549,0.010117,2.13,0.011432,style,verb,this work
+refined,0.005992,0.002816,2.13,0.003177,style,verb,this work
+excluding,0.007412,0.003484,2.13,0.003929,style,verb,this work
+risking,0.000275,0.000129,2.13,0.000146,style,verb,this work
+signatures,0.011584,0.005449,2.13,0.006135,content,noun,this work
+emerging,0.046178,0.021724,2.13,0.024454,style,adjective,this work
+bioprocessing,0.000252,0.000119,2.13,0.000133,content,noun,this work
+diagnostics,0.008910,0.004192,2.13,0.004717,content,noun,this work
+informs,0.001204,0.000566,2.12,0.000637,style,verb,this work
+speculative,0.000358,0.000168,2.12,0.000189,style,adjective,this work
+separable,0.000650,0.000306,2.12,0.000344,content,adjective,this work
+harmonization,0.001355,0.000639,2.12,0.000717,content/style,noun,this work
+energetics,0.001165,0.000549,2.12,0.000616,content,noun,this work
+improvements,0.029286,0.013813,2.12,0.015473,style,noun,this work
+metatranscriptomic,0.000230,0.000108,2.12,0.000121,content,adjective,this work
+clonogenicity,0.000230,0.000108,2.12,0.000121,content,noun,this work
+settings,0.044363,0.020933,2.12,0.023430,style,noun,this work
+introduces,0.009737,0.004595,2.12,0.005142,style,adjective,kobak2025
+amplify,0.002603,0.001229,2.12,0.001375,style,verb,this work
+undermining,0.000760,0.000359,2.12,0.000401,style,verb,this work
+coinciding,0.001065,0.000503,2.12,0.000562,style,verb,this work
+weaker,0.004853,0.002296,2.11,0.002557,style,adjective,this work
+encompass,0.001719,0.000813,2.11,0.000905,style,verb,kobak2025
+survivorship,0.002003,0.000949,2.11,0.001055,content,noun,this work
+limitations,0.042201,0.019983,2.11,0.022218,style,noun,kobak2025
+multiplicity,0.001074,0.000509,2.11,0.000565,style,noun,this work
+caution,0.005230,0.002477,2.11,0.002753,style,noun,this work
+overlapping,0.008832,0.004185,2.11,0.004647,style,adjective,this work
+restructured,0.000261,0.000124,2.11,0.000137,style,verb,this work
+routine,0.031246,0.014812,2.11,0.016434,style,adjective,this work
+coherent,0.003923,0.001860,2.11,0.002063,style,adjective,this work
+preliminary,0.018937,0.008986,2.11,0.009951,style,adjective,this work
+preclinical,0.016112,0.007645,2.11,0.008466,content,adjective,this work
+pairwise,0.004422,0.002098,2.11,0.002323,content,adjective,this work
+aurocs,0.000285,0.000135,2.11,0.000150,content,noun,this work
+variability,0.029679,0.014088,2.11,0.015592,content,noun,this work
+incomplete,0.010081,0.004789,2.10,0.005292,style,adjective,this work
+mismatches,0.000789,0.000375,2.10,0.000414,style,noun,this work
+dissecting,0.001197,0.000569,2.10,0.000628,style,verb,this work
+abolishes,0.000474,0.000225,2.10,0.000249,style,verb,this work
+immunopathological,0.000220,0.000105,2.10,0.000115,content,adjective,this work
+nrmse,0.000148,0.000070,2.10,0.000077,content,noun,this work
+drove,0.001407,0.000670,2.10,0.000738,style,verb,this work
+unexplored,0.007519,0.003579,2.10,0.003940,style,adjective,kobak2025
+geometrically,0.000487,0.000232,2.10,0.000255,content,adverb,this work
+gdmt,0.000254,0.000121,2.10,0.000133,content,noun,this work
+redefine,0.000739,0.000352,2.10,0.000387,style,verb,this work
+actionability,0.000416,0.000198,2.10,0.000218,style,noun,this work
+strategies,0.128693,0.061292,2.10,0.067401,style,noun,kobak2025
+triage,0.003128,0.001492,2.10,0.001637,content,noun,this work
+enduring,0.001245,0.000594,2.10,0.000651,style,verb,kobak2025
+hematologic,0.003832,0.001827,2.10,0.002004,content,adjective,this work
+wald,0.000411,0.000196,2.10,0.000215,content,noun,this work
+nutritionally,0.000620,0.000296,2.10,0.000324,content,adverb,this work
+scaffolded,0.000374,0.000179,2.10,0.000196,content,verb,kobak2025
+anatomical,0.015978,0.007624,2.10,0.008355,content,adjective,this work
+unimodal,0.000652,0.000311,2.10,0.000341,content,adjective,this work
+nonsignificant,0.001920,0.000916,2.10,0.001004,content,adjective,this work
+proteomic,0.006691,0.003194,2.10,0.003498,content,adjective,this work
+microarchitecture,0.000679,0.000324,2.10,0.000355,content,noun,this work
+stabilizing,0.004619,0.002205,2.09,0.002414,style,verb,this work
+beneficence,0.000185,0.000089,2.09,0.000097,content,noun,this work
+logistical,0.001847,0.000882,2.09,0.000965,style,adjective,this work
+proceeds,0.001899,0.000907,2.09,0.000992,style,verb,this work
+findings,0.301053,0.143762,2.09,0.157291,style,noun,kobak2025
+institutional,0.014634,0.006991,2.09,0.007643,content,adjective,this work
+precise,0.025922,0.012393,2.09,0.013529,style,adjective,kobak2025
+redox,0.012691,0.006070,2.09,0.006621,content,noun,this work
+dual,0.036360,0.017397,2.09,0.018963,style,adjective,this work
+glycolytic,0.002085,0.000998,2.09,0.001087,content,adjective,this work
+adapts,0.000743,0.000356,2.09,0.000388,style,verb,this work
+pretraining,0.000597,0.000286,2.09,0.000311,content,noun,this work
+drift,0.002539,0.001216,2.09,0.001324,content,noun,this work
+graded,0.005061,0.002424,2.09,0.002637,content,adjective,this work
+merges,0.000197,0.000094,2.09,0.000103,style,verb,kobak2025
+microdomains,0.000237,0.000113,2.09,0.000123,content,noun,this work
+destabilization,0.001126,0.000540,2.09,0.000586,content,noun,this work
+evasion,0.004078,0.001956,2.09,0.002122,content,noun,this work
+toxicology,0.001971,0.000946,2.08,0.001026,content,noun,this work
+minimizes,0.001332,0.000639,2.08,0.000693,style,verb,this work
+emotionally,0.001213,0.000583,2.08,0.000631,content,adverb,this work
+dependencies,0.002698,0.001296,2.08,0.001402,style,noun,this work
+assessor,0.000710,0.000341,2.08,0.000369,content,noun,this work
+paired,0.013728,0.006595,2.08,0.007133,content,adjective,this work
+eliminates,0.001729,0.000831,2.08,0.000899,style,verb,this work
+balanced,0.009633,0.004636,2.08,0.004997,style,adjective,this work
+gating,0.001646,0.000793,2.08,0.000854,content,noun,this work
+underused,0.000492,0.000237,2.08,0.000255,style,adjective,this work
+redesign,0.000715,0.000344,2.08,0.000371,content,noun,this work
+detectable,0.008312,0.004003,2.08,0.004309,style,adjective,this work
+mmat,0.000283,0.000136,2.08,0.000147,content,noun,this work
+conventional,0.061258,0.029517,2.08,0.031741,style,adjective,this work
+faces,0.005210,0.002511,2.08,0.002700,content/style,noun/verb,kobak2025
+interindividual,0.001218,0.000587,2.07,0.000631,content,adjective,this work
+sses,0.000110,0.000053,2.07,0.000057,content,noun,this work
+subperiosteal,0.000138,0.000067,2.07,0.000072,content,adjective,this work
+divergent,0.005145,0.002480,2.07,0.002665,style,adjective,this work
+observables,0.000423,0.000204,2.07,0.000219,content,noun,this work
+cristae,0.000306,0.000147,2.07,0.000158,content,noun,this work
+expanding,0.010834,0.005227,2.07,0.005607,style,verb,this work
+interphase,0.001069,0.000516,2.07,0.000553,content,noun,this work
+symbolic,0.000957,0.000462,2.07,0.000495,content,adjective,this work
+contextualization,0.000212,0.000102,2.07,0.000110,style,noun,this work
+shifted,0.006147,0.002968,2.07,0.003179,style,verb,this work
+advocating,0.000817,0.000394,2.07,0.000422,style,verb,kobak2025
+comparatively,0.004654,0.002248,2.07,0.002406,style,adverb,this work
+exhibits,0.026577,0.012839,2.07,0.013739,style,verb,kobak2025
+contrasting,0.003961,0.001915,2.07,0.002046,style,verb,this work
+transcriptomics,0.006575,0.003179,2.07,0.003396,content,noun,this work
+metabolically,0.002013,0.000974,2.07,0.001039,content,adverb,this work
+multidisciplinary,0.016897,0.008177,2.07,0.008720,content,adjective,this work
+leadless,0.000194,0.000094,2.06,0.000100,content,adjective,this work
+reclassified,0.000728,0.000353,2.06,0.000375,content,verb,this work
+beneath,0.000900,0.000436,2.06,0.000464,style,preposition,this work
+curricula,0.002583,0.001252,2.06,0.001331,content,noun,this work
+calibrated,0.003619,0.001754,2.06,0.001865,content,adjective,this work
+cohorts,0.027262,0.013218,2.06,0.014044,content,noun,this work
+niches,0.002198,0.001066,2.06,0.001132,content,noun,this work
+physiologically,0.003709,0.001800,2.06,0.001909,content,adverb,this work
+objectives,0.019215,0.009327,2.06,0.009888,style,noun,this work
+representational,0.000729,0.000354,2.06,0.000375,content,adjective,this work
+perturbation,0.004138,0.002009,2.06,0.002129,content,noun,this work
+sams,0.000237,0.000115,2.06,0.000122,content,noun,this work
+compelling,0.002572,0.001249,2.06,0.001323,style,adjective,kobak2025
+unweighted,0.000585,0.000284,2.06,0.000301,content,adjective,this work
+limiting,0.018361,0.008923,2.06,0.009438,style,verb,this work
+uphold,0.000247,0.000120,2.06,0.000127,style,verb,kobak2025
+predominance,0.003682,0.001790,2.06,0.001891,style,noun,this work
+permissive,0.001083,0.000527,2.06,0.000557,style,adjective,this work
+discrepancies,0.004024,0.001958,2.05,0.002066,style,noun,this work
+exhibit,0.032394,0.015767,2.05,0.016627,style,verb,kobak2025
+ergonomic,0.000746,0.000363,2.05,0.000383,content,adjective,this work
+associations,0.068167,0.033186,2.05,0.034981,style,noun,this work
+sentinels,0.000249,0.000121,2.05,0.000128,content,noun,this work
+subtyping,0.000886,0.000432,2.05,0.000455,content,noun,this work
+dominate,0.001619,0.000789,2.05,0.000830,style,verb,this work
+nvidia,0.000180,0.000088,2.05,0.000092,content,noun,this work
+rechallenge,0.000449,0.000219,2.05,0.000230,content,noun,this work
+identifiable,0.001812,0.000883,2.05,0.000929,style,adjective,this work
+precision,0.032988,0.016092,2.05,0.016896,content/style,noun,this work
+modifiable,0.006269,0.003058,2.05,0.003211,content,adjective,this work
+attenuated,0.019542,0.009537,2.05,0.010005,style,verb,this work
+polyubiquitination,0.000283,0.000138,2.05,0.000145,content,noun,this work
+shifting,0.005373,0.002625,2.05,0.002749,style,verb,this work
+perpetuates,0.000179,0.000088,2.05,0.000092,style,verb,this work
+buffering,0.001685,0.000824,2.05,0.000862,content,noun,this work
+directionality,0.000921,0.000450,2.05,0.000471,style,noun,this work
+reflect,0.018642,0.009114,2.05,0.009528,style,verb,this work
+omission,0.000984,0.000481,2.05,0.000503,style,noun,this work
+avoidable,0.000915,0.000447,2.05,0.000467,style,adjective,this work
+window,0.009596,0.004696,2.04,0.004900,content,noun,this work
+upgrades,0.000242,0.000118,2.04,0.000123,content,noun,this work
+configurations,0.007217,0.003532,2.04,0.003685,style,noun,this work
+algorithmic,0.002020,0.000989,2.04,0.001031,content,adjective,this work
+structured,0.043184,0.021166,2.04,0.022018,style,adjective,this work
+synergistically,0.005148,0.002524,2.04,0.002624,style,adverb,this work
+genuine,0.001308,0.000641,2.04,0.000667,style,adjective,this work
+hepatology,0.000439,0.000215,2.04,0.000224,content,noun,this work
+antibonding,0.000130,0.000064,2.04,0.000066,content,noun,this work
+enforcing,0.000513,0.000252,2.04,0.000261,style,verb,this work
+implementable,0.000315,0.000154,2.04,0.000160,style,adjective,this work
+recognised,0.003454,0.001696,2.04,0.001758,style,verb,this work
+bioorthogonal,0.000316,0.000155,2.04,0.000161,content,adjective,kobak2025
+breakdowns,0.000149,0.000073,2.04,0.000076,style,noun,this work
+overcoming,0.005048,0.002483,2.03,0.002565,style,verb,this work
+matrices,0.007501,0.003693,2.03,0.003808,content,noun,this work
+emphasize,0.009360,0.004610,2.03,0.004750,style,verb,kobak2025
+comparable,0.036776,0.018117,2.03,0.018659,style,adjective,this work
+gaps,0.023122,0.011391,2.03,0.011731,style,noun,this work
+reorientation,0.000465,0.000229,2.03,0.000236,style,noun,this work
+demonstrations,0.000744,0.000367,2.03,0.000377,style,noun,this work
+precede,0.001071,0.000528,2.03,0.000543,style,verb,this work
+densification,0.000477,0.000235,2.03,0.000242,content,noun,this work
+partitioned,0.000922,0.000454,2.03,0.000467,content,adjective,this work
+proportionate,0.000492,0.000243,2.03,0.000250,style,adjective,this work
+positional,0.001707,0.000842,2.03,0.000865,content,adjective,this work
+lies,0.003521,0.001738,2.03,0.001783,content/style,noun/verb,kobak2025
+coordination,0.013684,0.006753,2.03,0.006930,style,noun,this work
+standardize,0.002088,0.001030,2.03,0.001057,content/style,verb,this work
+certainty,0.006430,0.003175,2.03,0.003255,style,noun,this work
+explanations,0.005035,0.002486,2.03,0.002549,style,noun,this work
+multiplanar,0.000356,0.000176,2.02,0.000180,content,adjective,this work
+reproducibly,0.000501,0.000247,2.02,0.000253,style,adverb,this work
+identifiers,0.000636,0.000314,2.02,0.000322,content,noun,this work
+balancing,0.004587,0.002267,2.02,0.002321,style,verb,this work
+arboviral,0.000268,0.000132,2.02,0.000136,content,adjective,this work
+discontinuities,0.000287,0.000142,2.02,0.000145,content,noun,this work
+netosis,0.000331,0.000164,2.02,0.000168,content,noun,this work
+ethnopharmacological,0.000203,0.000100,2.02,0.000102,content,adjective,this work
+behaviorally,0.000731,0.000362,2.02,0.000370,content,adverb,this work
+robustly,0.002693,0.001333,2.02,0.001360,style,adverb,this work
+understood,0.040180,0.019900,2.02,0.020280,style,verb,this work
+enlarging,0.000881,0.000437,2.02,0.000445,style,verb,this work
+protocols,0.021679,0.010744,2.02,0.010935,content,noun,this work
+underpins,0.000977,0.000484,2.02,0.000493,style,verb,this work
+plausible,0.004303,0.002133,2.02,0.002169,style,adjective,this work
+safeguarding,0.001128,0.000559,2.02,0.000568,content,verb,kobak2025
+prehabilitation,0.000437,0.000217,2.02,0.000220,content,noun,this work
+emulating,0.000236,0.000117,2.02,0.000119,style,verb,kobak2025
+mitigated,0.004920,0.002442,2.02,0.002479,content,verb,kobak2025
+valorisation,0.000225,0.000112,2.02,0.000113,content,noun,this work
+dpcr,0.000140,0.000070,2.01,0.000071,content,noun,this work
+sasp,0.000651,0.000323,2.01,0.000328,content,noun,this work
+lipidomics,0.000979,0.000487,2.01,0.000493,content,noun,this work
+cascades,0.002670,0.001328,2.01,0.001342,content,noun,this work
+dermatologic,0.000912,0.000454,2.01,0.000458,content,adjective,this work
+formulations,0.009188,0.004571,2.01,0.004617,content,noun,this work
+jahn,0.000172,0.000086,2.01,0.000086,content,noun,this work
+agonism,0.000501,0.000250,2.01,0.000252,content,noun,this work
+utility,0.025882,0.012883,2.01,0.012999,style,noun,this work
+biphasic,0.001713,0.000853,2.01,0.000860,content,adjective,this work
+associative,0.001376,0.000685,2.01,0.000691,content,adjective,this work
+misalignments,0.000138,0.000069,2.01,0.000069,style,noun,this work
+overtreatment,0.000647,0.000322,2.01,0.000325,content,noun,this work
+nanodomains,0.000148,0.000074,2.01,0.000074,content,noun,this work
+withheld,0.000336,0.000168,2.01,0.000169,style,verb,this work
+clarifies,0.001974,0.000983,2.01,0.000990,style,verb,this work
+extensible,0.000346,0.000172,2.01,0.000174,style,adjective,this work
+raising,0.005431,0.002709,2.00,0.002722,style,verb,this work
+adiposity,0.002704,0.001349,2.00,0.001355,content,noun,this work
+solely,0.006058,0.003023,2.00,0.003035,style,adverb,this work
+localized,0.015435,0.007701,2.00,0.007733,content,adjective,this work
+advances,0.030469,0.015209,2.00,0.015260,style,noun,this work
+strengthening,0.010693,0.005337,2.00,0.005355,style,verb,this work
+poses,0.011730,0.005856,2.00,0.005874,style,verb,kobak2025
+neurobiological,0.002146,0.001071,2.00,0.001074,content,adjective,this work
+suppression,0.016786,0.008384,2.00,0.008403,content,noun,this work
+serving,0.006748,0.003371,2.00,0.003376,style,verb,kobak2025
+configurational,0.000496,0.000248,2.00,0.000248,content,adjective,this work
+incorporation,0.010573,0.005284,2.00,0.005289,style,noun,this work
+declines,0.004378,0.002189,2.00,0.002189,style,verb,this work
+silhouette,0.000304,0.000152,2.00,0.000152,content,noun,this work
+unimpaired,0.000556,0.000278,2.00,0.000278,content,adjective,this work
+lacked,0.003137,0.001569,2.00,0.001567,style,verb,this work
+experiential,0.001928,0.000965,2.00,0.000963,content/style,adjective,this work
+inflection,0.001060,0.000531,2.00,0.000530,style,noun,this work
+visium,0.000189,0.000095,2.00,0.000095,content,noun,this work
+layouts,0.000285,0.000143,2.00,0.000142,content,noun,this work
+necessitates,0.003176,0.001590,2.00,0.001585,style,verb,kobak2025
+microdroplet,0.000139,0.000070,2.00,0.000069,content,noun,this work
+faithfully,0.000535,0.000268,2.00,0.000267,style,adverb,this work
+authored,0.000351,0.000176,2.00,0.000175,style,verb,this work
+tfsi,0.000140,0.000070,1.99,0.000070,content,noun,this work
+uniquely,0.004070,0.002042,1.99,0.002028,style,adverb,this work
+drivers,0.010285,0.005162,1.99,0.005123,style,noun,this work
+hierarchies,0.000654,0.000328,1.99,0.000325,style,noun,this work
+kinetically,0.000835,0.000419,1.99,0.000415,content,adverb,this work
+partitioning,0.002546,0.001279,1.99,0.001267,content,noun,this work
+concordance,0.006480,0.003257,1.99,0.003223,content,noun,this work
+accompanied,0.021679,0.010896,1.99,0.010783,style,verb,this work
+disrupted,0.008713,0.004380,1.99,0.004333,style,verb,this work
+unlock,0.000711,0.000357,1.99,0.000353,style,verb,this work
+visibility,0.002272,0.001143,1.99,0.001129,style,noun,this work
+otologic,0.000212,0.000107,1.99,0.000105,content,adjective,this work
+representing,0.016545,0.008326,1.99,0.008219,style,verb,this work
+shaped,0.015864,0.007985,1.99,0.007879,style,verb,this work
+approximately,0.038100,0.019183,1.99,0.018917,style,adverb,this work
+guiding,0.008693,0.004378,1.99,0.004316,style,verb,this work
+existential,0.000645,0.000325,1.98,0.000320,content,adjective,this work
+regulatory,0.041981,0.021155,1.98,0.020827,content,adjective,this work
+bedside,0.003003,0.001514,1.98,0.001489,content,adjective,this work
+reliably,0.005884,0.002966,1.98,0.002918,style,adverb,this work
+sonodynamic,0.000306,0.000154,1.98,0.000152,content,adjective,this work
+phased,0.000993,0.000501,1.98,0.000492,style,adjective,this work
+collapse,0.003507,0.001769,1.98,0.001738,style,noun,this work
+metapneumovirus,0.000219,0.000111,1.98,0.000109,content,noun,this work
+strengthens,0.001958,0.000989,1.98,0.000969,style,verb,this work
+explainability,0.001136,0.000574,1.98,0.000562,content/style,noun,this work
+microstructural,0.002846,0.001438,1.98,0.001407,content,adjective,this work
+lvot,0.000209,0.000105,1.98,0.000103,content,noun,this work
+alps,0.000412,0.000208,1.98,0.000204,content,noun,this work
+staffing,0.001828,0.000924,1.98,0.000904,content,noun,this work
+trueness,0.000303,0.000153,1.98,0.000150,content,noun,this work
+inherent,0.009039,0.004572,1.98,0.004468,style,adjective,kobak2025
+adaptation,0.019405,0.009821,1.98,0.009584,content/style,noun,this work
+canonical,0.006791,0.003437,1.98,0.003354,content/style,adjective,this work
+reductionist,0.000239,0.000121,1.98,0.000118,style,adjective,this work
+braak,0.000184,0.000093,1.97,0.000091,content,noun,this work
+distinctiveness,0.000295,0.000149,1.97,0.000146,style,noun,this work
+compartmentalization,0.000630,0.000319,1.97,0.000311,content,noun,this work
+aria,0.000187,0.000095,1.97,0.000092,content,noun,this work
+reinforces,0.001430,0.000726,1.97,0.000704,style,verb,this work
+compact,0.006095,0.003094,1.97,0.003001,style,adjective,this work
+ferritinophagy,0.000203,0.000103,1.97,0.000100,content,noun,this work
+profiles,0.038334,0.019468,1.97,0.018866,content/style,noun,this work
+endmt,0.000137,0.000070,1.97,0.000067,content,noun,this work
+shorthair,0.000143,0.000072,1.97,0.000070,content,noun,this work
+nonspecific,0.003712,0.001886,1.97,0.001826,content,adjective,this work
+preferential,0.002889,0.001469,1.97,0.001420,style,adjective,this work
+biofunctional,0.000138,0.000070,1.97,0.000068,content,adjective,this work
+druggability,0.000274,0.000139,1.97,0.000135,content,noun,this work
+facilitating,0.013119,0.006677,1.96,0.006442,style,verb,kobak2025
+heterogeneity,0.039887,0.020303,1.96,0.019584,content/style,noun,this work
+immunoregulatory,0.000982,0.000500,1.96,0.000482,content,adjective,this work
+patterns,0.065906,0.033556,1.96,0.032350,style,noun,this work
+selectively,0.009984,0.005084,1.96,0.004901,style,adverb,this work
+synchronized,0.001722,0.000877,1.96,0.000845,style,adjective,this work
+compiles,0.000309,0.000157,1.96,0.000152,style,verb,this work
+chemogenetic,0.000513,0.000261,1.96,0.000252,content,adjective,this work
+generational,0.000501,0.000255,1.96,0.000246,content,adjective,this work
+sharper,0.000269,0.000137,1.96,0.000132,style,adjective,this work
+versatile,0.008680,0.004422,1.96,0.004258,style,adjective,this work
+extrapolation,0.001076,0.000548,1.96,0.000528,content,noun,this work
+computable,0.000200,0.000102,1.96,0.000098,content,adjective,this work
+reserved,0.001170,0.000596,1.96,0.000573,style,adjective,this work
+biomechanically,0.000360,0.000184,1.96,0.000176,content,adverb,this work
+contributions,0.012406,0.006331,1.96,0.006076,style,noun,this work
+foundation,0.019754,0.010080,1.96,0.009674,style,noun,this work
+reprogrammed,0.000727,0.000371,1.96,0.000356,content/style,verb,this work
+leave,0.004095,0.002092,1.96,0.002003,style,verb,this work
+caregiving,0.002299,0.001175,1.96,0.001124,content,noun,this work
+prompt,0.008016,0.004097,1.96,0.003919,content/style,noun,this work
+manageable,0.001815,0.000928,1.96,0.000887,style,adjective,this work
+confounded,0.000939,0.000480,1.96,0.000459,content,adjective,this work
+assembles,0.000507,0.000259,1.96,0.000247,style,verb,this work
+ambiguity,0.001700,0.000870,1.96,0.000831,style,noun,this work
+phenylboronic,0.000212,0.000108,1.95,0.000103,content,adjective,this work
+ctdna,0.000957,0.000490,1.95,0.000468,content,noun,this work
+ctcae,0.000601,0.000308,1.95,0.000294,content,noun,this work
+requiring,0.022862,0.011704,1.95,0.011158,style,verb,this work
+traditionally,0.007249,0.003713,1.95,0.003536,style,adverb,this work
+extends,0.005367,0.002750,1.95,0.002617,style,verb,this work
+shapiro,0.000583,0.000299,1.95,0.000284,content,noun,this work
+synergy,0.004358,0.002234,1.95,0.002124,style,noun,this work
+valorization,0.001973,0.001012,1.95,0.000962,content,noun,this work
+standardisation,0.000920,0.000472,1.95,0.000448,content/style,noun,this work
+reformulation,0.000217,0.000111,1.95,0.000106,content,noun,this work
+ablations,0.000372,0.000191,1.95,0.000181,content,noun,this work
+landscapes,0.002782,0.001428,1.95,0.001354,content/style,noun,this work
+conformationally,0.000299,0.000154,1.95,0.000146,content,adverb,this work
+empathetic,0.000433,0.000222,1.95,0.000211,style,adjective,this work
+endorsement,0.000837,0.000430,1.95,0.000407,style,noun,this work
+engagers,0.000269,0.000138,1.94,0.000130,content,noun,this work
+hyperexcitability,0.000505,0.000260,1.94,0.000245,content,noun,this work
+demanding,0.003604,0.001853,1.94,0.001750,style,adjective,this work
+shift,0.022374,0.011510,1.94,0.010865,style,noun,this work
+edna,0.000361,0.000186,1.94,0.000175,content,noun,this work
+immunomodulatory,0.006122,0.003150,1.94,0.002972,content,adjective,this work
+perturbations,0.003950,0.002032,1.94,0.001917,content,noun,this work
+modularity,0.000643,0.000331,1.94,0.000312,style,noun,this work
+regularized,0.000765,0.000394,1.94,0.000371,content,adjective,this work
+completers,0.000304,0.000157,1.94,0.000148,content,noun,this work
+delays,0.006102,0.003143,1.94,0.002960,style,noun,this work
+ceiling,0.001043,0.000537,1.94,0.000505,style,noun,this work
+reassess,0.000351,0.000181,1.94,0.000170,style,verb,this work
+curtis,0.000314,0.000162,1.94,0.000152,content,noun,this work
+relies,0.009056,0.004669,1.94,0.004387,style,verb,this work
+drawing,0.007085,0.003653,1.94,0.003432,style,verb,this work
+compliant,0.002137,0.001102,1.94,0.001035,style,adjective,this work
+recirculating,0.000176,0.000091,1.94,0.000085,content,adjective,this work
+biosecurity,0.000679,0.000351,1.94,0.000329,content,noun,this work
+ordering,0.002270,0.001172,1.94,0.001098,style,noun,this work
+minimal,0.022868,0.011805,1.94,0.011063,style,adjective,this work
+supported,0.034095,0.017602,1.94,0.016493,style,verb,this work
+domestically,0.000157,0.000081,1.94,0.000076,content,adverb,kobak2025
+sparing,0.004114,0.002125,1.94,0.001989,content,adjective,this work
+intracanal,0.000178,0.000092,1.94,0.000086,content,adjective,this work
+psychometrically,0.000697,0.000360,1.93,0.000337,content,adverb,this work
+coreq,0.000578,0.000299,1.93,0.000279,content,noun,kobak2025
+deconvolution,0.001067,0.000552,1.93,0.000515,content,noun,this work
+cavitary,0.000232,0.000120,1.93,0.000112,content,adjective,this work
+endpoints,0.011285,0.005835,1.93,0.005451,content,noun,this work
+strategic,0.005775,0.002986,1.93,0.002789,style,adjective,this work
+establishing,0.013781,0.007126,1.93,0.006655,style,verb,this work
+adsorbs,0.000180,0.000093,1.93,0.000087,content,verb,this work
+fell,0.002860,0.001479,1.93,0.001381,style,verb,this work
+establish,0.040352,0.020877,1.93,0.019475,style,verb,this work
+interdisciplinary,0.005253,0.002718,1.93,0.002535,content,adjective,this work
+dysregulated,0.006101,0.003158,1.93,0.002942,content,adjective,this work
+friedman,0.001122,0.000581,1.93,0.000541,content,noun,this work
+federated,0.001069,0.000554,1.93,0.000515,content,adjective,this work
+nuanced,0.002427,0.001257,1.93,0.001170,style,adjective,kobak2025
+specialization,0.001327,0.000687,1.93,0.000639,style,noun,this work
+scavenged,0.000242,0.000125,1.93,0.000117,content,verb,this work
+affording,0.001004,0.000520,1.93,0.000484,style,verb,this work
+indicating,0.052349,0.027130,1.93,0.025219,style,verb,kobak2025
+robustness,0.016142,0.008367,1.93,0.007775,style,noun,this work
+toothbrushing,0.000232,0.000120,1.93,0.000112,content,noun,this work
+preprocedural,0.000546,0.000283,1.93,0.000263,content,adjective,this work
+timing,0.014658,0.007602,1.93,0.007056,style,noun,this work
+dosing,0.007185,0.003727,1.93,0.003459,content,noun,this work
+dominated,0.010796,0.005600,1.93,0.005197,style,verb,this work
+identifiability,0.000232,0.000120,1.93,0.000112,content,noun,this work
+biohybrid,0.000270,0.000140,1.93,0.000130,content,adjective,this work
+engagement,0.022114,0.011477,1.93,0.010638,style,noun,this work
+proteasomal,0.000945,0.000490,1.93,0.000454,content,adjective,this work
+restricted,0.018055,0.009372,1.93,0.008683,style,adjective,this work
+domains,0.026813,0.013924,1.93,0.012889,content/style,noun,this work
+intrinsic,0.017771,0.009230,1.93,0.008542,style,adjective,this work
+redefined,0.000406,0.000211,1.93,0.000195,style,verb,this work
+reversals,0.000201,0.000105,1.93,0.000097,style,noun,this work
+spatiotemporally,0.000820,0.000426,1.92,0.000394,content,adverb,this work
+neurorehabilitation,0.000453,0.000236,1.92,0.000218,content,noun,this work
+embeddings,0.001552,0.000807,1.92,0.000745,content,noun,this work
+deconstruction,0.000197,0.000102,1.92,0.000095,content,noun,this work
+closes,0.000211,0.000110,1.92,0.000101,style,verb,this work
+splines,0.001889,0.000984,1.92,0.000906,content,noun,this work
+links,0.009259,0.004824,1.92,0.004435,style,verb,this work
+mcdonald,0.000628,0.000327,1.92,0.000301,content,noun,this work
+restoration,0.009201,0.004798,1.92,0.004403,style,noun,this work
+ambispective,0.000265,0.000138,1.92,0.000127,content,adjective,this work
+systemic,0.045483,0.023725,1.92,0.021758,content,adjective,this work
+perimenopausal,0.000290,0.000151,1.92,0.000139,content,adjective,this work
+archived,0.000844,0.000441,1.92,0.000404,content,adjective,this work
+projections,0.002942,0.001535,1.92,0.001407,style,noun,this work
+monotonically,0.000560,0.000292,1.92,0.000268,content,adverb,this work
+geometry,0.007355,0.003841,1.91,0.003514,content,noun,this work
+unreliable,0.001264,0.000660,1.91,0.000604,style,adjective,this work
+cleavable,0.000391,0.000204,1.91,0.000187,content,adjective,this work
+validating,0.003620,0.001892,1.91,0.001728,style,verb,this work
+revolutionizing,0.000351,0.000184,1.91,0.000168,style,verb,kobak2025
+careful,0.007847,0.004106,1.91,0.003741,style,adjective,this work
+chimeras,0.000555,0.000291,1.91,0.000265,content,noun,this work
+hypermetabolic,0.000263,0.000138,1.91,0.000125,content,adjective,this work
+hemodynamically,0.000755,0.000395,1.91,0.000360,content,adverb,this work
+oncology,0.011641,0.006097,1.91,0.005544,content,noun,this work
+hinder,0.004541,0.002379,1.91,0.002162,style,verb,kobak2025
+projected,0.003590,0.001881,1.91,0.001709,style,verb,this work
+hindered,0.006505,0.003409,1.91,0.003096,style,verb,this work
+microbiologic,0.000297,0.000156,1.91,0.000142,content,adjective,this work
+neuroinflammation,0.006546,0.003431,1.91,0.003115,content,noun,this work
+recalculated,0.000208,0.000109,1.91,0.000099,content,verb,this work
+dissect,0.001766,0.000927,1.91,0.000839,style,verb,this work
+testbed,0.000201,0.000105,1.91,0.000095,content,noun,this work
+exerts,0.006047,0.003173,1.91,0.002873,style,verb,this work
+definitions,0.006313,0.003314,1.91,0.003000,style,noun,this work
+authorship,0.000802,0.000421,1.90,0.000381,content,noun,this work
+legacy,0.001373,0.000721,1.90,0.000652,style,noun,this work
+attrition,0.001519,0.000798,1.90,0.000721,content,noun,this work
+pervasive,0.002145,0.001126,1.90,0.001018,style,adjective,this work
+zenodo,0.000466,0.000245,1.90,0.000221,content,noun,this work
+mcid,0.000737,0.000387,1.90,0.000350,content,noun,this work
+categorically,0.000228,0.000120,1.90,0.000108,style,adverb,this work
+omissions,0.000285,0.000150,1.90,0.000135,style,noun,this work
+expert,0.012397,0.006517,1.90,0.005879,content,noun,this work
+incremental,0.006121,0.003221,1.90,0.002900,style,adjective,this work
+ldha,0.000372,0.000196,1.90,0.000176,content,noun,this work
+thermotolerance,0.000333,0.000175,1.90,0.000158,content,noun,this work
+citing,0.000434,0.000228,1.90,0.000205,style,verb,this work
+cohesive,0.001037,0.000546,1.90,0.000491,style,adjective,this work
+representations,0.006679,0.003518,1.90,0.003162,content,noun,this work
+biomarker,0.026493,0.013954,1.90,0.012539,content,noun,this work
+reassurance,0.000665,0.000350,1.90,0.000314,style,noun,this work
+disturbances,0.007614,0.004013,1.90,0.003602,style,noun,this work
+thoughtful,0.000440,0.000232,1.90,0.000208,style,adjective,this work
+multicentre,0.004209,0.002220,1.90,0.001989,content,adjective,this work
+teaes,0.000355,0.000187,1.89,0.000168,content,noun,this work
+angiographically,0.000242,0.000128,1.89,0.000114,content,adverb,this work
+trade,0.007994,0.004221,1.89,0.003774,style,noun,this work
+consolidating,0.000530,0.000280,1.89,0.000250,style,verb,this work
+steeper,0.000933,0.000492,1.89,0.000440,style,adjective,this work
+balance,0.024473,0.012922,1.89,0.011551,style,noun,this work
+grad,0.000670,0.000354,1.89,0.000316,content,noun,this work
+anchored,0.003432,0.001812,1.89,0.001620,style,verb,this work
+xplore,0.000667,0.000352,1.89,0.000315,content,noun,this work
+condensate,0.000694,0.000366,1.89,0.000328,content,noun,this work
+provisional,0.000913,0.000482,1.89,0.000431,style,adjective,this work
+imprecision,0.000587,0.000310,1.89,0.000277,style,noun,this work
+regimes,0.003630,0.001918,1.89,0.001712,style,noun,this work
+nanovesicles,0.000342,0.000181,1.89,0.000161,content,noun,this work
+adaptations,0.005355,0.002829,1.89,0.002526,style,noun,this work
+xgboost,0.003972,0.002099,1.89,0.001873,content,noun,kobak2025
+embodied,0.001246,0.000659,1.89,0.000587,content,adjective,this work
+shared,0.021894,0.011576,1.89,0.010318,style,adjective,this work
+persister,0.000220,0.000116,1.89,0.000104,content,noun,this work
+asymmetry,0.003627,0.001918,1.89,0.001708,style,noun,this work
+directional,0.004609,0.002439,1.89,0.002170,style,adjective,this work
+hypothesizing,0.000333,0.000176,1.89,0.000157,style,verb,this work
+recognizing,0.004967,0.002629,1.89,0.002338,style,verb,kobak2025
+involving,0.039930,0.021142,1.89,0.018787,style,verb,kobak2025
+boronate,0.000216,0.000114,1.89,0.000101,content,noun,this work
+staggered,0.000388,0.000206,1.89,0.000183,style,adjective,this work
+paradoxical,0.001211,0.000642,1.89,0.000570,style,adjective,this work
+simplifying,0.000696,0.000369,1.89,0.000327,style,verb,this work
+attenuation,0.006115,0.003241,1.89,0.002873,content,noun,this work
+dynamics,0.049040,0.026019,1.88,0.023021,content/style,noun,this work
+conceptualized,0.001272,0.000675,1.88,0.000597,style,verb,this work
+reclassification,0.001673,0.000888,1.88,0.000785,content,noun,this work
+normalised,0.000668,0.000355,1.88,0.000313,content,adjective,this work
+orchestrating,0.000986,0.000524,1.88,0.000462,style,verb,kobak2025
+undermine,0.001328,0.000706,1.88,0.000623,style,verb,this work
+lifelong,0.002475,0.001315,1.88,0.001160,style,adjective,this work
+tolerates,0.000242,0.000129,1.88,0.000114,style,verb,this work
+immunologically,0.000748,0.000397,1.88,0.000350,content,adverb,this work
+modulators,0.003763,0.002001,1.88,0.001762,content,noun,this work
+uneventful,0.002066,0.001099,1.88,0.000967,content,adjective,this work
+represent,0.033809,0.017978,1.88,0.015831,style,verb,this work
+prominence,0.001067,0.000568,1.88,0.000500,content/style,noun,kobak2025
+uncommon,0.009684,0.005152,1.88,0.004532,style,adjective,this work
+conformal,0.000979,0.000521,1.88,0.000458,content,adjective,this work
+regenerative,0.006462,0.003440,1.88,0.003022,content,adjective,this work
+mediator,0.005915,0.003149,1.88,0.002766,content,noun,this work
+epigenomic,0.000797,0.000424,1.88,0.000372,content,adjective,this work
+translates,0.001375,0.000732,1.88,0.000643,style,verb,this work
+cues,0.006866,0.003658,1.88,0.003208,content,noun,this work
+impractical,0.000830,0.000442,1.88,0.000388,style,adjective,this work
+daratumumab,0.000271,0.000144,1.88,0.000126,content,noun,kobak2025
+multiscale,0.002702,0.001440,1.88,0.001262,content,adjective,this work
+exerting,0.001632,0.000870,1.88,0.000762,style,verb,kobak2025
+pharmacologic,0.002913,0.001553,1.88,0.001360,content,adjective,this work
+ordinal,0.002422,0.001291,1.88,0.001131,content,adjective,this work
+bibliometrix,0.000797,0.000425,1.87,0.000372,content,noun,kobak2025
+whtr,0.000362,0.000193,1.87,0.000169,content,noun,this work
+maintaining,0.025818,0.013789,1.87,0.012029,style,verb,kobak2025
+operationalization,0.000356,0.000190,1.87,0.000166,style,noun,this work
+penetrant,0.000351,0.000187,1.87,0.000163,content,adjective,this work
+evaluations,0.011740,0.006277,1.87,0.005463,style,noun,this work
+histopathology,0.007163,0.003830,1.87,0.003333,content,noun,this work
+taxa,0.007505,0.004015,1.87,0.003490,content,noun,this work
+illustrates,0.004950,0.002649,1.87,0.002301,style,verb,this work
+purely,0.001831,0.000980,1.87,0.000851,style,adverb,this work
+counteracts,0.000436,0.000233,1.87,0.000203,style,verb,this work
+maximizes,0.000558,0.000299,1.87,0.000259,style,verb,this work
+platform,0.036931,0.019788,1.87,0.017142,content/style,noun,this work
+synthesised,0.002690,0.001442,1.86,0.001248,style,verb,this work
+rmssd,0.000326,0.000175,1.86,0.000151,content,noun,this work
+route,0.012150,0.006516,1.86,0.005635,content,noun,this work
+diverse,0.046886,0.025144,1.86,0.021742,style,adjective,kobak2025
+cholestatic,0.000558,0.000299,1.86,0.000258,content,adjective,this work
+subdistribution,0.000669,0.000359,1.86,0.000310,content,noun,this work
+delineate,0.003563,0.001913,1.86,0.001650,style,verb,this work
+probabilities,0.003910,0.002100,1.86,0.001810,content,noun,this work
+bottleneck,0.002934,0.001576,1.86,0.001358,style,noun,this work
+camouflage,0.000293,0.000157,1.86,0.000136,content,noun,this work
+sociocultural,0.001569,0.000843,1.86,0.000726,content,adjective,this work
+rejuvenation,0.000572,0.000307,1.86,0.000264,content,noun,this work
+unseen,0.001286,0.000691,1.86,0.000594,style,adjective,this work
+handling,0.005803,0.003120,1.86,0.002683,style,noun,this work
+metabolic,0.062535,0.033624,1.86,0.028911,content,adjective,this work
+contextualize,0.001115,0.000599,1.86,0.000515,style,verb,this work
+audited,0.000340,0.000183,1.86,0.000157,content,verb,this work
+eicu,0.000307,0.000165,1.86,0.000142,content,noun,this work
+assistive,0.001090,0.000586,1.86,0.000504,content,adjective,this work
+contributing,0.020722,0.011150,1.86,0.009571,style,verb,kobak2025
+weighting,0.005004,0.002693,1.86,0.002311,content,noun,this work
+unreported,0.001454,0.000782,1.86,0.000671,style,adjective,this work
+burdens,0.004028,0.002169,1.86,0.001859,style,noun,this work
+openly,0.000492,0.000265,1.86,0.000227,style,adverb,this work
+instability,0.012404,0.006681,1.86,0.005722,content,noun,this work
+html,0.000361,0.000195,1.86,0.000167,other,,this work
+biomimetic,0.002992,0.001612,1.86,0.001380,content,adjective,this work
+absent,0.008028,0.004327,1.86,0.003701,style,adjective,this work
+transforms,0.001410,0.000761,1.85,0.000650,style,verb,this work
+opposing,0.001841,0.000993,1.85,0.000848,style,adjective,this work
+fibrogenic,0.000326,0.000176,1.85,0.000150,content,adjective,this work
+framing,0.001577,0.000851,1.85,0.000726,style,noun,this work
+functionally,0.008176,0.004412,1.85,0.003764,style,adverb,this work
+appraised,0.001867,0.001008,1.85,0.000859,content,verb,this work
+depolymerization,0.000645,0.000348,1.85,0.000297,content,noun,this work
+annualized,0.000557,0.000301,1.85,0.000256,content,adjective,this work
+homeostasis,0.022874,0.012358,1.85,0.010516,content,noun,this work
+multifunctional,0.008055,0.004352,1.85,0.003703,style,adjective,this work
+surveillance,0.024774,0.013389,1.85,0.011385,content,noun,this work
+biomechanical,0.004984,0.002694,1.85,0.002290,content,adjective,this work
+serotonergic,0.000800,0.000433,1.85,0.000368,content,adjective,this work
+coexistence,0.003263,0.001765,1.85,0.001499,style,noun,this work
+aors,0.000794,0.000430,1.85,0.000365,content,noun,this work
+competence,0.005959,0.003228,1.85,0.002731,content/style,noun,this work
+timeliness,0.000757,0.000410,1.85,0.000347,style,noun,this work
+psychosocial,0.010386,0.005627,1.85,0.004760,content,adjective,this work
+restricts,0.002178,0.001180,1.85,0.000998,style,verb,this work
+interrelated,0.001860,0.001008,1.85,0.000852,style,adjective,this work
+serial,0.006411,0.003473,1.85,0.002937,content,adjective,this work
+dysfunction,0.042709,0.023142,1.85,0.019568,content,noun,this work
+macrophage,0.010072,0.005458,1.85,0.004613,content,noun,this work
+blur,0.000365,0.000198,1.84,0.000167,content,noun,this work
+prolonged,0.021837,0.011837,1.84,0.010000,style,adjective,this work
+compassionate,0.000861,0.000467,1.84,0.000394,content,adjective,this work
+cytocompatibility,0.001215,0.000659,1.84,0.000556,content,noun,this work
+alerts,0.000884,0.000479,1.84,0.000405,content,noun,this work
+narrows,0.000358,0.000194,1.84,0.000164,style,verb,this work
+durability,0.006412,0.003479,1.84,0.002933,content,noun,this work
+neurophysiological,0.001886,0.001023,1.84,0.000862,content,adjective,this work
+loadings,0.001449,0.000787,1.84,0.000663,content,noun,this work
+grained,0.002554,0.001387,1.84,0.001167,style,adjective,this work
+lnps,0.000677,0.000368,1.84,0.000309,content,noun,this work
+upcycling,0.000458,0.000249,1.84,0.000209,content,noun,this work
+undergoes,0.003232,0.001757,1.84,0.001475,style,verb,this work
+coexisting,0.002350,0.001278,1.84,0.001072,content,adjective,this work
+instructional,0.001304,0.000709,1.84,0.000595,content,adjective,this work
+corridor,0.000672,0.000366,1.84,0.000306,content,noun,this work
+preferentially,0.004455,0.002427,1.84,0.002029,style,adverb,this work
+centred,0.004414,0.002404,1.84,0.002009,content/style,adjective,this work
+comparative,0.027796,0.015146,1.84,0.012651,content/style,adjective,this work
+consequential,0.000772,0.000421,1.83,0.000351,style,adjective,this work
+validates,0.001506,0.000821,1.83,0.000685,style,verb,this work
+botanical,0.000984,0.000536,1.83,0.000448,content,adjective,this work
+multivalent,0.000904,0.000493,1.83,0.000411,content,adjective,this work
+interoceptive,0.000469,0.000256,1.83,0.000214,content,adjective,this work
+infiltrative,0.000725,0.000395,1.83,0.000329,content,adjective,this work
+underestimate,0.001056,0.000576,1.83,0.000480,style,verb,this work
+dichotomy,0.000453,0.000247,1.83,0.000206,style,noun,this work
+operationalized,0.001143,0.000624,1.83,0.000519,style,verb,this work
+wilson,0.000617,0.000337,1.83,0.000280,content,noun,this work
+navigate,0.002523,0.001377,1.83,0.001145,style,verb,this work
+pparg,0.000356,0.000194,1.83,0.000161,content,noun,this work
+durations,0.003634,0.001986,1.83,0.001649,content,noun,this work
+enable,0.023449,0.012814,1.83,0.010635,style,verb,this work
+longitudinal,0.035830,0.019583,1.83,0.016247,content,adjective,this work
+predictable,0.002418,0.001322,1.83,0.001097,style,adjective,this work
+discriminability,0.000331,0.000181,1.83,0.000150,content,noun,this work
+syncytial,0.001286,0.000703,1.83,0.000583,content,adjective,this work
+retreatment,0.000608,0.000332,1.83,0.000275,content,noun,this work
+paving,0.002222,0.001216,1.83,0.001006,style,verb,kobak2025
+disproportionality,0.000754,0.000413,1.83,0.000341,content,noun,this work
+toolkit,0.001383,0.000757,1.83,0.000626,content,noun,this work
+ensembles,0.000998,0.000547,1.83,0.000452,content,noun,this work
+mechanosensitive,0.000673,0.000369,1.83,0.000305,content,adjective,this work
+sequential,0.011744,0.006435,1.83,0.005309,style,adjective,this work
+commensals,0.000397,0.000217,1.82,0.000179,content,noun,this work
+occult,0.001461,0.000801,1.82,0.000660,content,adjective,this work
+competing,0.006933,0.003802,1.82,0.003131,content/style,adjective,this work
+endpoint,0.012033,0.006600,1.82,0.005433,content,noun,this work
+characterised,0.006395,0.003508,1.82,0.002887,style,verb,this work
+misinterpretation,0.000511,0.000280,1.82,0.000231,style,noun,this work
+focusing,0.021924,0.012028,1.82,0.009896,style,verb,kobak2025
+transcriptionally,0.001762,0.000967,1.82,0.000795,content,adverb,this work
+harrell,0.000476,0.000261,1.82,0.000215,content,noun,this work
+demands,0.010112,0.005551,1.82,0.004561,style,noun,this work
+discrimination,0.016505,0.009064,1.82,0.007441,content,noun,this work
+glycemic,0.004504,0.002474,1.82,0.002030,content,adjective,this work
+ensuring,0.011181,0.006148,1.82,0.005033,style,verb,kobak2025
+centroid,0.000546,0.000300,1.82,0.000246,content,noun,this work
+alters,0.004469,0.002459,1.82,0.002010,style,verb,this work
+support,0.142083,0.078196,1.82,0.063887,style,verb,this work
+bioenergetics,0.000814,0.000448,1.82,0.000366,content,noun,this work
+interoperability,0.001049,0.000578,1.82,0.000471,content,noun,this work
+clarify,0.014705,0.008097,1.82,0.006608,style,verb,this work
+modulate,0.013700,0.007544,1.82,0.006155,style,verb,this work
+heteroatom,0.000645,0.000355,1.82,0.000290,content,noun,this work
+triggers,0.006503,0.003583,1.81,0.002920,style,verb,this work
+mappings,0.000415,0.000229,1.81,0.000186,content,noun,this work
+prioritised,0.000894,0.000493,1.81,0.000401,content/style,verb,this work
+estimates,0.020953,0.011549,1.81,0.009404,style,noun,this work
+organized,0.006010,0.003314,1.81,0.002696,style,verb,this work
+suppressed,0.020128,0.011103,1.81,0.009024,style,verb,this work
+holds,0.006360,0.003509,1.81,0.002851,style,verb,kobak2025
+causality,0.004667,0.002577,1.81,0.002090,content/style,noun,this work
+reversibility,0.001417,0.000783,1.81,0.000635,content,noun,this work
+assumptions,0.004462,0.002464,1.81,0.001998,style,noun,this work
+perioperative,0.012536,0.006924,1.81,0.005612,content,adjective,this work
+joinpoint,0.001298,0.000717,1.81,0.000581,content,noun,this work
+purposively,0.001600,0.000884,1.81,0.000716,content,adverb,this work
+bidirectional,0.006402,0.003538,1.81,0.002865,style,adjective,this work
+submissions,0.000468,0.000258,1.81,0.000209,content,noun,this work
+multicomponent,0.001988,0.001099,1.81,0.000889,content,adjective,this work
+contingent,0.001113,0.000616,1.81,0.000497,style,adjective,this work
+acknowledging,0.001105,0.000611,1.81,0.000494,style,verb,kobak2025
+frequentist,0.000704,0.000390,1.81,0.000315,content,adjective,this work
+concurrent,0.011087,0.006134,1.81,0.004953,content/style,adjective,this work
+sequestration,0.001983,0.001098,1.81,0.000886,content,noun,this work
+liraglutide,0.000415,0.000230,1.81,0.000185,content,noun,this work
+transparency,0.005144,0.002849,1.81,0.002295,style,noun,this work
+assignments,0.001085,0.000602,1.80,0.000484,content,noun,this work
+monotherapies,0.000436,0.000241,1.80,0.000194,content,noun,this work
+principles,0.015313,0.008488,1.80,0.006824,style,noun,this work
+enhance,0.060921,0.033778,1.80,0.027143,style,verb,kobak2025
+specialized,0.009625,0.005338,1.80,0.004287,style,adjective,this work
+hormonal,0.005281,0.002929,1.80,0.002352,content,adjective,this work
+cytoprotective,0.000893,0.000495,1.80,0.000397,content,adjective,this work
+demonstrated,0.149367,0.082893,1.80,0.066474,style,verb,kobak2025
+personalised,0.001799,0.000999,1.80,0.000801,content,adjective,this work
+threshold,0.021931,0.012172,1.80,0.009759,content,noun,this work
+champion,0.000496,0.000275,1.80,0.000220,content,noun,this work
+mismatch,0.004345,0.002413,1.80,0.001932,style,noun,this work
+coupling,0.016310,0.009059,1.80,0.007250,content,noun,this work
+recognized,0.022669,0.012594,1.80,0.010075,style,verb,this work
+retraining,0.000690,0.000383,1.80,0.000307,content,noun,this work
+structuring,0.001188,0.000661,1.80,0.000528,style,verb,this work
+competency,0.003304,0.001837,1.80,0.001467,content,noun,this work
+fluctuations,0.006157,0.003425,1.80,0.002732,style,noun,this work
+agonists,0.004714,0.002622,1.80,0.002092,content,noun,this work
+contextualized,0.000748,0.000416,1.80,0.000332,style,verb,this work
+derived,0.077744,0.043270,1.80,0.034474,style,verb,this work
+accelerating,0.005212,0.002901,1.80,0.002311,style,verb,this work
+cascading,0.000569,0.000317,1.80,0.000252,style,adjective,this work
+approaching,0.002107,0.001173,1.80,0.000934,style,verb,this work
+critical,0.096748,0.053867,1.80,0.042882,style,adjective,this work
+transcriptional,0.018739,0.010435,1.80,0.008304,content,adjective,this work
+mapped,0.005713,0.003181,1.80,0.002532,content,verb,this work
+characterizes,0.001710,0.000952,1.80,0.000757,style,verb,this work
+assessed,0.147298,0.082037,1.80,0.065261,style,verb,kobak2025
+drive,0.011536,0.006426,1.80,0.005111,style,verb,this work
+background,0.044338,0.024701,1.79,0.019637,content/style,noun,kobak2025
+impaired,0.026791,0.014926,1.79,0.011865,style,adjective,this work
+craniofacial,0.001601,0.000892,1.79,0.000709,content,adjective,this work
+toward,0.045647,0.025456,1.79,0.020191,style,preposition,this work
+normalized,0.007822,0.004363,1.79,0.003460,content,adjective,this work
+scfa,0.000990,0.000552,1.79,0.000438,content,noun,this work
+curation,0.000709,0.000396,1.79,0.000313,content,noun,this work
+tuning,0.007332,0.004099,1.79,0.003233,content,noun,this work
+tolerability,0.004027,0.002251,1.79,0.001776,content,noun,this work
+limitation,0.008922,0.004991,1.79,0.003932,style,noun,this work
+encompasses,0.002210,0.001237,1.79,0.000974,style,verb,kobak2025
+continuum,0.004377,0.002450,1.79,0.001928,style,noun,this work
+analyses,0.143095,0.080080,1.79,0.063015,style,noun,this work
+rebound,0.001123,0.000629,1.79,0.000494,content,noun,this work
+elevations,0.001781,0.000997,1.79,0.000784,content,noun,this work
+confers,0.002677,0.001499,1.79,0.001178,style,verb,this work
+pouch,0.001088,0.000609,1.79,0.000479,content,noun,this work
+byproduct,0.000895,0.000502,1.78,0.000394,content,noun,this work
+discontinuation,0.005310,0.002976,1.78,0.002334,content,noun,this work
+iccs,0.000823,0.000461,1.78,0.000361,content,noun,this work
+largely,0.032300,0.018109,1.78,0.014191,style,adverb,this work
+recapitulates,0.000769,0.000431,1.78,0.000338,style,verb,this work
+clarity,0.003737,0.002096,1.78,0.001641,style,noun,this work
+burden,0.046620,0.026153,1.78,0.020467,content/style,noun,this work
+causally,0.001083,0.000608,1.78,0.000475,content/style,adverb,this work
+stringent,0.002168,0.001217,1.78,0.000951,style,adjective,this work
+checks,0.001426,0.000801,1.78,0.000626,style,noun,this work
+aucs,0.003421,0.001921,1.78,0.001500,content,noun,this work
+deviations,0.004704,0.002641,1.78,0.002063,style,noun,this work
+diverged,0.001107,0.000621,1.78,0.000485,style,verb,this work
+combines,0.009416,0.005289,1.78,0.004127,style,verb,this work
+navigating,0.002357,0.001325,1.78,0.001032,style,verb,this work
+epistemic,0.000905,0.000509,1.78,0.000396,content/style,adjective,this work
+pipeline,0.007048,0.003961,1.78,0.003086,content,noun,this work
+distinctions,0.000988,0.000556,1.78,0.000432,style,noun,kobak2025
+clonogenic,0.000610,0.000343,1.78,0.000267,content,adjective,this work
+periapical,0.000653,0.000367,1.78,0.000286,content,adjective,this work
+challenges,0.072203,0.040625,1.78,0.031579,style,noun,kobak2025
+uniform,0.010531,0.005926,1.78,0.004605,style,adjective,this work
+persisting,0.001600,0.000900,1.78,0.000699,style,verb,this work
+srmr,0.000716,0.000403,1.78,0.000313,content,noun,kobak2025
+derives,0.000888,0.000500,1.78,0.000388,style,verb,this work
+while,0.278186,0.156763,1.77,0.121423,style,preposition,kobak2025
+relying,0.003967,0.002236,1.77,0.001732,style,verb,this work
+perivascular,0.001456,0.000820,1.77,0.000635,content,adjective,this work
+hosmer,0.000961,0.000541,1.77,0.000419,content,noun,this work
+normalizing,0.000755,0.000426,1.77,0.000329,content,verb,this work
+resourced,0.000610,0.000344,1.77,0.000266,style,adjective,this work
+blockade,0.006129,0.003459,1.77,0.002670,content,noun,this work
+temporal,0.029702,0.016766,1.77,0.012936,content/style,adjective,this work
+multitarget,0.000763,0.000431,1.77,0.000332,content,adjective,this work
+slopes,0.001350,0.000763,1.77,0.000588,content,noun,this work
+comparably,0.000872,0.000493,1.77,0.000379,style,adverb,this work
+anchoring,0.002192,0.001239,1.77,0.000953,content/style,noun,this work
+repertoires,0.000603,0.000341,1.77,0.000262,content,noun,this work
+nanoplatform,0.001344,0.000760,1.77,0.000584,content,noun,this work
+translationally,0.000576,0.000326,1.77,0.000250,content,adverb,this work
+numerically,0.003913,0.002214,1.77,0.001699,style,adverb,this work
+localizes,0.000824,0.000466,1.77,0.000358,content,verb,this work
+countermovement,0.000540,0.000306,1.77,0.000235,content,noun,this work
+intensify,0.000918,0.000520,1.77,0.000398,style,verb,this work
+reconstructive,0.002263,0.001282,1.76,0.000981,content,adjective,this work
+nonrandomized,0.001038,0.000588,1.76,0.000450,content,adjective,this work
+warranted,0.013577,0.007699,1.76,0.005879,style,verb,this work
+atomically,0.000982,0.000557,1.76,0.000425,content,adverb,this work
+surpassed,0.000823,0.000467,1.76,0.000356,style,verb,kobak2025
+uniformly,0.003488,0.001981,1.76,0.001507,style,adverb,this work
+requires,0.036048,0.020478,1.76,0.015569,style,verb,this work
+niche,0.004203,0.002388,1.76,0.001815,content,noun,this work
+clearance,0.009600,0.005455,1.76,0.004145,content,noun,this work
+decoding,0.001744,0.000991,1.76,0.000752,content,noun,this work
+borderline,0.002755,0.001566,1.76,0.001189,content,adjective,this work
+typically,0.022167,0.012612,1.76,0.009554,style,adverb,kobak2025
+biosafety,0.001912,0.001088,1.76,0.000824,content,noun,this work
+geographically,0.002289,0.001303,1.76,0.000986,content,adverb,this work
+decline,0.021585,0.012288,1.76,0.009297,style,noun,this work
+restricting,0.002465,0.001404,1.76,0.001061,style,verb,this work
+counts,0.010140,0.005776,1.76,0.004364,content,noun,this work
+vesicle,0.002752,0.001568,1.75,0.001184,content,noun,this work
+prolongs,0.000659,0.000375,1.75,0.000283,style,verb,this work
+structural,0.076556,0.043631,1.75,0.032925,content/style,adjective,this work
+lemeshow,0.000958,0.000546,1.75,0.000412,content,noun,this work
+ethical,0.009391,0.005355,1.75,0.004036,content/style,adjective,this work
+demonstrate,0.079962,0.045602,1.75,0.034360,style,verb,this work
+distinction,0.002592,0.001478,1.75,0.001114,style,noun,this work
+alone,0.036978,0.021089,1.75,0.015889,style,adverb,this work
+neuroprotection,0.001667,0.000951,1.75,0.000716,content,noun,this work
+bridge,0.007627,0.004352,1.75,0.003274,style,noun,this work
+tied,0.001002,0.000572,1.75,0.000430,style,verb,this work
+responses,0.074732,0.042680,1.75,0.032052,content/style,noun,this work
+providing,0.055154,0.031518,1.75,0.023636,style,verb,kobak2025
+residual,0.017845,0.010199,1.75,0.007646,style,adjective,this work
+queries,0.000863,0.000494,1.75,0.000370,content,noun,this work
+regulator,0.013133,0.007508,1.75,0.005625,content,noun,this work
+checklists,0.000862,0.000493,1.75,0.000369,content,noun,this work
+contaminant,0.001939,0.001110,1.75,0.000829,content,noun,this work
+adaptive,0.023233,0.013299,1.75,0.009933,content/style,adjective,this work
+minus,0.001002,0.000574,1.75,0.000428,style,preposition,this work
+sourced,0.001792,0.001026,1.75,0.000766,content,verb,kobak2025
+interruptions,0.000734,0.000420,1.75,0.000314,content,noun,this work
+prohibitive,0.000654,0.000375,1.75,0.000280,style,adjective,this work
+organised,0.000892,0.000511,1.75,0.000381,style,verb,this work
+insights,0.056394,0.032322,1.74,0.024072,style,noun,kobak2025
+capture,0.021476,0.012313,1.74,0.009163,style,verb,this work
+positivity,0.007286,0.004178,1.74,0.003108,content,noun,this work
+assays,0.034994,0.020069,1.74,0.014925,content,noun,this work
+universally,0.002079,0.001193,1.74,0.000886,style,adverb,this work
+spline,0.003324,0.001907,1.74,0.001417,content,noun,this work
+formats,0.002457,0.001410,1.74,0.001047,style,noun,this work
+calibration,0.011693,0.006712,1.74,0.004980,content,noun,this work
+elevate,0.001248,0.000717,1.74,0.000531,style,verb,kobak2025
+geographic,0.008451,0.004854,1.74,0.003597,content,adjective,this work
+convergent,0.005176,0.002973,1.74,0.002203,style,adjective,this work
+depletion,0.009412,0.005406,1.74,0.004005,content,noun,this work
+artifacts,0.002915,0.001675,1.74,0.001240,content,noun,this work
+geometric,0.006358,0.003653,1.74,0.002705,content,adjective,this work
+artifact,0.001159,0.000666,1.74,0.000493,content,noun,this work
+pooled,0.016906,0.009716,1.74,0.007190,content,adjective,this work
+daly,0.000643,0.000370,1.74,0.000273,content,noun,this work
+unremarkable,0.001067,0.000613,1.74,0.000454,content,adjective,this work
+pathways,0.078091,0.044909,1.74,0.033182,content,noun,this work
+limits,0.019368,0.011138,1.74,0.008229,style,noun,this work
+modifiers,0.001510,0.000869,1.74,0.000641,content,noun,this work
+prospective,0.056592,0.032559,1.74,0.024032,content,adjective,this work
+despite,0.083493,0.048041,1.74,0.035451,style,preposition,kobak2025
+immunosuppressive,0.007155,0.004117,1.74,0.003038,content,adjective,this work
+formally,0.001686,0.000970,1.74,0.000716,style,adverb,this work
+likert,0.003796,0.002185,1.74,0.001611,content,noun,this work
+arising,0.006594,0.003796,1.74,0.002798,style,verb,this work
+enhanced,0.082132,0.047293,1.74,0.034839,style,verb,kobak2025
+challenge,0.044927,0.025873,1.74,0.019053,style,verb,kobak2025
+boundaries,0.005328,0.003069,1.74,0.002259,style,noun,this work
+learner,0.001486,0.000856,1.74,0.000630,content,noun,this work
+advancements,0.007209,0.004154,1.74,0.003055,style,noun,kobak2025
+landscape,0.013774,0.007939,1.73,0.005835,content/style,noun,kobak2025
+mimetic,0.001107,0.000638,1.73,0.000469,content,adjective,this work
+defines,0.002362,0.001362,1.73,0.001000,style,verb,this work
+disproportionate,0.002173,0.001253,1.73,0.000920,style,adjective,this work
+applicability,0.012954,0.007469,1.73,0.005485,style,noun,this work
+identity,0.011885,0.006853,1.73,0.005032,content,noun,this work
+affirming,0.001078,0.000622,1.73,0.000457,style,verb,kobak2025
+actuation,0.000926,0.000534,1.73,0.000392,content,noun,this work
+resolve,0.004854,0.002803,1.73,0.002051,style,verb,this work
+multiparametric,0.001202,0.000695,1.73,0.000508,content,adjective,this work
+within,0.169602,0.097996,1.73,0.071606,style,adverb,kobak2025
+targeting,0.044412,0.025666,1.73,0.018746,content/style,verb,this work
+linked,0.050461,0.029165,1.73,0.021296,style,verb,kobak2025
+resilience,0.013196,0.007629,1.73,0.005567,content,noun,this work
+dignity,0.000946,0.000547,1.73,0.000399,content,noun,this work
+unmeasured,0.000922,0.000533,1.73,0.000389,content,adjective,this work
+contraindicated,0.000762,0.000441,1.73,0.000321,content,adjective,this work
+delayed,0.019275,0.011149,1.73,0.008126,style,adjective,this work
+reveals,0.019108,0.011054,1.73,0.008054,style,verb,kobak2025
+intervals,0.020367,0.011795,1.73,0.008573,content,noun,this work
+favored,0.004203,0.002435,1.73,0.001768,style,verb,this work
+chelation,0.001016,0.000589,1.73,0.000427,content,noun,this work
+populations,0.048340,0.028010,1.73,0.020330,content,noun,this work
+haemodynamic,0.000949,0.000550,1.72,0.000399,content,adjective,this work
+evidence,0.152065,0.088213,1.72,0.063852,style,noun,this work
+neuromuscular,0.003666,0.002127,1.72,0.001539,content,adjective,this work
+versatility,0.002459,0.001426,1.72,0.001032,style,noun,kobak2025
+transient,0.014580,0.008461,1.72,0.006119,style,adjective,this work
+necessity,0.005282,0.003066,1.72,0.002217,style,noun,kobak2025
+profound,0.006727,0.003907,1.72,0.002820,style,adjective,this work
+complement,0.007916,0.004600,1.72,0.003317,style,verb,this work
+diagnostic,0.065933,0.038330,1.72,0.027602,content,adjective,this work
+characterise,0.002257,0.001312,1.72,0.000945,style,verb,this work
+phenotypes,0.017754,0.010323,1.72,0.007431,content,noun,this work
+delineation,0.001474,0.000857,1.72,0.000617,style,noun,this work
+confinement,0.002649,0.001541,1.72,0.001108,content,noun,this work
+seated,0.000840,0.000489,1.72,0.000352,content,adjective,this work
+candidate,0.028840,0.016784,1.72,0.012055,content,noun,this work
+inferred,0.003839,0.002235,1.72,0.001604,style,verb,this work
+vascularity,0.000789,0.000460,1.72,0.000330,content,noun,this work
+frequently,0.043096,0.025099,1.72,0.017997,style,adverb,this work
+fails,0.002662,0.001551,1.72,0.001111,style,verb,this work
+crosstalk,0.005336,0.003110,1.72,0.002226,content,noun,this work
+scaffold,0.007472,0.004358,1.71,0.003114,content,noun,this work
+summarizes,0.012950,0.007554,1.71,0.005396,style,verb,this work
+stable,0.049702,0.028991,1.71,0.020711,style,adjective,this work
+overhead,0.001203,0.000702,1.71,0.000501,style,noun,this work
+terminology,0.002594,0.001515,1.71,0.001079,style,noun,this work
+rigid,0.004387,0.002562,1.71,0.001825,style,adjective,this work
+unsuitable,0.001451,0.000848,1.71,0.000604,style,adjective,this work
+summarises,0.000882,0.000515,1.71,0.000367,style,verb,this work
+often,0.086546,0.050563,1.71,0.035983,style,adverb,this work
+practical,0.045016,0.026315,1.71,0.018701,style,adjective,this work
+mitigate,0.016705,0.009768,1.71,0.006937,content,verb,kobak2025
+unresponsive,0.001066,0.000624,1.71,0.000443,content,adjective,this work
+plasticity,0.007914,0.004629,1.71,0.003285,content,noun,this work
+occupancy,0.001712,0.001002,1.71,0.000710,content,noun,this work
+hemodynamic,0.006603,0.003864,1.71,0.002739,content,adjective,this work
+assemblies,0.002817,0.001650,1.71,0.001168,content,noun,this work
+steric,0.001882,0.001102,1.71,0.000780,content,adjective,this work
+corticosteroid,0.003108,0.001820,1.71,0.001288,content,adjective,this work
+microsurgical,0.000899,0.000527,1.71,0.000372,content,adjective,this work
+unchanged,0.005819,0.003412,1.71,0.002407,style,adjective,this work
+geometries,0.002352,0.001380,1.71,0.000973,content,noun,this work
+outline,0.005783,0.003391,1.71,0.002391,style,verb,this work
+differ,0.024751,0.014520,1.70,0.010231,style,verb,this work
+molecularly,0.002360,0.001386,1.70,0.000974,content,adverb,this work
+specialised,0.001100,0.000646,1.70,0.000454,style,adjective,this work
+pharmacotherapy,0.002150,0.001263,1.70,0.000887,content,noun,this work
+activates,0.005039,0.002962,1.70,0.002077,style,verb,this work
+ultrastructural,0.001439,0.000847,1.70,0.000592,content,adjective,this work
+false,0.008789,0.005172,1.70,0.003617,style,adjective,this work
+optional,0.000994,0.000585,1.70,0.000409,style,adjective,this work
+therapeutically,0.001799,0.001059,1.70,0.000740,content,adverb,this work
+anchor,0.001896,0.001117,1.70,0.000780,style,noun,this work
+mirrored,0.000892,0.000525,1.70,0.000367,style,verb,this work
+indexed,0.001998,0.001177,1.70,0.000821,content,adjective,this work
+affinities,0.002518,0.001484,1.70,0.001034,content,noun,this work
+familiarity,0.001522,0.000897,1.70,0.000625,style,noun,this work
+couples,0.002880,0.001698,1.70,0.001182,style,verb,this work
+cognitively,0.002016,0.001189,1.70,0.000827,content,adverb,this work
+managing,0.013771,0.008120,1.70,0.005652,content,verb,kobak2025
+analytics,0.001690,0.000997,1.69,0.000693,content,noun,this work
+imbalance,0.008499,0.005015,1.69,0.003484,content,noun,this work
+unnecessary,0.004788,0.002829,1.69,0.001959,style,adjective,this work
+toxicological,0.002910,0.001720,1.69,0.001190,content,adjective,this work
+differed,0.015593,0.009216,1.69,0.006377,style,verb,this work
+automated,0.012572,0.007431,1.69,0.005141,content,adjective,this work
+cgas,0.001378,0.000815,1.69,0.000563,content,noun,this work
+attributable,0.005327,0.003151,1.69,0.002177,content,adjective,this work
+driving,0.014573,0.008621,1.69,0.005953,style,verb,this work
+validated,0.049875,0.029505,1.69,0.020370,style,verb,this work
+rigidity,0.001591,0.000941,1.69,0.000650,content,noun,this work
+safer,0.004668,0.002764,1.69,0.001905,style,adjective,this work
+naturalistic,0.001246,0.000738,1.69,0.000507,content,adjective,this work
+adequacy,0.002082,0.001234,1.69,0.000848,style,noun,this work
+kruskal,0.003323,0.001971,1.69,0.001353,content,noun,this work
+exacerbate,0.002912,0.001727,1.69,0.001185,style,verb,this work
+panels,0.002684,0.001593,1.69,0.001092,content,noun,this work
+endodontic,0.001159,0.000688,1.68,0.000471,content,adjective,this work
+annotations,0.002569,0.001525,1.68,0.001043,content,noun,this work
+alterations,0.027762,0.016493,1.68,0.011269,content,noun,this work
+poorer,0.010204,0.006068,1.68,0.004135,style,adjective,this work
+reimbursement,0.001806,0.001074,1.68,0.000732,content,noun,this work
+suggesting,0.051917,0.030885,1.68,0.021032,style,verb,this work
+gated,0.002872,0.001709,1.68,0.001164,content,adjective,this work
+expertise,0.005781,0.003440,1.68,0.002341,style,noun,this work
+pairing,0.001559,0.000928,1.68,0.000631,content,noun,this work
+computationally,0.003131,0.001864,1.68,0.001267,content,adverb,this work
+accordance,0.006533,0.003891,1.68,0.002642,style,noun,this work
+served,0.007455,0.004440,1.68,0.003015,style,verb,this work
+fragility,0.001654,0.000985,1.68,0.000669,content,noun,this work
+address,0.054109,0.032268,1.68,0.021841,style,verb,kobak2025
+directed,0.013608,0.008118,1.68,0.005490,style,verb,this work
+reduced,0.132229,0.078907,1.68,0.053322,style,verb,this work
+revisions,0.001366,0.000815,1.68,0.000551,style,noun,this work
+modulator,0.002986,0.001782,1.68,0.001204,content,noun,this work
+regulators,0.009687,0.005783,1.68,0.003904,content,noun,this work
+considerations,0.010092,0.006028,1.67,0.004065,style,noun,this work
+defined,0.064233,0.038370,1.67,0.025863,style,verb,this work
+compartments,0.004019,0.002401,1.67,0.001618,content,noun,this work
+biodistribution,0.001503,0.000898,1.67,0.000605,content,noun,this work
+therapeutic,0.109679,0.065538,1.67,0.044141,content,adjective,kobak2025
+recognition,0.027740,0.016583,1.67,0.011157,style,noun,this work
+informative,0.003889,0.002325,1.67,0.001564,style,adjective,this work
+expanded,0.011985,0.007168,1.67,0.004818,style,verb,this work
+insufficient,0.018468,0.011047,1.67,0.007421,style,adjective,this work
+mitochondrial,0.021517,0.012875,1.67,0.008642,content,adjective,this work
+indeterminate,0.001196,0.000716,1.67,0.000480,content,adjective,this work
+interactions,0.061678,0.036943,1.67,0.024735,content/style,noun,this work
+adjustments,0.003983,0.002388,1.67,0.001595,content,noun,this work
+masking,0.001245,0.000747,1.67,0.000498,content,noun,this work
+governance,0.005983,0.003589,1.67,0.002394,content,noun,this work
+multivariable,0.035212,0.021122,1.67,0.014090,content,adjective,this work
+intercept,0.001783,0.001070,1.67,0.000713,content,noun,this work
+synergistic,0.017959,0.010779,1.67,0.007180,style,adjective,this work
+characterized,0.078196,0.046947,1.67,0.031249,style,verb,this work
+categorized,0.015031,0.009024,1.67,0.006006,style,verb,kobak2025
+assurance,0.001756,0.001055,1.66,0.000701,content,noun,this work
+pressures,0.005647,0.003393,1.66,0.002254,style,noun,this work
+gfap,0.001339,0.000805,1.66,0.000534,content,noun,this work
+interprofessional,0.001637,0.000984,1.66,0.000653,content,adjective,this work
+selective,0.028049,0.016864,1.66,0.011185,style,adjective,this work
+tukey,0.001854,0.001115,1.66,0.000739,content,noun,this work
+repeated,0.018678,0.011239,1.66,0.007439,style,adjective,this work
+rooted,0.001770,0.001065,1.66,0.000705,style,adjective,this work
+specifications,0.001297,0.000781,1.66,0.000516,content,noun,this work
+maintained,0.017515,0.010552,1.66,0.006963,style,verb,this work
+elucidate,0.016929,0.010201,1.66,0.006728,style,verb,kobak2025
+photophysical,0.001305,0.000787,1.66,0.000519,content,adjective,this work
+synthesise,0.001582,0.000954,1.66,0.000628,style,verb,this work
+dependent,0.072843,0.043942,1.66,0.028902,style,adjective,this work
+inadequate,0.009423,0.005685,1.66,0.003738,style,adjective,this work
+symptom,0.022401,0.013515,1.66,0.008886,content,noun,this work
+approaches,0.070151,0.042347,1.66,0.027804,style,noun,this work
+perceptual,0.003191,0.001926,1.66,0.001265,content,adjective,this work
+downregulating,0.002135,0.001289,1.66,0.000846,content,verb,this work
+classifications,0.002768,0.001671,1.66,0.001097,content,noun,this work
+pharmacologically,0.001306,0.000789,1.66,0.000517,content,adverb,this work
+configuration,0.008531,0.005156,1.65,0.003375,style,noun,this work
+reserve,0.003620,0.002188,1.65,0.001432,content,noun,this work
+inputs,0.005835,0.003528,1.65,0.002307,style,noun,this work
+timely,0.015982,0.009663,1.65,0.006319,style,adjective,this work
+untargeted,0.003064,0.001853,1.65,0.001211,content,adjective,this work
+intercellular,0.003163,0.001914,1.65,0.001250,content,adjective,this work
+neuroimaging,0.005396,0.003266,1.65,0.002130,content,noun,this work
+achieved,0.066281,0.040119,1.65,0.026163,style,verb,this work
+upstream,0.005682,0.003439,1.65,0.002242,style,adjective,this work
+cascade,0.007154,0.004333,1.65,0.002821,content,noun,this work
+bioactivity,0.003176,0.001924,1.65,0.001252,content,noun,this work
+intrinsically,0.002817,0.001707,1.65,0.001110,style,adverb,this work
+morphometric,0.001839,0.001115,1.65,0.000725,content,adjective,this work
+inform,0.025636,0.015545,1.65,0.010090,style,verb,this work
+retention,0.017000,0.010310,1.65,0.006690,content,noun,this work
+functional,0.111537,0.067662,1.65,0.043875,content/style,adjective,this work
+showing,0.027743,0.016835,1.65,0.010907,style,verb,this work
+sluggish,0.001476,0.000896,1.65,0.000579,style,adjective,this work
+lattice,0.005018,0.003050,1.65,0.001968,content,noun,this work
+thinning,0.001963,0.001193,1.64,0.000769,content,noun,this work
+mapping,0.014919,0.009072,1.64,0.005847,content,noun,this work
+uncovers,0.001467,0.000892,1.64,0.000574,style,verb,this work
+transformer,0.004285,0.002608,1.64,0.001677,content,noun,kobak2025
+audit,0.002368,0.001442,1.64,0.000927,content,noun,this work
+strengthen,0.010622,0.006470,1.64,0.004152,style,verb,this work
+imputation,0.001827,0.001113,1.64,0.000714,content,noun,this work
+viewed,0.004293,0.002615,1.64,0.001678,style,verb,this work
+neurodegeneration,0.004189,0.002553,1.64,0.001637,content,noun,this work
+cargo,0.002405,0.001466,1.64,0.000939,content,noun,this work
+systems,0.089474,0.054558,1.64,0.034916,content/style,noun,this work
+baseline,0.064818,0.039531,1.64,0.025287,content,noun,this work
+priming,0.002194,0.001339,1.64,0.000855,content,noun,this work
+deterministic,0.002457,0.001499,1.64,0.000958,content,adjective,this work
+investigates,0.012923,0.007889,1.64,0.005034,style,verb,kobak2025
+cumulative,0.015257,0.009315,1.64,0.005943,style,adjective,this work
+lineage,0.007324,0.004472,1.64,0.002852,content,noun,this work
+reinforce,0.003186,0.001946,1.64,0.001240,style,verb,this work
+prisma,0.015570,0.009515,1.64,0.006055,content,noun,this work
+simulations,0.023251,0.014210,1.64,0.009041,content,noun,this work
+therapies,0.036162,0.022111,1.64,0.014051,content,noun,this work
+adaptability,0.005049,0.003088,1.64,0.001961,style,noun,this work
+reciprocal,0.002418,0.001479,1.63,0.000939,style,adjective,this work
+intraclass,0.003681,0.002252,1.63,0.001429,content,adjective,this work
+radiographic,0.006980,0.004270,1.63,0.002709,content,adjective,this work
+nanoscale,0.004262,0.002608,1.63,0.001654,content,adjective,this work
+registries,0.002943,0.001801,1.63,0.001141,content,noun,this work
+attenuating,0.002668,0.001633,1.63,0.001035,style,verb,this work
+assessment,0.097846,0.059916,1.63,0.037930,style,noun,this work
+environments,0.028685,0.017565,1.63,0.011119,style,noun,this work
+raises,0.003675,0.002253,1.63,0.001421,style,verb,this work
+counseling,0.006534,0.004007,1.63,0.002527,content,noun,this work
+patency,0.001850,0.001134,1.63,0.000715,content,noun,this work
+rationale,0.005118,0.003139,1.63,0.001979,style,noun,this work
+mediated,0.064258,0.039410,1.63,0.024848,style,verb,this work
+incorporate,0.005982,0.003672,1.63,0.002310,style,verb,this work
+repurposing,0.001845,0.001133,1.63,0.000712,content,noun,this work
+analytical,0.018813,0.011552,1.63,0.007261,content,adjective,this work
+lysosomal,0.002847,0.001749,1.63,0.001098,content,adjective,this work
+synaptic,0.006504,0.003996,1.63,0.002508,content,adjective,this work
+maximizing,0.001801,0.001108,1.63,0.000693,style,verb,this work
+averaged,0.003590,0.002209,1.63,0.001381,style,verb,this work
+correspondence,0.001734,0.001067,1.62,0.000667,style,noun,this work
+mucosal,0.006603,0.004064,1.62,0.002539,content,adjective,this work
+chemically,0.004428,0.002725,1.62,0.001702,content,adverb,this work
+documented,0.018106,0.011154,1.62,0.006952,style,verb,this work
+loop,0.009165,0.005647,1.62,0.003518,content,noun,this work
+wallis,0.003326,0.002050,1.62,0.001276,content,noun,this work
+formulation,0.011393,0.007021,1.62,0.004372,content,noun,this work
+ancestry,0.002042,0.001259,1.62,0.000783,content,noun,this work
+confirmed,0.080709,0.049760,1.62,0.030949,style,verb,this work
+serve,0.028068,0.017315,1.62,0.010753,style,verb,this work
+imagery,0.001738,0.001072,1.62,0.000666,content,noun,this work
+lacks,0.004800,0.002962,1.62,0.001838,style,verb,this work
+optimise,0.001876,0.001158,1.62,0.000718,style,verb,this work
+broad,0.026318,0.016243,1.62,0.010074,style,adjective,this work
+retrieval,0.004055,0.002503,1.62,0.001552,content,noun,this work
+alleviates,0.003659,0.002258,1.62,0.001400,style,verb,this work
+organoid,0.001763,0.001089,1.62,0.000674,content,noun,kobak2025
+viable,0.010935,0.006754,1.62,0.004181,style,adjective,this work
+biologic,0.003204,0.001980,1.62,0.001225,content,adjective,this work
+pharmacokinetic,0.006673,0.004125,1.62,0.002548,content,adjective,this work
+innovations,0.004209,0.002602,1.62,0.001607,style,noun,this work
+autonomic,0.003413,0.002111,1.62,0.001302,content,adjective,this work
+simplified,0.004443,0.002748,1.62,0.001694,style,verb,this work
+ratings,0.004768,0.002950,1.62,0.001818,content,noun,this work
+immunosuppression,0.004125,0.002553,1.62,0.001572,content,noun,this work
+compromised,0.005142,0.003184,1.62,0.001958,style,verb,this work
+workforce,0.006431,0.003982,1.61,0.002448,content,noun,this work
+tertiary,0.020170,0.012491,1.61,0.007680,content,adjective,this work
+comprehensive,0.061918,0.038372,1.61,0.023547,style,adjective,kobak2025
+facilitates,0.009730,0.006033,1.61,0.003698,style,verb,kobak2025
+monitoring,0.054783,0.033971,1.61,0.020812,content,noun,this work
+chemistry,0.011356,0.007042,1.61,0.004314,content,noun,this work
+turnover,0.004732,0.002936,1.61,0.001797,content,noun,this work
+upregulation,0.011789,0.007313,1.61,0.004476,content,noun,this work
+avenues,0.004315,0.002677,1.61,0.001638,style,noun,kobak2025
+central,0.056882,0.035305,1.61,0.021576,style,adjective,this work
+attainment,0.002926,0.001817,1.61,0.001108,content,noun,this work
+annotation,0.004927,0.003061,1.61,0.001866,content,noun,this work
+observable,0.001808,0.001124,1.61,0.000684,style,adjective,this work
+subgroup,0.023258,0.014461,1.61,0.008796,content,noun,this work
+cubic,0.005598,0.003481,1.61,0.002116,content,adjective,this work
+uneven,0.002649,0.001648,1.61,0.001001,style,adjective,this work
+margins,0.003421,0.002128,1.61,0.001292,content,noun,this work
+accessibility,0.010040,0.006249,1.61,0.003791,content/style,noun,this work
+linguistic,0.002318,0.001443,1.61,0.000875,content,adjective,this work
+functionalization,0.003486,0.002171,1.61,0.001316,content,noun,this work
+wilcoxon,0.004149,0.002584,1.61,0.001566,content,noun,this work
+instruction,0.002032,0.001266,1.60,0.000766,style,noun,this work
+define,0.013950,0.008692,1.60,0.005258,style,verb,this work
+require,0.030171,0.018802,1.60,0.011369,style,verb,this work
+technical,0.018129,0.011309,1.60,0.006821,style,adjective,this work
+pharmacological,0.020349,0.012701,1.60,0.007648,content,adjective,this work
+extend,0.008579,0.005363,1.60,0.003216,style,verb,this work
+trafficking,0.003296,0.002063,1.60,0.001233,content,noun,this work
+stabilized,0.005753,0.003601,1.60,0.002152,style,verb,this work
+spearman,0.008138,0.005095,1.60,0.003044,content,noun,this work
+predictions,0.011896,0.007448,1.60,0.004448,style,noun,this work
+favoring,0.002470,0.001547,1.60,0.000923,style,verb,this work
+assignment,0.002633,0.001650,1.60,0.000983,content,noun,this work
+coverage,0.013824,0.008667,1.60,0.005157,style,noun,this work
+shapes,0.005062,0.003174,1.59,0.001888,style,verb,this work
+collaboration,0.011826,0.007419,1.59,0.004407,style,noun,this work
+circuits,0.004663,0.002925,1.59,0.001737,content,noun,this work
+outperformed,0.007094,0.004452,1.59,0.002642,content,verb,this work
+altman,0.002320,0.001457,1.59,0.000864,content,noun,this work
+referral,0.009877,0.006202,1.59,0.003675,content,noun,this work
+scaling,0.004617,0.002900,1.59,0.001718,style,noun,this work
+reproduce,0.002389,0.001500,1.59,0.000889,style,verb,this work
+biology,0.016738,0.010516,1.59,0.006222,content,noun,this work
+consistency,0.014576,0.009169,1.59,0.005407,style,noun,this work
+corrected,0.009307,0.005856,1.59,0.003451,style,verb,this work
+contrast,0.050401,0.031743,1.59,0.018658,style,noun,this work
+mobilization,0.002527,0.001592,1.59,0.000935,content,noun,this work
+characterize,0.024527,0.015456,1.59,0.009071,style,verb,this work
+resource,0.029334,0.018494,1.59,0.010840,style,noun,this work
+conformational,0.004907,0.003096,1.59,0.001811,content,adjective,this work
+penetration,0.005428,0.003427,1.58,0.002002,content,noun,this work
+accounted,0.009585,0.006052,1.58,0.003533,style,verb,this work
+trajectory,0.009758,0.006162,1.58,0.003596,content,noun,this work
+reconstruction,0.016619,0.010499,1.58,0.006120,content,noun,this work
+unlike,0.007806,0.004931,1.58,0.002874,style,preposition,this work
+captured,0.008484,0.005360,1.58,0.003123,style,verb,this work
+downstream,0.015386,0.009724,1.58,0.005662,style,adjective,this work
+sided,0.004847,0.003067,1.58,0.001780,content,adjective,this work
+presentations,0.006355,0.004023,1.58,0.002332,content,noun,this work
+compatible,0.006326,0.004006,1.58,0.002320,style,adjective,this work
+introduce,0.014411,0.009126,1.58,0.005284,style,verb,this work
+emerge,0.004750,0.003009,1.58,0.001740,style,verb,this work
+stays,0.002565,0.001626,1.58,0.000939,style,verb,this work
+motifs,0.004077,0.002585,1.58,0.001492,content,noun,this work
+defining,0.005825,0.003694,1.58,0.002132,style,verb,this work
+nodal,0.002942,0.001866,1.58,0.001077,content,adjective,this work
+ablation,0.007885,0.005002,1.58,0.002883,content,noun,this work
+implicated,0.013316,0.008458,1.57,0.004858,style,verb,this work
+regimens,0.008862,0.005631,1.57,0.003231,content,noun,this work
+advanced,0.045440,0.028881,1.57,0.016560,content/style,adjective,this work
+prompted,0.002993,0.001903,1.57,0.001090,style,verb,this work
+rising,0.009347,0.005945,1.57,0.003402,style,verb,this work
+anatomy,0.007051,0.004486,1.57,0.002565,content,noun,this work
+mechanisms,0.112877,0.071854,1.57,0.041024,content,noun,kobak2025
+combining,0.028403,0.018082,1.57,0.010322,style,verb,this work
+oncogenic,0.004926,0.003136,1.57,0.001790,content,adjective,this work
+altering,0.005369,0.003419,1.57,0.001950,style,verb,this work
+conferred,0.002572,0.001639,1.57,0.000934,style,verb,this work
+signals,0.022431,0.014289,1.57,0.008142,content,noun,this work
+concentrated,0.006455,0.004112,1.57,0.002343,style,verb,this work
+mediators,0.007861,0.005013,1.57,0.002849,content,noun,this work
+exclusively,0.006567,0.004188,1.57,0.002380,style,adverb,this work
+accessible,0.013994,0.008925,1.57,0.005069,style,adjective,this work
+dissociation,0.004175,0.002663,1.57,0.001512,content,noun,this work
+disruptions,0.003644,0.002325,1.57,0.001319,style,noun,this work
+complexity,0.020796,0.013281,1.57,0.007515,style,noun,this work
+adherence,0.014486,0.009253,1.57,0.005234,content,noun,this work
+applicable,0.010138,0.006476,1.57,0.003662,style,adjective,this work
+neuroprotective,0.005000,0.003194,1.57,0.001806,content,adjective,this work
+confirms,0.005263,0.003362,1.57,0.001900,style,verb,this work
+modeling,0.030566,0.019539,1.56,0.011027,content,noun,this work
+scaffolds,0.005556,0.003552,1.56,0.002003,content,noun,this work
+subtype,0.010245,0.006552,1.56,0.003693,content,noun,this work
+judgment,0.002665,0.001704,1.56,0.000960,style,noun,this work
+competencies,0.002964,0.001896,1.56,0.001067,style,noun,this work
+evidenced,0.007681,0.004915,1.56,0.002766,style,verb,this work
+realistic,0.004881,0.003124,1.56,0.001757,style,adjective,this work
+benchmark,0.008236,0.005272,1.56,0.002964,content,noun,this work
+infrastructure,0.009551,0.006119,1.56,0.003432,content,noun,this work
+yields,0.011402,0.007306,1.56,0.004096,style,verb,this work
+peroxidation,0.004306,0.002759,1.56,0.001546,content,noun,this work
+discontinued,0.002977,0.001908,1.56,0.001069,content,verb,this work
+organoids,0.002842,0.001822,1.56,0.001020,content,noun,this work
+core,0.036027,0.023097,1.56,0.012930,style,adjective,this work
+alternatives,0.007830,0.005021,1.56,0.002809,style,noun,this work
+covering,0.008271,0.005306,1.56,0.002965,style,verb,this work
+volumetric,0.003861,0.002477,1.56,0.001383,content,adjective,this work
+transformed,0.006865,0.004406,1.56,0.002459,style,verb,this work
+dense,0.006424,0.004127,1.56,0.002297,style,adjective,this work
+subset,0.012405,0.007970,1.56,0.004435,content,noun,this work
+reversible,0.007765,0.004991,1.56,0.002774,style,adjective,this work
+dominance,0.003134,0.002014,1.56,0.001120,style,noun,this work
+autonomy,0.004529,0.002911,1.56,0.001618,style,noun,this work
+initiating,0.004558,0.002930,1.56,0.001628,style,verb,this work
+developmental,0.018278,0.011750,1.56,0.006528,content,adjective,this work
+ultimately,0.017373,0.011173,1.55,0.006200,style,adverb,kobak2025
+irreversible,0.004613,0.002968,1.55,0.001646,style,adjective,this work
+predominant,0.010565,0.006798,1.55,0.003767,style,adjective,this work
+latency,0.004292,0.002762,1.55,0.001530,content,noun,this work
+generates,0.005839,0.003759,1.55,0.002080,style,verb,this work
+endocrine,0.007678,0.004944,1.55,0.002735,content,adjective,this work
+mendelian,0.003693,0.002378,1.55,0.001315,content,adjective,kobak2025
+fold,0.024130,0.015544,1.55,0.008586,content,noun,this work
+macroscopic,0.003373,0.002174,1.55,0.001200,content,adjective,this work
+clinician,0.006594,0.004250,1.55,0.002345,content,noun,this work
+arise,0.006009,0.003874,1.55,0.002135,style,verb,this work
+distinctive,0.004775,0.003079,1.55,0.001696,style,adjective,kobak2025
+uncertainty,0.012413,0.008005,1.55,0.004407,style,noun,this work
+recurrent,0.018687,0.012060,1.55,0.006626,content,adjective,this work
+mechanics,0.003564,0.002301,1.55,0.001263,style,noun,this work
+distributions,0.008929,0.005766,1.55,0.003163,style,noun,this work
+fragmentation,0.004308,0.002785,1.55,0.001523,content,noun,this work
+reviewers,0.006907,0.004466,1.55,0.002441,content,noun,this work
+strong,0.057939,0.037470,1.55,0.020468,style,adjective,this work
+hydration,0.003218,0.002082,1.55,0.001137,content,noun,this work
+indices,0.016390,0.010604,1.55,0.005786,content,noun,this work
+univariable,0.003146,0.002035,1.55,0.001110,content,adjective,this work
+pose,0.009646,0.006244,1.54,0.003403,style,verb,kobak2025
+nested,0.003624,0.002346,1.54,0.001278,content,adjective,this work
+barrier,0.022945,0.014860,1.54,0.008085,content,noun,this work
+proteomics,0.005300,0.003433,1.54,0.001867,content,noun,this work
+strongly,0.030115,0.019518,1.54,0.010597,style,adverb,this work
+glial,0.003480,0.002256,1.54,0.001224,content,adjective,this work
+signaling,0.055879,0.036219,1.54,0.019660,content,noun,this work
+hold,0.005969,0.003869,1.54,0.002100,style,verb,kobak2025
+near,0.024467,0.015862,1.54,0.008605,style,preposition,this work
+feedback,0.013534,0.008775,1.54,0.004759,style,noun,this work
+atypical,0.007252,0.004703,1.54,0.002549,content,adjective,this work
+interpret,0.004167,0.002704,1.54,0.001463,style,verb,this work
+risks,0.033278,0.021596,1.54,0.011682,style,noun,this work
+below,0.018074,0.011730,1.54,0.006345,style,preposition,this work
+guidance,0.021021,0.013665,1.54,0.007356,style,noun,this work
+refractory,0.009776,0.006357,1.54,0.003419,content,adjective,this work
+navigation,0.003626,0.002359,1.54,0.001267,style,noun,this work
+epigenetic,0.009582,0.006236,1.54,0.003346,content,adjective,this work
+early,0.113886,0.074134,1.54,0.039752,style,adjective,this work
+searches,0.006641,0.004327,1.53,0.002314,style,noun,this work
+zones,0.004969,0.003242,1.53,0.001727,style,noun,this work
+evaluated,0.143283,0.093529,1.53,0.049755,style,verb,this work
+restore,0.006392,0.004174,1.53,0.002218,style,verb,this work
+assisted,0.022964,0.015000,1.53,0.007964,content,adjective,this work
+supplemented,0.006323,0.004131,1.53,0.002192,style,verb,this work
+fibroblast,0.005284,0.003454,1.53,0.001830,content,noun,this work
+exposures,0.006992,0.004575,1.53,0.002417,content,noun,this work
+susceptibility,0.017322,0.011338,1.53,0.005984,content,noun,this work
+exposure,0.062715,0.041083,1.53,0.021633,content,noun,this work
+rapid,0.046234,0.030304,1.53,0.015930,style,adjective,this work
+superior,0.037023,0.024272,1.53,0.012750,style,adjective,this work
+rank,0.012483,0.008185,1.53,0.004298,content,noun,this work
+transforming,0.004762,0.003123,1.52,0.001639,style,verb,this work
+incorporated,0.012099,0.007940,1.52,0.004159,style,verb,this work
+conditional,0.005801,0.003812,1.52,0.001989,content,adjective,this work
+spatial,0.032379,0.021282,1.52,0.011097,content,adjective,this work
+fisher,0.004943,0.003253,1.52,0.001690,content,noun,this work
+metabolomic,0.005440,0.003583,1.52,0.001858,content,adjective,this work
+outcomes,0.186447,0.122872,1.52,0.063575,style,noun,kobak2025
+hepatic,0.013565,0.008940,1.52,0.004625,content,adjective,this work
+regional,0.019397,0.012786,1.52,0.006610,content,adjective,this work
+identical,0.006662,0.004395,1.52,0.002267,style,adjective,this work
+accumulation,0.031217,0.020594,1.52,0.010623,content,noun,this work
+affective,0.004363,0.002878,1.52,0.001485,content,adjective,this work
+dependence,0.009791,0.006462,1.52,0.003329,style,noun,this work
+planning,0.021629,0.014279,1.51,0.007350,style,noun,this work
+minimally,0.010937,0.007222,1.51,0.003714,content,adverb,this work
+designs,0.011105,0.007335,1.51,0.003770,style,noun,this work
+synthesize,0.009089,0.006004,1.51,0.003085,style,verb,this work
+delivering,0.005760,0.003806,1.51,0.001954,style,verb,this work
+static,0.008459,0.005593,1.51,0.002867,style,adjective,this work
+direct,0.050655,0.033520,1.51,0.017135,style,adjective,this work
+autonomous,0.004320,0.002860,1.51,0.001460,style,adjective,this work
+conservative,0.006633,0.004393,1.51,0.002240,style,adjective,this work
+spatiotemporal,0.006092,0.004035,1.51,0.002056,content,adjective,this work
+anova,0.007801,0.005168,1.51,0.002633,content,noun,this work
+reaching,0.009751,0.006460,1.51,0.003291,style,verb,this work
+phenotypic,0.011644,0.007715,1.51,0.003929,content,adjective,this work
+influences,0.016046,0.010645,1.51,0.005401,style,verb,this work
+predicts,0.006184,0.004104,1.51,0.002079,style,verb,this work
+adequately,0.005324,0.003535,1.51,0.001789,style,adverb,this work
+passive,0.007036,0.004676,1.50,0.002361,style,adjective,this work
+interventions,0.068270,0.045401,1.50,0.022869,content,noun,this work
+hierarchical,0.011069,0.007365,1.50,0.003704,style,adjective,this work
+parallel,0.014500,0.009654,1.50,0.004846,style,adjective,this work
+rescue,0.005541,0.003690,1.50,0.001851,content,noun,this work
+accounting,0.012307,0.008199,1.50,0.004108,style,noun,this work
+engineering,0.022403,0.014939,1.50,0.007465,content,noun,this work
+predictors,0.028550,0.019038,1.50,0.009512,content,noun,this work
+flux,0.005976,0.003987,1.50,0.001989,content,noun,this work
+postoperatively,0.009024,0.006024,1.50,0.003000,content,adverb,this work
+presents,0.028307,0.018919,1.50,0.009389,style,verb,kobak2025
+cycling,0.007384,0.004944,1.49,0.002440,content,noun,this work
+historical,0.007853,0.005261,1.49,0.002592,style,adjective,this work
+modulated,0.009115,0.006107,1.49,0.003008,style,verb,this work
+induces,0.012870,0.008626,1.49,0.004244,style,verb,this work
+allocation,0.007419,0.004973,1.49,0.002446,style,noun,this work
+transport,0.022786,0.015303,1.49,0.007483,content,noun,this work
+continued,0.013627,0.009166,1.49,0.004461,style,verb,this work
+markers,0.038201,0.025717,1.49,0.012484,content,noun,this work
+safety,0.069266,0.046643,1.49,0.022623,content,noun,this work
+deficits,0.010594,0.007138,1.48,0.003456,content,noun,this work
+although,0.113502,0.076478,1.48,0.037023,style,conjunction,this work
+kinetics,0.012765,0.008612,1.48,0.004153,content,noun,this work
+suppress,0.007472,0.005042,1.48,0.002431,style,verb,this work
+context,0.047026,0.031740,1.48,0.015286,style,noun,this work
+indirect,0.013000,0.008781,1.48,0.004219,style,adjective,this work
+inter,0.013875,0.009372,1.48,0.004503,other,,this work
+retrospective,0.079573,0.053827,1.48,0.025747,content,adjective,this work
+independent,0.067858,0.045948,1.48,0.021910,style,adjective,this work
+multidrug,0.005808,0.003935,1.48,0.001874,content,adjective,this work
+essential,0.075286,0.051009,1.48,0.024277,style,adjective,this work
+noninvasive,0.006253,0.004238,1.48,0.002016,content,adjective,this work
+adapted,0.011969,0.008114,1.48,0.003856,style,verb,this work
+occurred,0.038364,0.026011,1.47,0.012354,style,verb,this work
+fixed,0.014527,0.009850,1.47,0.004677,style,adjective,this work
+malignancy,0.011779,0.007993,1.47,0.003786,content,noun,this work
+localization,0.011464,0.007780,1.47,0.003684,content,noun,this work
+intelligence,0.021561,0.014633,1.47,0.006928,content,noun,this work
+recovery,0.039970,0.027129,1.47,0.012841,content,noun,this work
+maturation,0.007510,0.005099,1.47,0.002411,content,noun,this work
+stromal,0.006325,0.004296,1.47,0.002029,content,adjective,this work
+earlier,0.014569,0.009899,1.47,0.004671,style,adjective,this work
+feasibility,0.023911,0.016251,1.47,0.007661,style,noun,this work
+specific,0.163185,0.110948,1.47,0.052237,content,adjective,kobak2025
+widespread,0.016516,0.011242,1.47,0.005274,style,adjective,this work
+computational,0.022066,0.015023,1.47,0.007043,content,adjective,this work
+promising,0.081264,0.055379,1.47,0.025885,style,verb,kobak2025
+errors,0.010251,0.006986,1.47,0.003265,style,noun,this work
+these,0.453026,0.308871,1.47,0.144154,style,pronoun,kobak2025
+adjusted,0.047739,0.032563,1.47,0.015176,content,adjective,this work
+single,0.120944,0.082627,1.46,0.038317,style,adjective,this work
+initiated,0.010517,0.007186,1.46,0.003331,style,verb,this work
+phenotype,0.023025,0.015742,1.46,0.007283,content,noun,this work
+pediatric,0.023517,0.016088,1.46,0.007429,content,adjective,this work
+undergoing,0.031737,0.021732,1.46,0.010005,style,verb,this work
+optimize,0.017368,0.011896,1.46,0.005472,style,verb,this work
+visualization,0.007904,0.005416,1.46,0.002488,content,noun,this work
+controlled,0.059171,0.040555,1.46,0.018616,content,adjective,this work
+abnormalities,0.015332,0.010510,1.46,0.004822,content,noun,this work
+bonding,0.007692,0.005273,1.46,0.002419,content,noun,this work
+promotes,0.018459,0.012656,1.46,0.005804,style,verb,this work
+involvement,0.026467,0.018152,1.46,0.008315,style,noun,this work
+reactivity,0.007998,0.005486,1.46,0.002512,content,noun,this work
+barriers,0.028781,0.019747,1.46,0.009034,style,noun,this work
+larger,0.036074,0.024759,1.46,0.011315,style,adjective,this work
+though,0.019541,0.013415,1.46,0.006126,style,conjunction,this work
+closure,0.006815,0.004680,1.46,0.002135,content,noun,this work
+strategy,0.090922,0.062454,1.46,0.028467,style,noun,this work
+sensory,0.011487,0.007894,1.46,0.003593,content,adjective,this work
+expansion,0.015378,0.010573,1.45,0.004805,style,noun,this work
+varied,0.021999,0.015134,1.45,0.006865,style,verb,this work
+tools,0.036981,0.025441,1.45,0.011540,style,noun,this work
+correlations,0.021374,0.014705,1.45,0.006669,style,noun,this work
+partially,0.015345,0.010566,1.45,0.004779,style,adverb,this work
+testing,0.047935,0.033069,1.45,0.014867,content,noun,this work
+discovery,0.018234,0.012584,1.45,0.005651,style,noun,this work
+acquisition,0.011313,0.007813,1.45,0.003500,style,noun,this work
+spectral,0.010056,0.006947,1.45,0.003109,content,adjective,this work
+murine,0.007999,0.005526,1.45,0.002473,content,adjective,this work
+frequent,0.026667,0.018428,1.45,0.008239,style,adjective,this work
+invasive,0.032147,0.022215,1.45,0.009932,content,adjective,this work
+management,0.106930,0.073915,1.45,0.033015,content,noun,kobak2025
+reliability,0.019787,0.013679,1.45,0.006108,style,noun,this work
+validate,0.021499,0.014863,1.45,0.006636,style,verb,this work
+accelerated,0.010891,0.007534,1.45,0.003357,style,verb,this work
+transition,0.028508,0.019741,1.44,0.008767,style,noun,this work
+molecular,0.104648,0.072487,1.44,0.032161,content,adjective,this work
+multi,0.056257,0.038971,1.44,0.017287,other,,this work
+resolution,0.029761,0.020649,1.44,0.009112,style,noun,this work
+together,0.045603,0.031642,1.44,0.013961,style,adverb,this work
+guideline,0.008574,0.005953,1.44,0.002621,content,noun,this work
+intermediate,0.015210,0.010561,1.44,0.004649,style,adjective,this work
+observational,0.031362,0.021778,1.44,0.009584,content,adjective,this work
+determinants,0.015118,0.010516,1.44,0.004601,style,noun,this work
+partial,0.022377,0.015568,1.44,0.006809,style,adjective,this work
+enzymatic,0.008814,0.006134,1.44,0.002680,content,adjective,this work
+underlying,0.057802,0.040240,1.44,0.017562,style,adjective,this work
+term,0.089670,0.062540,1.43,0.027130,content,noun,this work
+repair,0.022429,0.015653,1.43,0.006776,content,noun,this work
+excluded,0.015968,0.011146,1.43,0.004822,style,verb,this work
+inflammation,0.044718,0.031218,1.43,0.013500,content,noun,this work
+behavioral,0.024160,0.016879,1.43,0.007281,content,adjective,this work
+conditions,0.111530,0.077955,1.43,0.033575,style,noun,kobak2025
+intraoperative,0.011915,0.008331,1.43,0.003584,content,adjective,this work
+guidelines,0.036580,0.025580,1.43,0.011000,content,noun,this work
+regulation,0.047897,0.033504,1.43,0.014394,content,noun,this work
+selection,0.041675,0.029171,1.43,0.012504,content,noun,this work
+greater,0.070479,0.049340,1.43,0.021139,style,adjective,this work
+reporting,0.031903,0.022338,1.43,0.009565,content,noun,this work
+complication,0.021567,0.015106,1.43,0.006461,content,noun,this work
+explores,0.012335,0.008649,1.43,0.003686,style,verb,kobak2025
+hypothesis,0.018097,0.012698,1.43,0.005400,style,noun,this work
+classified,0.027757,0.019476,1.43,0.008282,style,verb,this work
+initiation,0.015860,0.011131,1.42,0.004729,content,noun,this work
+characterization,0.024276,0.017049,1.42,0.007227,content,noun,this work
+modalities,0.012315,0.008654,1.42,0.003661,style,noun,this work
+genomic,0.019547,0.013748,1.42,0.005799,content,adjective,this work
+aggressive,0.011891,0.008370,1.42,0.003520,content,adjective,this work
+activation,0.054708,0.038523,1.42,0.016185,content,noun,this work
+reliable,0.028937,0.020377,1.42,0.008560,style,adjective,this work
+predictive,0.037629,0.026502,1.42,0.011127,content,adjective,this work
+agreement,0.017528,0.012348,1.42,0.005179,style,noun,this work
+models,0.143221,0.100914,1.42,0.042307,content,noun,this work
+fundamental,0.017439,0.012290,1.42,0.005148,style,adjective,this work
+stronger,0.019196,0.013540,1.42,0.005656,style,adjective,this work
+altered,0.023558,0.016628,1.42,0.006930,style,verb,this work
+physiological,0.031557,0.022275,1.42,0.009281,content,adjective,this work
+pilot,0.010862,0.007670,1.42,0.003192,content,adjective,this work
+clinical,0.276898,0.195539,1.42,0.081359,content,adjective,kobak2025
+contributes,0.018916,0.013366,1.42,0.005550,style,verb,this work
+bioactive,0.014444,0.010207,1.42,0.004237,content,adjective,this work
+conserved,0.012141,0.008588,1.41,0.003552,content,adjective,this work
+cohort,0.091116,0.064481,1.41,0.026636,content,noun,this work
+standards,0.011441,0.008104,1.41,0.003337,style,noun,this work
+dynamic,0.040473,0.028670,1.41,0.011803,style,adjective,this work
+gradient,0.012276,0.008701,1.41,0.003575,content,noun,this work
+inflammatory,0.066964,0.047465,1.41,0.019499,content,adjective,this work
+depends,0.011775,0.008351,1.41,0.003424,style,verb,this work
+nursing,0.011768,0.008351,1.41,0.003417,content,noun,this work
+prevalent,0.023506,0.016707,1.41,0.006799,style,adjective,kobak2025
+versus,0.039019,0.027744,1.41,0.011276,style,preposition,this work
+organization,0.018759,0.013346,1.41,0.005413,style,noun,this work
+ranging,0.019104,0.013594,1.41,0.005510,style,verb,this work
+concerns,0.023306,0.016627,1.40,0.006678,style,noun,this work
+grade,0.029377,0.020971,1.40,0.008406,content,noun,this work
+oxidative,0.033402,0.023851,1.40,0.009551,content,adjective,this work
+reduces,0.019824,0.014156,1.40,0.005668,style,verb,this work
+observations,0.014938,0.010671,1.40,0.004266,style,noun,this work
+assigned,0.018800,0.013436,1.40,0.005364,style,verb,this work
+histopathological,0.012445,0.008917,1.40,0.003527,content,adjective,this work
+feasible,0.018375,0.013190,1.39,0.005185,style,adjective,this work
+sensitivity,0.065109,0.046791,1.39,0.018318,content,noun,this work
+evaluation,0.074013,0.053194,1.39,0.020819,style,noun,this work
+imaging,0.069067,0.049641,1.39,0.019425,content,noun,this work
+provides,0.106802,0.076914,1.39,0.029888,style,verb,this work
+lipid,0.028841,0.020772,1.39,0.008069,content,noun,this work
+assessing,0.025110,0.018123,1.39,0.006987,style,verb,kobak2025
+including,0.245473,0.177183,1.39,0.068289,style,preposition,kobak2025
+adults,0.065335,0.047167,1.39,0.018168,content,noun,this work
+identifying,0.034182,0.024680,1.39,0.009502,style,verb,this work
+regions,0.044262,0.032015,1.38,0.012247,content,noun,this work
+delivery,0.039446,0.028561,1.38,0.010885,content,noun,this work
+associated,0.311203,0.225410,1.38,0.085793,style,verb,this work
+injury,0.047460,0.034380,1.38,0.013079,content,noun,this work
+implementation,0.037215,0.026969,1.38,0.010246,style,noun,this work
+impairment,0.022084,0.016006,1.38,0.006078,content,noun,this work
+ratios,0.026495,0.019203,1.38,0.007292,content,noun,this work
+scopus,0.019909,0.014441,1.38,0.005468,content,noun,this work
+varying,0.018954,0.013750,1.38,0.005204,style,verb,kobak2025
+complex,0.085580,0.062140,1.38,0.023440,style,noun,kobak2025
+pathology,0.018623,0.013567,1.37,0.005056,content,noun,this work
+prior,0.041119,0.029978,1.37,0.011140,style,adjective,this work
+extracellular,0.020863,0.015212,1.37,0.005651,content,adjective,this work
+subsequently,0.026216,0.019117,1.37,0.007099,style,adverb,kobak2025
+representative,0.016249,0.011853,1.37,0.004396,style,adjective,this work
+systematic,0.057555,0.042006,1.37,0.015549,content,adjective,this work
+employed,0.041503,0.030295,1.37,0.011208,style,verb,kobak2025
+need,0.090532,0.066156,1.37,0.024375,style,verb,kobak2025
+biomarkers,0.033695,0.024677,1.37,0.009018,content,noun,this work
+evaluating,0.024712,0.018117,1.36,0.006596,style,verb,this work
+global,0.060420,0.044380,1.36,0.016040,style,adjective,this work
+unclear,0.055762,0.041041,1.36,0.014721,style,adjective,this work
+biochemical,0.019608,0.014436,1.36,0.005171,content,adjective,this work
+primary,0.120342,0.088612,1.36,0.031730,style,adjective,kobak2025
+potentially,0.041238,0.030371,1.36,0.010866,style,adverb,kobak2025
+screening,0.049303,0.036331,1.36,0.012972,content,noun,this work
+reveal,0.034962,0.025773,1.36,0.009189,style,verb,this work
+post,0.080809,0.059631,1.36,0.021178,other,,this work
+vascular,0.026722,0.019735,1.35,0.006988,content,adjective,this work
+bias,0.028052,0.020720,1.35,0.007333,content,noun,this work
+stability,0.060083,0.044429,1.35,0.015654,content,noun,this work
+cross,0.092594,0.068480,1.35,0.024114,other,,this work
+examined,0.071455,0.052848,1.35,0.018606,style,verb,this work
+progression,0.053400,0.039582,1.35,0.013818,content,noun,this work
+directly,0.033394,0.024754,1.35,0.008639,style,adverb,this work
+confirm,0.019886,0.014755,1.35,0.005131,style,verb,this work
+generation,0.038795,0.028839,1.35,0.009956,style,noun,this work
+valuable,0.027292,0.020293,1.34,0.006999,style,adjective,kobak2025
+absence,0.025819,0.019200,1.34,0.006619,content,noun,this work
+matrix,0.027544,0.020486,1.34,0.007058,content,noun,this work
+toxicity,0.025965,0.019324,1.34,0.006640,content,noun,this work
+sustainable,0.027461,0.020480,1.34,0.006981,content/style,adjective,this work
+moderate,0.046546,0.034740,1.34,0.011806,style,adjective,this work
+descriptive,0.026872,0.020057,1.34,0.006816,content,adjective,this work
+trial,0.043163,0.032220,1.34,0.010944,content,noun,this work
+optimized,0.022718,0.016979,1.34,0.005739,style,verb,this work
+revealed,0.144531,0.108124,1.34,0.036407,style,verb,kobak2025
+influenced,0.021791,0.016336,1.33,0.005455,style,verb,this work
+guide,0.026683,0.020006,1.33,0.006678,style,verb,this work
+synthesis,0.037774,0.028354,1.33,0.009419,content,noun,this work
+matched,0.023095,0.017342,1.33,0.005753,content,adjective,this work
+identified,0.182558,0.137720,1.33,0.044837,style,verb,kobak2025
+quantitative,0.045092,0.034086,1.32,0.011006,content,adjective,this work
+through,0.206942,0.156686,1.32,0.050256,style,preposition,kobak2025
+underwent,0.065673,0.049860,1.32,0.015813,style,verb,this work
+intervention,0.068068,0.051756,1.32,0.016312,content,noun,this work
+trials,0.046012,0.035038,1.31,0.010975,content,noun,this work
+randomized,0.042355,0.032345,1.31,0.010010,content,adjective,this work
+design,0.087296,0.066736,1.31,0.020561,style,noun,this work
+leading,0.053497,0.040940,1.31,0.012557,style,verb,kobak2025
+secondary,0.058940,0.045150,1.31,0.013791,style,adjective,this work
+center,0.044124,0.033821,1.30,0.010303,content,noun,this work
+improved,0.101480,0.077794,1.30,0.023686,style,verb,this work
+pathway,0.061908,0.047461,1.30,0.014447,content,noun,this work
+potential,0.231080,0.177237,1.30,0.053843,style,adjective,kobak2025
+subsequent,0.030719,0.023584,1.30,0.007136,style,adjective,this work
+cellular,0.042519,0.032649,1.30,0.009870,content,adjective,this work
+postoperative,0.037751,0.029032,1.30,0.008719,content,adjective,this work
+followed,0.070096,0.054088,1.30,0.016008,style,verb,this work
+complete,0.041860,0.032303,1.30,0.009557,style,adjective,this work
+cognitive,0.037600,0.029063,1.29,0.008536,content,adjective,this work
+rates,0.077046,0.059585,1.29,0.017460,content,noun,kobak2025
+established,0.063796,0.049354,1.29,0.014442,style,verb,this work
+chronic,0.065747,0.050943,1.29,0.014804,content,adjective,this work
+efficacy,0.078460,0.060826,1.29,0.017634,style/count,noun,kobak2025
+decision,0.041000,0.031929,1.28,0.009070,content,noun,this work
+following,0.087076,0.067833,1.28,0.019244,style,verb,this work
+access,0.039594,0.030894,1.28,0.008700,style,noun,this work
+median,0.058671,0.045808,1.28,0.012863,content,noun,this work
+relative,0.049315,0.038597,1.28,0.010718,style,adjective,this work
+long,0.101665,0.079828,1.27,0.021837,style,adjective,this work
+major,0.083706,0.065799,1.27,0.017907,style,adjective,this work
+surgical,0.054763,0.043143,1.27,0.011620,content,adjective,this work
+approach,0.117094,0.092300,1.27,0.024795,style,noun,kobak2025
+relevant,0.055418,0.043701,1.27,0.011717,style,adjective,this work
+capacity,0.045862,0.036306,1.26,0.009556,style,noun,this work
+scores,0.062436,0.049508,1.26,0.012928,content,noun,this work
+follow,0.077554,0.061649,1.26,0.015905,style,verb,this work
+criteria,0.050739,0.040487,1.25,0.010252,style,noun,this work
+observed,0.144498,0.115769,1.25,0.028729,style,verb,kobak2025
+overall,0.125169,0.100532,1.25,0.024637,style,adjective,this work
+under,0.142805,0.115226,1.24,0.027579,style,preposition,this work
+loss,0.058228,0.047017,1.24,0.011211,content,noun,this work
+care,0.108665,0.087967,1.24,0.020698,content,noun,this work
+identify,0.112043,0.090962,1.23,0.021081,style,verb,this work
+like,0.063098,0.051497,1.23,0.011601,style,particle,kobak2025
+combined,0.069662,0.056889,1.22,0.012773,style,verb,this work
+therapy,0.096154,0.078779,1.22,0.017374,content,noun,this work
+stress,0.073048,0.060156,1.21,0.012892,content,noun,this work
+performance,0.134802,0.111023,1.21,0.023779,style,noun,this work
+reduction,0.060598,0.050085,1.21,0.010513,style,noun,this work
+differences,0.104976,0.086920,1.21,0.018057,style,noun,this work
+review,0.136903,0.113887,1.20,0.023015,content,noun,kobak2025
+free,0.060379,0.050282,1.20,0.010096,style,adjective,this work
+tissue,0.065168,0.054398,1.20,0.010770,content,noun,this work
+evaluate,0.111075,0.092727,1.20,0.018348,style,verb,this work
+immune,0.064616,0.054018,1.20,0.010597,content,adjective,this work
+without,0.110611,0.092993,1.19,0.017618,style,preposition,this work
+suggest,0.084034,0.070795,1.19,0.013240,style,verb,this work
+patient,0.137749,0.116081,1.19,0.021668,content,noun,kobak2025
+over,0.120294,0.101495,1.19,0.018799,style,preposition,this work
+both,0.234334,0.198100,1.18,0.036234,style,pronoun/adverb,kobak2025
+whether,0.080457,0.068257,1.18,0.012200,style,conjunction,this work
+association,0.085894,0.072897,1.18,0.012998,style,noun,this work
+using,0.406923,0.347614,1.17,0.059309,style,verb,kobak2025
+conducted,0.157260,0.134604,1.17,0.022656,style,verb,kobak2025
+activity,0.115129,0.098901,1.16,0.016229,content/style,noun,this work
+mean,0.100356,0.086741,1.16,0.013616,content,noun,this work
+scale,0.083925,0.072680,1.15,0.011245,content/style,noun,this work
+significant,0.245984,0.214945,1.14,0.031040,content/style,adjective,kobak2025
+significantly,0.224280,0.196887,1.14,0.027393,style,adverb,this work
+risk,0.183446,0.162351,1.13,0.021095,style,noun,this work
+function,0.101583,0.089969,1.13,0.011614,content/style,noun,this work
+effects,0.177596,0.157338,1.13,0.020258,style,noun,this work
+among,0.201564,0.178678,1.13,0.022887,style,preposition,this work
+induced,0.091710,0.081339,1.13,0.010370,style,verb,this work
+included,0.187931,0.167005,1.13,0.020926,style,verb,this work
+into,0.206955,0.186902,1.11,0.020053,style,preposition,kobak2025
+lower,0.128635,0.118418,1.09,0.010217,style,adjective,this work
+further,0.173652,0.160356,1.08,0.013296,style,adjective,this work
+this,0.762705,0.729732,1.05,0.032973,style,pronoun,kobak2025
+with,0.877190,0.843996,1.04,0.033194,style,preposition,this work
+analysis,0.314053,0.303297,1.04,0.010756,style,noun,kobak2025

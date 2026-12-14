@@ -1,0 +1,23 @@
+# words 2041-2461
+o: inter multi cross post
+s/v: corrected characterize introduce accounted captured emerge defining sheds validate prompted altering conferred concentrated confirms yields covering transformed initiating generates arise interpret foster evaluated restore supplemented influenced transforming incorporated influences synthesize delivering reaching predicts identifying modulated induces continued suppress adapted occurred aiming initiated promotes reducing varied accelerated ensure excluded classified improving altered contributes ranging depends reduces assigned provides highlighted evaluating reveal promoting examined confirm optimized guide underwent making followed established following follow identify combined evaluate suggest induced included undergoing combining improved associated
+s/a: compatible applicable accessible realistic dense reversible irreversible predominant strong identical static direct autonomous conservative passive hierarchical parallel historical indirect widespread fixed earlier larger urgent frequent intermediate partial reliable fundamental stronger dynamic feasible representative prior global unclear moderate secondary traditional subsequent complete relevant major long overall effective free lower further greater essential rapid single independent novel core downstream early underlying relative
+s/r: exclusively strongly adequately partially directly significantly together furthermore
+s/p: unlike near below although versus along under over without whether among with such though
+s/n: consistency functionality initiatives complexity alternatives judgment competencies dominance autonomy uncertainty mechanics distributions feedback guidance navigation searches zones dependence impairments planning designs accounting allocation context errors feasibility involvement barriers strategy tools reliability correlations expansion discovery acquisition transition resolution determinants hypothesis modalities agreement observations evaluation implementation practices importance generation applications design access capacity criteria differences performance concerns organization standards effectiveness reduction effects association risk contrast
+m/v: tailoring
+m/n: accuracy activity scale function
+m/a: sustainable advanced
+c/v: discontinued
+c/a: atypical conditional descriptive quantitative recurrent sided nested spectral murine invasive molecular enzymatic behavioral intraoperative predictive genomic aggressive physiological pilot bioactive conserved inflammatory oxidative histopathological extracellular systematic biochemical vascular observational cellular postoperative cognitive chronic surgical immune conformational nodal oncogenic neuroprotective volumetric developmental endocrine macroscopic univariable glial refractory epigenetic assisted spatial metabolomic hepatic regional affective spatiotemporal phenotypic multidrug noninvasive stromal computational pediatric controlled sensory matched adjusted
+c/r: minimally postoperatively
+! inter: prefix split off by the tokenizer ("inter-rater"); the same for multi, cross and post
+! sided: from "two-sided" and "one-sided"
+! tailoring: as Kobak et al. label "tailored"
+! sustainable: sustainability is a topic; also general
+! advanced: advanced cancer; also general
+! accuracy: diagnostic accuracy is a metric; also general
+! scale: a rating scale; also general
+! activity: enzyme and physical activity; also general
+! function: organ function; also general
+! risk: the epidemiological sense is general across all fields, so style, as Kobak et al. label "outcomes"

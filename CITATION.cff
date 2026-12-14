@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this list or data, please cite it as below, and cite Kobak et al. (2025), whose method the PubMed analysis reproduces."
+title: "AI writing tells: an evidence-graded list, and PubMed excess vocabulary 2010-2026"
+type: dataset
+authors:
+  - name: "CantDetect"
+    website: "https://cantdetect.com"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: CC-BY-4.0
+repository-code: "https://github.com/cantdetect/ai-writing-tells"
+url: "https://github.com/cantdetect/ai-writing-tells"
+keywords:
+  - large language models
+  - excess vocabulary
+  - PubMed
+  - stylometry
+  - AI-generated text
+references:
+  - type: article
+    authors:
+      - family-names: Kobak
+        given-names: Dmitry
+      - family-names: González-Márquez
+        given-names: Rita
+      - family-names: Horvát
+        given-names: Emőke-Ágnes
+      - family-names: Lause
+        given-names: Jan
+    title: "Delving into LLM-assisted writing in biomedical publications through excess vocabulary"
+    journal: "Science Advances"
+    volume: 11
+    issue: 27
+    start: eadt3813
+    year: 2025
+    doi: 10.1126/sciadv.adt3813

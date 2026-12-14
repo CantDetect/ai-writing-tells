@@ -1,0 +1,27 @@
+# words 401-800
+o: conclusionour
+s/v: intersect intercepts obscured bolsters enables reorganized modulates reproduces paralleling retained undermines remained reflects rose converging disrupt eroding precluding unlocks recognising quantifies depletes persists redirected exemplifies coexist treats lowers imposes predominates outlining bridges suppressing retaining sustaining boasts rests constraining generating embeds exacerbates supports complements maintains impairs argues obscures stabilising situating operates precluded contrasts redistribute negotiated operationalize formalize declining informing declined framed orchestrate complemented perturbs impair arises reproduced disrupting restoring fail assigns separates reconcile intensified resolving minimizes delivers recovers achieves extending yielded plateaued asks flagged diverge accelerates enabled implicates unfolds spans complementing implicating rely preserve modifies unlock interpreting warrants translate recapitulated nearing emphasise impose meriting optimising flags circumvents synergized transcend decouple equips specifies redistributed coexists persisted
+s/a: untested proactive stricter clearer recurring centric unified meaningful explicit unsupported undefined illustrative consistent uncertain addressable contemporary idealized underutilized uncharacterized adaptable rigorous favorable modular multidimensional deliberate definitive subtle contemporaneous anticipatory underutilised robust integrated integrative methodological conceptual
+s/r: ethically mechanistically internally onward deliberately inherently regionally coordinately contextually poorly paradoxically meaningfully structurally exceedingly rigorously persistently critically profoundly
+s/n: completeness integrity alignment pitfall bottlenecks interpretation reductions comparisons vulnerability conventions priorities constraints summaries relevance rigour rigor paradigms anchors contributor overreliance contexts emphasis tier offs landmark misalignment imperatives reconsideration duality orchestration contributors framework reconfiguration
+m/v: rewiring harmonizing prioritized
+m/n: prioritisation platforms preservation translation architecture validation
+m/a: powered standardized standardised guided informed centered supportive curated
+c/v: phenocopied valorizing
+c/a: staged equitable nondiagnostic programmable concordant discriminatory relational extractable evaluable compositional unadjusted investigational discriminative distributional engineered proteotoxic bioenergetic fistulous insulinotropic neuroinflammatory intratumoral cytoskeletal architectural transcriptomic stereochemical hypervascular immunophenotypic compartmentalized bispecific reflexive omic monoaminergic pharmacogenomic nonmonotonic spirometric neurocritical profibrotic microcirculatory interatomic chairside astrocytic generative multilingual refrigerated palestinian
+c/r: spatially culturally temporally biologically compositionally developmentally genomically
+! offs: from "trade-offs", split by the tokenizer
+! platforms: technology platforms are a topic; also general
+! translation: clinical translation is a topic; also general
+! architecture: model architecture is a topic; also general
+! validation: external validation is a methods term; also general
+! standardized: as Kobak et al. label "standardizing"
+! guided: "ultrasound-guided" is a procedure; also general ("guided by")
+! informed: "informed consent" is a term; also general
+! centered: "patient-centered care" is a term; also general
+! supportive: supportive care is a term; also general
+! powered: statistical power, "AI-powered"
+! curated: curated datasets are a methods term; also general
+! equitable: as Kobak et al. label "inequitable"
+! reflexive: reflexive thematic analysis
+! discriminatory: a model's discriminatory ability

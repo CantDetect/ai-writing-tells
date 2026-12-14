@@ -1,0 +1,24 @@
+# words 1621-2040
+s/v: recognized derived characterizes drive maximizing optimize confers recapitulates diverged combines navigating persisting derives relying intensify deepens playing warranted requires restricting demonstrate prolongs tied capture uncovers resolve favored defines arising characterise summarizes summarises outline totaling differ activates mirrored couples driving differed suggesting served directed synthesise maintained showing achieved inform strengthen viewed reinforce evidenced incorporate attenuating raises averaged marks assesses serve confirmed documented lacks optimise alleviates simplified compromised synthesizing rising diminished define require extend stabilized favoring shapes reproduce fails structuring expanded contextualized organised inferred mediated complement characterized defined reduced
+s/a: specialized stringent uniform resourced residual prohibitive convergent disproportionate transient profound stable rigid unsuitable practical unchanged specialised false optional safer unnecessary poorer informative insufficient inadequate selective rooted timely sluggish viable cumulative reciprocal superior broad uneven observable technical central synergistic cascading repeated delayed dependent impaired upstream
+s/r: largely numerically uniformly universally formally comparably frequently often intrinsically alone
+s/n: principles mismatch limitation continuum clarity checks deviations distinction bridge limits boundaries applicability considerations accordance familiarity adequacy expertise revisions pressures configuration inputs rationale correspondence predictions instruction coverage collaboration resource scaling environments approaches analyses evidence risks decline recognition overhead terminology disruptions formats delineation anchor assessment
+s/p: toward minus
+m/v: targeting
+m/n: burden interactions accessibility responses systems anchoring
+m/a: ethical adaptive functional temporal structural epistemic
+m/r: causally
+c/v: mapped normalizing localizes downregulating outperformed
+c/a: hormonal cytoprotective craniofacial clonogenic periapical perivascular multitarget reconstructive nonrandomized borderline unremarkable prospective immunosuppressive mimetic multiparametric unmeasured contraindicated haemodynamic neuromuscular seated hemodynamic steric corticosteroid microsurgical ultrastructural toxicological naturalistic endodontic gated interprofessional photophysical perceptual intercellular morphometric radiographic nanoscale lysosomal synaptic cubic mucosal biologic pharmacokinetic autonomic tertiary linguistic pharmacological multivariable attributable indeterminate untargeted deterministic normalized pooled geographic geometric diagnostic analytical intraclass mitochondrial transcriptional indexed
+c/r: geographically translationally atomically therapeutically molecularly cognitively computationally pharmacologically chemically
+! analyses: as Kobak et al. label "analysis"
+! approaches: as Kobak et al. label "approach"
+! assessment: as Kobak et al. label "assessments"
+! burden: disease burden is a term; also general
+! temporal: the temporal lobe and bone; also general
+! structural: structural imaging and biology; also general
+! functional: functional outcomes and imaging; also general
+! ethical: research ethics is a topic; also general
+! epistemic: epistemic uncertainty is a term; also general
+! targeting: targeted therapy; also general
+! anchoring: anchoring bias is a term; also general

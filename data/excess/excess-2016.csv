@@ -1,0 +1,15 @@
+word,frequency,expected,ratio,gap,type,part_of_speech,annotated_by
+mitogenome,0.001214,0.000150,8.07,0.001064,content,noun,kobak2025
+pembrolizumab,0.000244,0.000044,5.59,0.000200,content,noun,kobak2025
+nivolumab,0.000327,0.000074,4.43,0.000253,content,noun,kobak2025
+cfdna,0.000203,0.000067,3.01,0.000135,content,noun,kobak2025
+hfref,0.000193,0.000069,2.80,0.000124,content,noun,kobak2025
+rrnas,0.000342,0.000135,2.54,0.000207,content,noun,kobak2025
+impactful,0.000196,0.000077,2.54,0.000119,style,adjective,kobak2025
+proms,0.000163,0.000071,2.30,0.000092,content,noun,kobak2025
+methylammonium,0.000194,0.000086,2.27,0.000108,content,noun,kobak2025
+isrctn,0.000345,0.000164,2.10,0.000181,content,noun,kobak2025
+pfas,0.000118,0.000058,2.02,0.000060,content,noun,kobak2025
+https,0.001370,0.000692,1.98,0.000678,other,,kobak2025
+psma,0.000249,0.000126,1.97,0.000123,content,noun,kobak2025
+trna,0.002394,0.001299,1.84,0.001095,content,noun,kobak2025

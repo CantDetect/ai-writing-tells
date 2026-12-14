@@ -1,0 +1,21 @@
+# words 1201-1620
+o: html
+s/v: strengthening declines lacked guiding disrupted representing shaped automating strengthens reinforces compiles leave assembles requiring extends revolutionized reassess relies drawing establishing fell establish dominated redefined closes links adheres hindered projected dissect exerts ensures citing hypothesizing consolidating anchored conceptualized undermine tolerates represent translates illustrates counteracts maximizes synthesised delineate contextualize transforms restricts narrows undergoes validates enable underestimate navigate modulate support clarify triggers alters organized suppressed accelerating stays validating authored supported operationalized characterised
+s/a: empathetic reductionist compact preferential versatile sharper reserved manageable minimal demanding compliant strategic restricted intrinsic careful unreliable pervasive incremental cohesive thoughtful steeper provisional shared directional staggered paradoxical lifelong uncommon impractical unseen unreported absent opposing interrelated prolonged consequential predictable sequential contingent bidirectional critical multifunctional grained phased synchronized
+s/r: faithfully uniquely approximately reliably selectively traditionally categorically openly functionally preferentially alarmingly purely
+s/n: hierarchies visibility collapse distinctiveness foundation contributions patterns ambiguity synergy shift endorsement delays modularity ceiling ordering robustness specialization timing engagement reversals projections restoration timeframes definitions evaluations disturbances legacy omissions reassurance adaptations balance trade imprecision regimes asymmetry burdens bottleneck handling framing coexistence timeliness dichotomy demands misinterpretation estimates assumptions transparency fluctuations drivers operationalization
+m/v: prioritised reprogrammed
+m/n: dynamics profiles domains adaptation competence standardisation landscapes explainability prompt heterogeneity causality platform
+m/a: experiential canonical competing concurrent comparative centred
+c/v: appraised recalculated audited adsorbs scavenged
+c/a: localized unimpaired existential nonspecific generational computable confounded systemic embodied uneventful serial occult regulatory bedside compassionate otologic sonodynamic microstructural biofunctional immunoregulatory chemogenetic phenylboronic immunomodulatory regularized recirculating intracanal interdisciplinary cavitary dysregulated federated preprocedural biohybrid proteasomal ambispective perimenopausal archived cleavable hypermetabolic microbiologic multicentre normalised conformal regenerative epigenomic multiscale pharmacologic ordinal penetrant metabolic cholestatic sociocultural assistive biomimetic fibrogenic annualized biomechanical serotonergic psychosocial neurophysiological instructional botanical multivalent interoceptive infiltrative longitudinal syncytial mechanosensitive glycemic unresponsive perioperative multicomponent frequentist personalised sparing
+c/r: conformationally spatiotemporally monotonically hemodynamically psychometrically biomechanically kinetically immunologically angiographically transcriptionally purposively
+! experiential: experiential learning is a term; also general
+! canonical: canonical pathways are a term; also general
+! competing: competing risks is a methods term; also general
+! concurrent: as Kobak et al. label "concurrently"
+! comparative: comparative effectiveness is a field; also general
+! landscapes: as Kobak et al. label "landscape"
+! prompt: a model prompt; also "prompt diagnosis"
+! dynamics: molecular and population dynamics are terms; also general
+! sparing: "steroid-sparing", "nerve-sparing"

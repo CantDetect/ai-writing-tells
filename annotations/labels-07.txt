@@ -1,0 +1,11 @@
+# second pass: words left as content nouns by default that are verbs, adjectives or adverbs
+s/v: accompanied affording approaching attenuated distinguishing implicated recognised restructured stabilizing validated
+s/a: comparable
+s/r: reproducibly
+s/n: decoupling
+m/v: fortifying
+c/v: adjudicated personalizing
+c/a: automated coexisting configurational neurobiological randomized retrospective
+! hedges: Hedges' g, an effect size
+! fortifying: food fortification is a term; also general
+! personalizing: as Kobak et al. label "personalized"

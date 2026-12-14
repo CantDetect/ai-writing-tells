@@ -1,0 +1,72 @@
+word,frequency,expected,ratio,gap,type,part_of_speech,annotated_by
+zikv,0.000701,0.000022,32.09,0.000679,content,noun,kobak2025
+zika,0.001498,0.000061,24.72,0.001438,content,noun,kobak2025
+convolutional,0.000636,0.000057,11.09,0.000578,content,adjective,kobak2025
+neoantigens,0.000146,0.000014,10.33,0.000132,content,noun,this work
+pembrolizumab,0.000419,0.000058,7.28,0.000362,content,noun,kobak2025
+nivolumab,0.000587,0.000093,6.31,0.000494,content,noun,kobak2025
+semimetal,0.000143,0.000028,5.05,0.000115,content,noun,this work
+essentials,0.000322,0.000064,5.05,0.000258,style,noun,kobak2025
+bioprinting,0.000203,0.000049,4.12,0.000154,content,noun,this work
+doac,0.000189,0.000046,4.08,0.000143,content,noun,this work
+ctdna,0.000258,0.000065,3.94,0.000193,content,noun,this work
+cfdna,0.000257,0.000067,3.82,0.000190,content,noun,kobak2025
+coii,0.000175,0.000046,3.81,0.000129,content,noun,kobak2025
+hfref,0.000255,0.000070,3.63,0.000185,content,noun,kobak2025
+rsna,0.000150,0.000044,3.42,0.000106,content,noun,this work
+mitogenomes,0.000214,0.000063,3.42,0.000151,content,noun,this work
+originality,0.000266,0.000078,3.41,0.000188,content/style,noun,kobak2025
+condomless,0.000212,0.000064,3.29,0.000148,content,adjective,this work
+proms,0.000228,0.000071,3.22,0.000157,content,noun,kobak2025
+impactful,0.000238,0.000078,3.04,0.000160,style,adjective,kobak2025
+isrctn,0.000492,0.000164,3.00,0.000327,content,noun,kobak2025
+doacs,0.000270,0.000094,2.88,0.000176,content,noun,kobak2025
+weyl,0.000144,0.000050,2.88,0.000094,content,noun,this work
+https,0.002295,0.000849,2.70,0.001446,other,,kobak2025
+smallholder,0.000137,0.000051,2.69,0.000086,content,noun,this work
+neuromorphic,0.000123,0.000046,2.66,0.000077,content,adjective,kobak2025
+aerospace,0.000167,0.000064,2.62,0.000103,content,noun,this work
+mitogenome,0.000408,0.000157,2.60,0.000251,content,noun,kobak2025
+pcgs,0.000166,0.000064,2.57,0.000101,content,noun,kobak2025
+pfas,0.000151,0.000060,2.49,0.000090,content,noun,kobak2025
+psma,0.000340,0.000138,2.46,0.000202,content,noun,kobak2025
+mpmri,0.000150,0.000063,2.38,0.000087,content,noun,this work
+organoids,0.000445,0.000189,2.36,0.000257,content,noun,this work
+wilk,0.000118,0.000052,2.28,0.000066,content,noun,this work
+macroautophagy,0.000281,0.000126,2.22,0.000154,content,noun,this work
+nlcs,0.000106,0.000048,2.20,0.000058,content,noun,this work
+photobiomodulation,0.000115,0.000053,2.19,0.000062,content,noun,kobak2025
+scramble,0.000116,0.000053,2.19,0.000063,content,noun,this work
+noteworthy,0.002022,0.000929,2.18,0.001093,style,adjective,kobak2025
+organoid,0.000300,0.000138,2.17,0.000162,content,noun,kobak2025
+rechargeable,0.000361,0.000169,2.14,0.000193,content,adjective,this work
+exoskeleton,0.000279,0.000132,2.11,0.000146,content,noun,this work
+metasurface,0.000200,0.000096,2.09,0.000105,content,noun,this work
+multitarget,0.000168,0.000080,2.09,0.000088,content,adjective,this work
+savr,0.000111,0.000053,2.09,0.000058,content,noun,this work
+aclr,0.000159,0.000078,2.04,0.000081,content,noun,this work
+sibs,0.000144,0.000071,2.03,0.000073,content,noun,this work
+pirfenidone,0.000125,0.000061,2.03,0.000063,content,noun,this work
+imidazolate,0.000162,0.000080,2.02,0.000082,content,noun,this work
+focusses,0.000159,0.000079,2.01,0.000080,style,verb,this work
+otus,0.000567,0.000282,2.01,0.000285,content,noun,this work
+tcga,0.001065,0.000533,2.00,0.000532,content,noun,kobak2025
+zeolitic,0.000173,0.000087,1.98,0.000086,content,adjective,this work
+cannabidiol,0.000207,0.000105,1.97,0.000101,content,noun,this work
+realizes,0.000170,0.000087,1.95,0.000083,style,verb,kobak2025
+pfass,0.000163,0.000084,1.94,0.000079,content,noun,this work
+acdf,0.000205,0.000106,1.93,0.000099,content,noun,this work
+args,0.000182,0.000094,1.93,0.000088,content,noun,this work
+rads,0.000361,0.000188,1.93,0.000174,content,noun,this work
+underexplored,0.000322,0.000168,1.91,0.000154,style,verb,kobak2025
+biobank,0.000452,0.000242,1.86,0.000209,content,noun,this work
+crispr,0.002586,0.001409,1.83,0.001176,content,noun,kobak2025
+ultralow,0.000360,0.000197,1.83,0.000163,content,adjective,this work
+optoelectronics,0.000379,0.000209,1.81,0.000170,content,noun,kobak2025
+abstract,0.002393,0.001324,1.81,0.001069,other,,this work
+mirs,0.000571,0.000321,1.78,0.000250,content,noun,this work
+robots,0.000501,0.000282,1.78,0.000219,content,noun,this work
+checkpoint,0.002821,0.001614,1.75,0.001207,content,noun,this work
+statement,0.002857,0.001661,1.72,0.001196,style,noun,kobak2025
+text,0.006489,0.004427,1.47,0.002062,content,noun,this work
+background,0.017974,0.012631,1.42,0.005343,content/style,noun,kobak2025

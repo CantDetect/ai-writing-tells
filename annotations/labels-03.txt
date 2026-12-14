@@ -1,0 +1,22 @@
+# words 801-1200
+s/v: chained converts peaked normalizes uniting override sustain exceeded integrate attenuates confines represents carries converge restored relied destabilize categorising reconfigured dictates plateaus capturing directs resolved bypasses conceal overcoming compounded overcomes accommodating positioned reassessed bypassing risking refined replaces leaving quantified informs amplify undermining coinciding dissecting abolishes drove redefine adapts proceeds eliminates thrives expanding shifted contrasting limiting dominate shifting perpetuates reflect enforcing exacerbate rejuvenating precede heightening balancing enlarging underpins clarifies simplifies raising withheld deferred emulated coordinating understood simplifying excluding
+s/a: evaluative transparent responsive unexplained suboptimal limited unattainable confined unavailable overt formal prescriptive contextual longstanding pragmatic oriented favourable speculative weaker coherent preliminary incomplete dual balanced conventional detectable divergent permissive identifiable avoidable structured genuine implementable proportionate plausible extensible underused routine logistical evidentiary interpretive overlapping emerging
+s/r: independently jointly definitively externally explicitly dynamically narrowly increasingly plausibly systematically technically broadly comparatively synergistically robustly solely
+s/n: disruption positioning levers persistence divergence transitions inconsistencies lever nuance misconceptions metrics compatibility overlap adoption improvements settings caution multiplicity mismatches actionability dependencies objectives gaps demonstrations reorientation certainty explanations utility innovations advances discrepancies associations directionality omission configurations breakdowns paradigm foundations outputs continuity predominance contextualization incorporation inflection misalignments reproducibility coordination adaptability
+s/p: beneath
+m/v: standardize
+m/n: reasoning precision narrative harmonisation harmonization remodelling
+m/a: targeted rational causal heterogeneous
+c/v: scavenges reanalyzed profiled reclassified
+c/a: compensatory maladaptive tunable discordant separable associative modifiable progressive graded paired calibrated unweighted nonsignificant unimodal interindividual symbolic representational algorithmic ergonomic positional multiplanar biphasic dermatologic arboviral ethnopharmacological multidisciplinary institutional preclinical anatomical proteomic pairwise hematologic oncologic fascial multicenter neurovascular renoprotective interchain neurohormonal exertional preperitoneal cardiometabolic monoenergetic fibrotic unannotated microglial gamified decentralised glycolytic immunopathological metatranscriptomic preanalytical assessable stratified subperiosteal leadless bronchoscopic partitioned
+c/r: clinically uneventfully prognostically geometrically nutritionally emotionally metabolically physiologically behaviorally
+! emulated: Kobak et al. label "emulation" a style word
+! clinically: as Kobak et al. label "clinical"
+! targeted: targeted therapy is a term; also general
+! causal: causal inference is a methods field; also general
+! heterogeneous: as Kobak et al. label "heterogenous"
+! reasoning: clinical and model reasoning are topics; also general
+! precision: precision medicine and the metric are terms; also general
+! narrative: narrative review is a design; also general
+! modifiable: "modifiable risk factors"
+! progressive: progressive disease

@@ -1,0 +1,16 @@
+# excess words of the placebo windows before ChatGPT (three- and four-year horizons ending 2015-2019) that had no label
+o: abstract methods results aerosp educ vasc prehosp webcitation webcite
+s/v: benefiting benefitting deepen endow endows focusses fueling leveraged pave realize showed tackle tackling tasked synthetized
+s/a: abovementioned bespoke customizable different high overarching superb understudied upfront tailorable
+s/r: holistically impressively meanwhile innovatively unprecedentedly
+s/n: attentions enablers inception likeness nexus plenty upsurge variabilities
+c/v: edited learns train upregulating uploaded
+c/a: decent greener intelligent printable printed unplanned deidentified anonymized ecofriendly contactless intersectional immersive realist deductive graphical rechargeable reciprocating sectoral subnational transdiagnostic ultrathin ultralow macroscale mesoscale bioresorbable biobased biosynthesized carbonized pyrolyzed exosomal eutectic intermetallic noncoding nonopioid nutraceutical oligometastatic palindromic phylogenomic radiomic sarcopenic seismic spintronic thermoelectric thermomechanical uniportal unmanned vegetated zeolitic artisanal antiaging antifouling concussive condomless electrochromic faradaic inhospital lebanese geospatial bundled fake reconfigurable postimplementation decarboxylative
+c/r: topologically
+! abstract: the heading "Abstract" left in some records' text; the same for "methods" and "results"
+! aerosp: journal boilerplate (Aerospace Medicine and Human Performance); the same for educ, vasc and prehosp
+! webcitation: JMIR's WebCite boilerplate; the same for webcite
+! decent: "decent work", a Sustainable Development Goal
+! greener: green chemistry
+! attentions: "gained attentions", a non-native plural
+! synthetized: a non-native form of "synthesized"

@@ -1,0 +1,14 @@
+The files in data/ are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt them for any purpose, including commercially, as long as
+you give appropriate credit (see CITATION.cff), link to the licence, and say
+whether you changed them.
+
+Third-party material keeps its own licence:
+
+- sources/kobak2025/: counts and annotations from github.com/berenslab/llm-excess-vocab
+  by Kobak, González-Márquez, Horvát and Lause, MIT licence (sources/kobak2025/LICENSE).
+- The PubMed counts in data/ are derived from the PubMed baseline and update files
+  of the U.S. National Library of Medicine (https://www.nlm.nih.gov/databases/download/terms_and_conditions.html).
+  NLM does not endorse this work.
