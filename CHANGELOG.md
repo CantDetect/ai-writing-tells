@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `check.mjs` marks the list's words in a text file from the command line.
+
 ## 1.0.0 (2026-12-14)
 
 First release. Archived on Zenodo as [10.5281/zenodo.25179768](https://doi.org/10.5281/zenodo.25179768).

@@ -85,6 +85,26 @@ findTells("This study delves into the intricate interplay…", data, false);
 // [{ kind: "word", form: "delves", tier: "A", marked: true, … }, { kind: "word", form: "intricate", … }]
 ```
 
+## Check a draft from the command line
+
+`check.mjs` marks the list's words in a text file, sentence by sentence, with how far each word rose in PubMed. It has no
+dependencies and makes no network calls, so the text stays on your computer. It needs Node 22.18 or later.
+
+```console
+$ node check.mjs draft.txt
+This study [delves] into the [intricate] interplay between sleep and memory.
+
+  1  delves             tier A, 28.7x its trend in PubMed in 2024
+  1  intricate          tier A, 7.5x its trend in PubMed in 2024
+
+2 found in 11 words. 1 sentence, 11.0 words on average, standard deviation 0.0.
+```
+
+`--all` adds the single-source words and the single-study patterns, and `--json` prints positions, tiers and studies.
+
+It counts words; it is not an AI detector and gives no score. If a detector's score is what you're working on,
+[humanative.app](https://humanative.app/) shows which sentences of a text ours marks and rewrites them, free for short texts.
+
 ## Beyond single words
 
 `data/patterns.json` lists a pattern only if a published study counted it in model-written text against comparable human
@@ -146,6 +166,7 @@ generations on the same corpus for these patterns.
 | `annotations/2025-2026.csv`, `annotations/placebo.csv` | our style/content labels, compiled from `annotations/labels-*.txt` | CC BY 4.0 |
 | `sources/kobak2025/` | Kobak et al.'s published counts, labels and code | MIT (theirs) |
 | `sources/literature.json` | the studies, what each names, and their numbers | CC BY 4.0 |
+| `check.mjs` | marks the list's words in a text file | MIT |
 | `scripts/`, `src/` | the pipeline and the matcher | MIT |
 
 ## Reproduce
