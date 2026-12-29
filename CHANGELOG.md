@@ -2,6 +2,8 @@
 
 ## 1.1.0 (2026-12-29)
 
+Archived on Zenodo as [10.5281/zenodo.25765806](https://doi.org/10.5281/zenodo.25765806).
+
 - Lists of three: one preprint has now counted them (Bakhshi 2026, arXiv:2604.19768, under review). Four models averaged
   7.13 per English argumentative essay against 3.73 from expert writers and 4.87 from non-experts, counted by a language
   model. The entry stays under *not supported*, graded weak; it said "no published study has measured it".
