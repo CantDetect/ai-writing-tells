@@ -119,6 +119,13 @@
    "corpus": "4,744 ACL 2019 papers, 1,821 ACL-style arXiv papers from 2026, and papers written by GPT models from the same titles and abstracts",
    "method": "Regular-expression counts of antithesis constructions per 1,000 words",
    "independent_of": []
+  },
+  "bakhshi2026": {
+   "cite": "Bakhshi, A. D. (2026). Saying More Than They Know: A Framework for Quantifying Epistemic-Rhetorical Miscalibration in Large Language Models. arXiv:2604.19768. Under review.",
+   "url": "https://arxiv.org/abs/2604.19768",
+   "corpus": "225 English argumentative essays, 75 per group: expert writers (Aeon, CATO, SSIR, The New Yorker, The Guardian and others, 2011–2022), non-experts (Real Life Magazine, Medium, 2016–2022) and four models together (GPT-5.1, DeepSeek-V3.2, Claude Sonnet 4.6, Gemini 2.5 Pro)",
+   "method": "Rhetorical devices and epistemic markers annotated by a language model, without inter-annotator reliability against human coders; mean count per document",
+   "independent_of": []
   }
  },
  "named": {
@@ -471,9 +478,11 @@
    "evidence": "Two small measurements against human text, both weak: twelve models range from 0.00 to 10.62 em dashes per 1,000 words against a human reference of 0.33 to 17.12 (Freeburg 2026; eight human articles), and one story per language (Resende & Castilho 2026). Newer models use fewer (GPT-4.1 10.62, GPT-5.4 1.43). Meanwhile human-signed documents use more: medRxiv discussions with an em dash rose from 4.2% to 11.6% after ChatGPT (Czuma 2026a), congressional press releases from about 13% to 24.8% (Czuma 2026b); both say it is not a detector."
   },
   "rule_of_three": {
-   "studies": [],
+   "studies": [
+    "bakhshi2026"
+   ],
    "claim": "Lists of three (\"fast, simple and reliable\") mark AI writing.",
-   "evidence": "No published study has measured it. The nearest measurement, Reinhart et al.'s phrasal coordination, counts pairs (\"A and B\")."
+   "evidence": "One preprint, still under review, has counted it. In 225 English argumentative essays, 75 per group, the essays written by four models averaged 7.13 lists of three (tricolons) each, against 3.73 for expert writers and 4.87 for non-experts (Bakhshi 2026, table 3). A language model did the counting, without agreement checked against human coders, and the model essays were written to a 1,500-word brief. The nearest peer-reviewed measurement, Reinhart et al.'s phrasal coordination, counts pairs (\"A and B\")."
   },
   "not_x_but_y": {
    "studies": [
@@ -481,7 +490,7 @@
     "paech2025"
    ],
    "claim": "\"It's not X, it's Y\" and \"not just X, but Y\" mark AI writing.",
-   "evidence": "In NLP papers, \"not X but Y\" moved only from 0.097 to 0.126 per 1,000 words and \"It's not X, it's Y\" was too rare to count (Zamaraeva et al. 2026). Antislop reports \"It's not X, it's Y\" 6.3 times as common as in human writing for some models in creative writing, without stating the human baseline for that figure (Paech et al. 2025). What did rise is \"rather than\", in papers written by newer GPT models (1.6 to 2.2 per 1,000 words against 0.11 in ACL 2019), not by GPT-4o."
+   "evidence": "In NLP papers, \"not X but Y\" moved only from 0.097 to 0.126 per 1,000 words and \"It's not X, it's Y\" was too rare to count (Zamaraeva et al. 2026). In creative writing, Antislop counted \"It's not X, it's Y\" at 0.17 per 1,000 characters in its human baseline, against 1.10 from Qwen3 4B, 0.48 from ChatGPT 4o, 0.22 from Claude Opus 4.1 and 0.10 from o3, below the human rate (Paech et al. 2025, figure 7). What did rise is \"rather than\", in papers written by newer GPT models (1.6 to 2.2 per 1,000 words against 0.11 in ACL 2019), not by GPT-4o."
   },
   "transitions": {
    "studies": [

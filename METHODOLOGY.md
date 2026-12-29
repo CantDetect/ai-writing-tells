@@ -185,7 +185,7 @@ Rules we hold to:
 
 `data/patterns.json` lists syntactic and punctuation patterns only where a published study measured them against
 human-written text of the same kind. The study's own rate is given. Patterns that are widely repeated without such a
-measurement are listed under *not supported* in the README, along with what the evidence does say.
+measurement, or with only a weak one, are listed under *not supported* in the README, along with what the evidence does say.
 
 ## 6. What this cannot tell you
 

@@ -124,13 +124,13 @@ text. The rate below is the study's own.
 Every figure above comes from 2023–2024 models (GPT-3.5 to GPT-4o, Llama 3). No study has yet compared successive model
 generations on the same corpus for these patterns.
 
-## Claims the evidence does not support
+## Claims the evidence does not support, or supports only weakly
 
 | Claim | What the studies found |
 |---|---|
 | The em dash gives AI away | **Two small, weak measurements.** Twelve models range from 0 to 10.6 em dashes per 1,000 words. The human reference ranges from 0.3 to 17.1 (Freeburg 2026). Newer models use fewer. Meanwhile human-signed writing uses more: medRxiv discussions with an em dash rose from 4.2% to 11.6% (Czuma 2026) |
-| Lists of three | **No published study has measured them** |
-| "It's not X, it's Y" | **Barely moved.** In NLP papers, "not X but Y" went from 0.097 to 0.126 per 1,000 words. "It's not X, it's Y" was too rare to count (Zamaraeva et al. 2026). The construction that did rise is "rather than", and only in newer GPT models |
+| Lists of three | **One preprint, weak.** In English argumentative essays, four models averaged 7.13 per essay against 3.73 from expert writers and 4.87 from non-experts (Bakhshi 2026, under review). A language model did the counting, with no check against human coders |
+| "It's not X, it's Y" | **Weak and mixed.** In NLP papers, "not X but Y" went from 0.097 to 0.126 per 1,000 words. "It's not X, it's Y" was too rare to count (Zamaraeva et al. 2026). In creative writing, one small model used it 1.10 times per 1,000 characters against a human baseline of 0.17, while o3 used it 0.10 times (Paech et al. 2025). The construction that did rise in NLP papers is "rather than", and only in newer GPT models |
 | Full of transition words | **Contradicted.** GPT-4 used fewer discourse markers than students, and conjuncts were at the human rate in GPT-4o. Single words such as *additionally* did rise and are in the list |
 | AI hedges everything | **Contradicted.** Fewer hedges and stance markers than people (see above) |
 | AI sentences are longer, or shorter | **No consistent direction.** It is the variation that differs, not the average |
@@ -183,16 +183,17 @@ Matplotlib.
   year   = {2026},
   doi    = {10.5281/zenodo.25179767},
   url    = {https://github.com/CantDetect/ai-writing-tells},
-  note   = {Version 1.0.0}
+  note   = {Version 1.1.0}
 }
 ```
 
-The DOI 10.5281/zenodo.25179767 always resolves to the latest version; version 1.0.0 on its own is [10.5281/zenodo.25179768](https://doi.org/10.5281/zenodo.25179768).
+The DOI 10.5281/zenodo.25179767 always resolves to the latest version. Each version also has its own DOI, listed in [CHANGELOG.md](CHANGELOG.md).
 
 Please also cite Kobak et al. (2025), whose method and code the PubMed analysis reproduces.
 
 ## References
 
+- Bakhshi, A. D. (2026). Saying More Than They Know: A Framework for Quantifying Epistemic-Rhetorical Miscalibration in Large Language Models. arXiv:2604.19768 (under review). https://arxiv.org/abs/2604.19768
 - Czuma, P. (2026). Em-ergence of the em-dash: a population-level rise in em-dash frequency in medRxiv preprints at the dawn of the large-language-model era. arXiv:2606.29540. https://arxiv.org/abs/2606.29540
 - Czuma, P. (2026). The em-dash em-beds in Congress: A population-level rise in em-dash frequency in U.S. congressional press releases at the dawn of the large-language-model era, 2021-2025. arXiv:2608.05889. https://arxiv.org/abs/2608.05889
 - Desaire, H., Chua, A. E., Isom, M., Jarosova, R., & Hua, D. (2023). Distinguishing academic science writing from humans or ChatGPT with over 99% accuracy using off-the-shelf machine learning tools. Cell Reports Physical Science, 4(6), 101426. https://doi.org/10.1016/j.xcrp.2023.101426

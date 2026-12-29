@@ -1,8 +1,14 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 (2026-12-29)
 
+- Lists of three: one preprint has now counted them (Bakhshi 2026, arXiv:2604.19768, under review). Four models averaged
+  7.13 per English argumentative essay against 3.73 from expert writers and 4.87 from non-experts, counted by a language
+  model. The entry stays under *not supported*, graded weak; it said "no published study has measured it".
+- "It's not X, it's Y": Antislop's human baseline is added from its figure 7 (0.17 per 1,000 characters in creative
+  writing, against 1.10 from Qwen3 4B and 0.10 from o3). The entry no longer says the baseline is not stated.
 - `check.mjs` marks the list's words in a text file from the command line.
+- The word counts, the excess words, the lower bound and the word list are unchanged from 1.0.0.
 
 ## 1.0.0 (2026-12-14)
 
